@@ -122,8 +122,10 @@
         },
         "sectionAliases": {
           "type": "object",
-          "additionalProperties": {"type":"string"},
-          "description":"舊小節ID直接對應目前小節ID，保持網址與閱讀位置相容"
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "舊小節ID直接對應目前小節ID，保持網址與閱讀位置相容"
         },
         "learningUnits": {
           "type": "array",
@@ -288,6 +290,16 @@
             "type": "string"
           },
           "description": "已審核的穩定知識點ID，不取代原題目與章節ID"
+        },
+        "acceptedAnswers": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "description": "單選題官方複數正解；擇一即對，不能當成多選題答案集合。包含answer主答案。"
         }
       }
     },

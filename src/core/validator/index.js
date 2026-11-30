@@ -262,6 +262,12 @@ export function validateStudyPack(pack) {
         }
       }
 
+      if (q.acceptedAnswers !== undefined && (q.type === 'multiple-choice' || !Array.isArray(q.acceptedAnswers) ||
+        q.acceptedAnswers.length < 2 || new Set(q.acceptedAnswers).size !== q.acceptedAnswers.length ||
+        !q.acceptedAnswers.includes(q.answer) || q.acceptedAnswers.some(i=>!Number.isSafeInteger(i)||i<0||i>=q.options?.length))) {
+        report.addError('INVALID_ACCEPTED_ANSWERS','單選複數正解需含主答案、至少兩個不重複且有效的選項索引',qLabel);
+      }
+
       if (q.sourceExam !== undefined &&
         (!q.sourceExam || typeof q.sourceExam.term !== 'string' || !q.sourceExam.term.trim() ||
           typeof q.sourceExam.subject !== 'string' || !q.sourceExam.subject.trim() ||

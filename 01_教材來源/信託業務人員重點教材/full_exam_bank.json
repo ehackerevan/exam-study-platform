@@ -64024,7 +64024,11 @@
         0
       ],
       "topic": "",
-      "chapter": "c08"
+      "chapter": "c08",
+      "acceptedAnswers": [
+        0,
+        3
+      ]
     },
     {
       "id": "past-63-practice-69",
@@ -64044,7 +64048,11 @@
         2
       ],
       "topic": "",
-      "chapter": "c08"
+      "chapter": "c08",
+      "acceptedAnswers": [
+        1,
+        2
+      ]
     },
     {
       "id": "past-63-practice-70",

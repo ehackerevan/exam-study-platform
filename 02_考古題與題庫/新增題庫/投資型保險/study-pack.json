@@ -5419,6 +5419,2688 @@
         "subject": "第二節",
         "number": 100
       }
+    },
+    {
+      "id": "investment-1150823-1-1",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 1 題】下列哪一數值不符合「投資型保險資訊揭露應遵循事項」規定中無保本型之投資報酬率舉例敘述範圍？",
+      "options": [
+        "9%",
+        "6%",
+        "0%",
+        "-6%"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 1
+      }
+    },
+    {
+      "id": "investment-1150823-1-2",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 2 題】在投資型保險契約中，何者承擔投資風險：",
+      "options": [
+        "受益人",
+        "要保人",
+        "被保險人",
+        "保險人"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 2
+      }
+    },
+    {
+      "id": "investment-1150823-1-3",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 3 題】下列有關分離帳戶與一般帳戶的敘述，何者為誤？(A)萬能壽險、變額壽險均在分離帳戶下運作(B)分離 帳戶資產不受保險公司一般債權人的追索(C)一般帳戶內資金運用由保險公司統一操作(D)保險公司可 分享分離帳戶的投資收益",
+      "options": [
+        "A、B",
+        "B、C",
+        "C、D",
+        "A、D"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 3
+      }
+    },
+    {
+      "id": "investment-1150823-1-4",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 4 題】指數型年金其利息的計算與股價指數連動，若指數報酬率為負時，將給付利率設定為0%，稱為：",
+      "options": [
+        "上限（Cap）",
+        "下限（Floor）",
+        "差額（Margin）",
+        "選擇期間（Window Period）"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 4
+      }
+    },
+    {
+      "id": "investment-1150823-1-5",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 5 題】下列何者並非為銀行業務綜合化的缺點？",
+      "options": [
+        "各業務部門會產生利益衝突",
+        "業務集中無法滿足客戶多樣化需求",
+        "政府的監督工作更具挑戰性",
+        "某一業務部門若經營不善可能引發連鎖反應"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 5
+      }
+    },
+    {
+      "id": "investment-1150823-1-6",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 6 題】金融消費者申請評議有下列何者情形，金融消費評議中心應決定不受理？",
+      "options": [
+        "向金融服務業提出申訴後，金融服務業處理申訴中已超過30 日",
+        "曾依法申請調處而不成立",
+        "曾經和解不成立",
+        "曾依金融消費者保護法申請評議而不成立"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 6
+      }
+    },
+    {
+      "id": "investment-1150823-1-7",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 7 題】老張購買投資型保險甲型，保險金額為60 萬元。若老張身故死亡，受益人申領保險金時之保單帳戶價 值為45 萬元，請問身故保險金是多少？",
+      "options": [
+        "45 萬元",
+        "60 萬元",
+        "105 萬元",
+        "不一定，隨投資績效而定"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 7
+      }
+    },
+    {
+      "id": "investment-1150823-1-8",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 8 題】下列對公司組織的說明，何者錯誤？",
+      "options": [
+        "保險業之組織以股份有限公司或相互保險公司為限",
+        "銀行為法人，其組織除法律另有規定或銀行法修正施行前經專案核准者外，以股份有限公司為限",
+        "票券金融公司須為股份有限公司",
+        "證券商須為股份有限公司"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 8
+      }
+    },
+    {
+      "id": "investment-1150823-1-9",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 9 題】下列敘述何者屬於萬能壽險中的A 型保單？",
+      "options": [
+        "死亡給付等於平準淨危險保額與死亡當時保單帳戶價值之和",
+        "若保單帳戶價值增加，其死亡給付亦隨之增加",
+        "淨危險保額為固定型",
+        "淨危險保額會在每一保單期間調整，使保單帳戶價值與淨危險保額總和等於一平準死亡給付"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 9
+      }
+    },
+    {
+      "id": "investment-1150823-1-10",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 10 題】下列何者並非屬於人壽保險公司的產品？",
+      "options": [
+        "責任保險",
+        "傷害保險",
+        "健康保險",
+        "年金保險"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 10
+      }
+    },
+    {
+      "id": "investment-1150823-1-11",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 11 題】壽險公司經營投資型保險業務應提存各種準備金，以下何種準備金係置於專設帳簿？",
+      "options": [
+        "未滿期保費準備金",
+        "賠款準備金",
+        "責任準備金",
+        "重大事故特別準備金"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 11
+      }
+    },
+    {
+      "id": "investment-1150823-1-12",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 12 題】萬能壽險A 型保單之淨危險保額(NAR)為：",
+      "options": [
+        "固定",
+        "遞增",
+        "遞減",
+        "不固定"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 12
+      }
+    },
+    {
+      "id": "investment-1150823-1-13",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 13 題】下列何者商品之投資資產係置於分離帳戶進行管理？",
+      "options": [
+        "利變壽險",
+        "萬能壽險",
+        "利變年金",
+        "變額年金"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 13
+      }
+    },
+    {
+      "id": "investment-1150823-1-14",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 14 題】資本市場發行與買賣的有價證券，不包括：",
+      "options": [
+        "政府公債",
+        "股票",
+        "公司債",
+        "黃金"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 14
+      }
+    },
+    {
+      "id": "investment-1150823-1-15",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 15 題】變額壽險與基金不同之處，在於前者具有何種特性？",
+      "options": [
+        "長期投資計畫",
+        "具有壽險保障",
+        "具有稅賦優惠",
+        "以上皆是"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 15
+      }
+    },
+    {
+      "id": "investment-1150823-1-16",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 16 題】有關保險給付之課稅，下列何者為非？",
+      "options": [
+        "人身保險的醫療保險給付免納所得稅",
+        "指定受益人之死亡保險金不列入遺產稅計算",
+        "要保人與受益人同一人之壽險還本給付需列入個人基本稅額",
+        "投資型保單的解約金免計入要保人綜合所得額"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 16
+      }
+    },
+    {
+      "id": "investment-1150823-1-17",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 17 題】違反證券投資信託及顧問法之相關規定，其應負損害賠償之人，對於重大過失所致之損害，法院得因 被害人之請求，依侵害情節，酌定損害額幾倍以下之懲罰性賠償？",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 17
+      }
+    },
+    {
+      "id": "investment-1150823-1-18",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 18 題】下列哪一項不是投資型保險商品說明書之應揭露事項？",
+      "options": [
+        "稅賦優惠介紹",
+        "投資風險警語",
+        "相關費用",
+        "公司基本資料"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 18
+      }
+    },
+    {
+      "id": "investment-1150823-1-19",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 19 題】傳統終身壽險與變額壽險相同處不包括？",
+      "options": [
+        "採定額保險費",
+        "採固定保險金額",
+        "繳費方式皆固定",
+        "傳統終身壽險與變額壽險在投資方面有所謂一般帳戶與分離帳戶的區別"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 19
+      }
+    },
+    {
+      "id": "investment-1150823-1-20",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 20 題】下列關於業務員之招攬文宣內容之敘述，何者錯誤？",
+      "options": [
+        "應與保險單條款相符",
+        "應標示業務員之合格證號",
+        "應標明所屬公司名稱",
+        "應符合資訊揭露規範"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 20
+      }
+    },
+    {
+      "id": "investment-1150823-1-21",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 21 題】關於匯兌風險，下列敘述何者錯誤？",
+      "options": [
+        "如果保戶持有美元資產，其直接購買以美元計價的投資型保險，這時候保戶沒有匯兌風險",
+        "如果保險費之收取、各項保險金之給付以及保單帳戶價值之返還等之貨幣單位與投資標的之貨幣單 位是相同幣別時，此時沒有匯兌風險",
+        "如果保戶持有美元資產，當新臺幣升值（即美元貶值）時，此時兌換成新臺幣將會有匯兌上的損失",
+        "購買以外幣計價的投資型保單一定沒有匯兌風險"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 21
+      }
+    },
+    {
+      "id": "investment-1150823-1-22",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 22 題】下列何者非屬證券投資信託事業之業務？",
+      "options": [
+        "證券投資信託業務",
+        "全權委託投資業務",
+        "有價證券買賣之行紀、居間、代理",
+        "其他經主管機關核准之有關業務"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 22
+      }
+    },
+    {
+      "id": "investment-1150823-1-23",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 23 題】依照銀行法的規定，短中長期信用的期限如何區分？",
+      "options": [
+        "1 年以下為短期，1 至3 年為中期，3 年以上為長期",
+        "半年以下為短期，半年至3 年為中期，3 年以上為長期",
+        "1 年以下為短期，1 至7 年為中期，7 年以上為長期",
+        "3 年以下為短期，3 至7 年為中期，7 年以上為長期"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 23
+      }
+    },
+    {
+      "id": "investment-1150823-1-24",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 24 題】美國萬能壽險如在保單期間後期死亡給付未呈現遞增狀態，將被國稅局視為何種類型保單，不能享有 稅賦優惠？",
+      "options": [
+        "增額式儲蓄保險",
+        "投資型保險",
+        "還本型保險",
+        "修正式養老保險"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 24
+      }
+    },
+    {
+      "id": "investment-1150823-1-25",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 25 題】關於我國稅法之相關規定，下列敘述何者錯誤？",
+      "options": [
+        "於114 年辦理113 年度所得基本稅額申報時，受益人與要保人非屬同一人之人壽保險及年金保險給 付中，屬於死亡給付部分，一申報戶全年合計數在3,740 萬元以下者，免予計入基本所得額",
+        "若受益人與要保人非屬同一人之人壽保險及年金保險，受益人受領之保險給付，有可能要課徵所得 稅",
+        "約定於被繼承人死亡時，給付未指定受益人之人壽保險金額，不計入遺產總額",
+        "直系親屬的人身保險費，得從個人所得總額中扣除；但每人每年扣除額以不超過新臺幣24,000 元為 限"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 25
+      }
+    },
+    {
+      "id": "investment-1150823-1-26",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 26 題】什麼樣的金融消費爭議可以向金融消費評議中心提出評議申請？",
+      "options": [
+        "債務協商",
+        "績效表現",
+        "商品訂價",
+        "保險契約之停效復效爭議"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 26
+      }
+    },
+    {
+      "id": "investment-1150823-1-27",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 27 題】下列何者為金融機構合併法的立法方向？",
+      "options": [
+        "提升經營規模與效率",
+        "增加範疇經濟以降低經營成本",
+        "滿足客戶多樣化需求",
+        "政府的監督工作單純化"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 27
+      }
+    },
+    {
+      "id": "investment-1150823-1-28",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 28 題】假設胡小姐選擇購買10,000 美元之指數年金，契約期間5 年，當時之S&P500 指數為800 點，之後每 週年之S&P500 指數分別為1000 點、1200 點、1400 點、1000 點、契約到期時之指數為1100 點，若指 數連動利率採「高標法」、參與率90%，則契約到期時，胡小姐可獲多少美元之利息？",
+      "options": [
+        "4,250",
+        "6,750",
+        "7,650",
+        "7,400"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 28
+      }
+    },
+    {
+      "id": "investment-1150823-1-29",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 29 題】下列何者敘述適用於萬能壽險？",
+      "options": [
+        "保單裡包括了保單帳戶價值及遞增定期壽險保障",
+        "利率比終身壽險所使用的高",
+        "保險費隨保單所有人的選擇，可多繳或少繳",
+        "類似養老保險"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 29
+      }
+    },
+    {
+      "id": "investment-1150823-1-30",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 30 題】投資型保險中對於特別機會型之投資標的之敘述，何者錯誤？",
+      "options": [
+        "集中於特定的概念股或特定產業的股票",
+        "高市場風險；低通貨膨脹風險",
+        "主要的投資目標是成長與收益",
+        "屬於積極性股票型基金"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 30
+      }
+    },
+    {
+      "id": "investment-1150823-1-31",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 31 題】如果某年金受領人的總年金單位數是636，當日的年金單位價值為2.5，則其給付金是多少？",
+      "options": [
+        "1,590 元",
+        "254 元",
+        "1,908 元",
+        "636 元"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 31
+      }
+    },
+    {
+      "id": "investment-1150823-1-32",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 32 題】某一分離帳戶在9 月25 日的資產總值為1,500,000 元，所有保戶持有之單位總數為600,000，此帳戶每 1 單位之價值為何？",
+      "options": [
+        "2 元",
+        "2.5 元",
+        "3.5 元",
+        "4 元"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 32
+      }
+    },
+    {
+      "id": "investment-1150823-1-33",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 33 題】下列關於代理人或經紀人招攬行為之敘述，何者錯誤？",
+      "options": [
+        "招攬文宣需經往來保險業同意",
+        "不得向保險業索取應得報酬",
+        "不得散播不實言論",
+        "不得以誇大不實執行業務"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 33
+      }
+    },
+    {
+      "id": "investment-1150823-1-34",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 34 題】請問設立一家保險公司的最低實收資本額為新台幣：",
+      "options": [
+        "10 億",
+        "20 億",
+        "30 億",
+        "40 億"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 34
+      }
+    },
+    {
+      "id": "investment-1150823-1-35",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 35 題】證券投資信託基金之清算人應自清算終結申報主管機關之日起，就各項帳簿、表冊保存幾年以上？",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "10"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 35
+      }
+    },
+    {
+      "id": "investment-1150823-1-36",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 36 題】變額壽險與傳統型壽險之主要差異在於：",
+      "options": [
+        "保險費金額為不固定",
+        "保險繳納方式不固定",
+        "保單帳戶價值不固定",
+        "以上皆是"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 36
+      }
+    },
+    {
+      "id": "investment-1150823-1-37",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 37 題】有關萬能壽險與變額壽險的比較，下列何者正確？(A)二者的繳費方式皆屬固定(B)萬能壽險提供最低 保證利率，變額壽險則否(C)萬能壽險在一般帳戶下運作，變額壽險則在分離帳戶下運作(D)二者之保額 皆可彈性調整",
+      "options": [
+        "A、B、C",
+        "A、C",
+        "B、C",
+        "B、D"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 37
+      }
+    },
+    {
+      "id": "investment-1150823-1-38",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 38 題】證券投資事業、總代理人及基金銷售機構從事基金之廣告、公開說明會及其他營業促銷活動時，下列 何者為正確之宣傳行為？",
+      "options": [
+        "以獲利或配息率為廣告者，同時報導其風險以作為平衡報導",
+        "為基金投資績效之預測",
+        "截取報章雜誌之報導作為廣告內容",
+        "以基金經理人作為宣傳廣告之標題"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 38
+      }
+    },
+    {
+      "id": "investment-1150823-1-39",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 39 題】依據證券投資信託及顧問法規定，證券投資信託事業於依法或主管機關基於法律所發布之命令規定之 帳簿、表冊、傳票、財務報告或其他有關業務文件之內容為虛偽或隱匿之記載，應負何項刑責？",
+      "options": [
+        "1 年以下有期徒刑、拘役或科或併科新臺幣180 萬元以下罰金",
+        "2 年以下有期徒刑、拘役或科或併科新臺幣180 萬元以下罰金",
+        "1 年以上7 年以下有期徒刑，得併科新臺幣5000 萬元以下罰金",
+        "5 年以下有期徒刑、拘役或科或併科新臺幣180 萬元以下罰金"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 39
+      }
+    },
+    {
+      "id": "investment-1150823-1-40",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 40 題】下列對專業銀行的說明，何者錯誤？",
+      "options": [
+        "供給不動產信用之專業銀行為農業銀行",
+        "輸出入銀行係指提供中、長期輸出入信用的政策性專業銀行",
+        "中小企業銀行係指專門供給中小企業信用之專業銀行",
+        "工業銀行為專業銀行之一"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 40
+      }
+    },
+    {
+      "id": "investment-1150823-1-41",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 41 題】下列何者非壽險顧問在銷售投資型保險商品時，產生糾紛的類型：",
+      "options": [
+        "誤導或誇大投資報酬率",
+        "揩油行銷",
+        "將投資型保險商品描述成一種低風險低利得之投資產品",
+        "不當的將保單置換"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 41
+      }
+    },
+    {
+      "id": "investment-1150823-1-42",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 42 題】下列有關證券投資信託事業組織之敘述，何者錯誤？",
+      "options": [
+        "實收資本額不得少於新臺幣3 億元",
+        "以股份有限公司為限",
+        "最低實收資本額，發起人應於發起時一次認足",
+        "應採募集設立方式設立"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 42
+      }
+    },
+    {
+      "id": "investment-1150823-1-43",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 43 題】所謂股權市場是指：",
+      "options": [
+        "到期日1 年以內有價證券的交易市場",
+        "股票市場",
+        "透過有組織的公開市場集中於一定場所進行交易之市場",
+        "政府或企業提供新的證券銷售給投資人的市場"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 43
+      }
+    },
+    {
+      "id": "investment-1150823-1-44",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 44 題】下列哪一項保險費支出不能做為公司保險費費用之列舉項目？",
+      "options": [
+        "團體壽險",
+        "團體傷害險",
+        "境外保單",
+        "團體醫療險"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 44
+      }
+    },
+    {
+      "id": "investment-1150823-1-45",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 45 題】證券投資信託基金之清算程序終結後，清算人應於幾個月內，將處理結果向主管機關報備，並通知受 益人？",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 45
+      }
+    },
+    {
+      "id": "investment-1150823-1-46",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 46 題】投信投顧同業公會對於違反法令或自律規範之會員，得要求會員對其從業人員予以暫停職務之處置， 其最長期限為：",
+      "options": [
+        "3 個月",
+        "6 個月",
+        "1 年",
+        "2 年"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 46
+      }
+    },
+    {
+      "id": "investment-1150823-1-47",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 47 題】保險業者違反「保險業招攬廣告自律規範」者，可能會處以多少罰款？",
+      "options": [
+        "處以新臺幣1 萬元以上，5 萬元以下之罰款",
+        "處以新臺幣5 萬元以上，20 萬元以下之罰款",
+        "處以新臺幣20 萬元以上，50 萬元以下之罰款",
+        "處以新臺幣50 萬元以上，100 萬元以下之罰款"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 47
+      }
+    },
+    {
+      "id": "investment-1150823-1-48",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 48 題】證券投資顧問事業不得為下列何項行為？",
+      "options": [
+        "以登記名稱從事證券投資分析活動",
+        "利用專職人員招攬客戶",
+        "以證券投資顧問服務作為贈品",
+        "於登記之營業處所經營業務"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 48
+      }
+    },
+    {
+      "id": "investment-1150823-1-49",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 49 題】下列對證券自營商的敘述何者正確？",
+      "options": [
+        "不接受客戶委託買賣",
+        "經營有價證券之自行買賣",
+        "以自有資金進行有價證券的交易，因此負有較高的風險",
+        "以上皆是"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 49
+      }
+    },
+    {
+      "id": "investment-1150823-1-50",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第一節 第 50 題】如果你被延攬入閣，財產要交付信託，你應找何種機構？",
+      "options": [
+        "證券投資顧問公司",
+        "證券投資信託公司",
+        "信託投資公司",
+        "證券金融公司"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第一節",
+        "number": 50
+      }
+    },
+    {
+      "id": "investment-1150823-2-1",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 1 題】下列哪一因素最可能使股價上升：",
+      "options": [
+        "投資人要求之報酬率上升",
+        "公司的資金成本上升",
+        "央行調高存款準備率",
+        "油價下降"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 1
+      }
+    },
+    {
+      "id": "investment-1150823-2-2",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 2 題】目前我國所編製的景氣對策信號，由景氣衰退至景氣過熱依序共分那些燈號：",
+      "options": [
+        "藍、綠、紅",
+        "藍、黃藍、綠、黃紅、紅",
+        "紅、綠、藍",
+        "紅、黃紅、綠、黃藍、藍"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 2
+      }
+    },
+    {
+      "id": "investment-1150823-2-3",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 3 題】下列有關普通股的敘述，何者為真？(A)公司獲利時，股東可得最多的盈餘分配(B)公司虧損時，股東可 能獲得最低的股息或是得不到股息(C)承擔的風險較特別股大",
+      "options": [
+        "僅A 與B",
+        "僅B 與C",
+        "僅A 與C",
+        "A、B 與C"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 3
+      }
+    },
+    {
+      "id": "investment-1150823-2-4",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 4 題】共同基金依成立的法律基礎，可分為公司型與下列何種類型？",
+      "options": [
+        "開放型",
+        "封閉型",
+        "指數型",
+        "契約型"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 4
+      }
+    },
+    {
+      "id": "investment-1150823-2-5",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 5 題】老張以5%的殖利率買進一張2 年期，面額100,000 元的零息債券，請問該投資的金額為何？",
+      "options": [
+        "100,000 元",
+        "89,000 元",
+        "94,340 元",
+        "90,700 元"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 5
+      }
+    },
+    {
+      "id": "investment-1150823-2-6",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 6 題】下列何種基金屬於RR1 風險收益等級：",
+      "options": [
+        "投資級之已開發國家公司債券基金",
+        "貨幣型基金",
+        "全球型股票基金",
+        "已開發國家之區域型股票基金"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 6
+      }
+    },
+    {
+      "id": "investment-1150823-2-7",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 7 題】零息債券沒有下列何者風險？",
+      "options": [
+        "違約風險",
+        "購買力風險",
+        "流動性風險",
+        "再投資風險"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 7
+      }
+    },
+    {
+      "id": "investment-1150823-2-8",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 8 題】李四想存1 年期定存，發現甲銀行以單利計算之年利率為4%，乙銀行以每季計息之年利率為3.8%，丙 銀行以每月計息之年利率為3.6%，試問哪一家的利率最高？",
+      "options": [
+        "甲銀行",
+        "乙銀行",
+        "丙銀行",
+        "三者皆同"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 8
+      }
+    },
+    {
+      "id": "investment-1150823-2-9",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 9 題】下列那些共同基金費用在平日會按日扣減？(A)贖回費用(B)基金管理費(C)保管費",
+      "options": [
+        "A、B",
+        "B、C",
+        "A、C",
+        "以上皆非"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 9
+      }
+    },
+    {
+      "id": "investment-1150823-2-10",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 10 題】下列影響股價之項目中，那一項屬於總體經濟因素？",
+      "options": [
+        "公司減資",
+        "公司資本支出增加",
+        "公司宣布增加現金股利",
+        "以上皆非"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 10
+      }
+    },
+    {
+      "id": "investment-1150823-2-11",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 11 題】國庫券為金融工具之一，其最初賣出單位為？",
+      "options": [
+        "商業銀行",
+        "中央政府",
+        "大企業",
+        "市政府"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 11
+      }
+    },
+    {
+      "id": "investment-1150823-2-12",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 12 題】2020 年COVID-19 疫情、2022 年俄烏戰爭屬於哪種風險？",
+      "options": [
+        "財務風險",
+        "企業風險",
+        "購買力風險",
+        "市場風險"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 12
+      }
+    },
+    {
+      "id": "investment-1150823-2-13",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 13 題】下列有關債券評等之敘述何者錯誤？",
+      "options": [
+        "債信等級越高，代表違約的風險愈低，因此投資人能要求的報酬率就愈低",
+        "S&P 公司的債信評等等級在BB 以上（含）為投資等級，以下則為投機等級（如垃圾債券）",
+        "Moody's 公司債信評等等級在Baa 以上（含）為投資等級，以下則為投機等級（如垃圾債券）",
+        "其他條件相同下，債券發行公司的流動比率越高，債信評等越佳"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 13
+      }
+    },
+    {
+      "id": "investment-1150823-2-14",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 14 題】下列有關銀行承兌匯票的敘述何者為真？(A)到期日前均可以在資本市場進行買賣交易(B)只可以由公司 所簽發以某一特定銀行為付款人(C)以90 天期最為普遍",
+      "options": [
+        "A 與B",
+        "B 與C",
+        "A 與C",
+        "以上(1)(2)(3)選項皆非"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 14
+      }
+    },
+    {
+      "id": "investment-1150823-2-15",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 15 題】共同基金的報酬包括：",
+      "options": [
+        "利息收入",
+        "股利收入",
+        "資本利得",
+        "以上皆是"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 15
+      }
+    },
+    {
+      "id": "investment-1150823-2-16",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 16 題】在其他條件不變下，零息債券的價格與面額間之差距會隨到期日之接近而：",
+      "options": [
+        "縮小",
+        "擴大",
+        "不變",
+        "不一定"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 16
+      }
+    },
+    {
+      "id": "investment-1150823-2-17",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 17 題】投資者對於承擔風險所要求的額外報酬稱為？",
+      "options": [
+        "風險預期",
+        "效率前緣",
+        "風險溢酬",
+        "效率報酬"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 17
+      }
+    },
+    {
+      "id": "investment-1150823-2-18",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 18 題】下列有關證券市場線的敘述何者錯誤：",
+      "options": [
+        "可做為評估股票預期報酬的參考",
+        "可以協助計算投資組合報酬率的標準差",
+        "可以表達出股票的預期報酬與β之間的關係",
+        "在均衡的市場中，所有證券的風險與報酬都落在這條線上"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 18
+      }
+    },
+    {
+      "id": "investment-1150823-2-19",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 19 題】A 公司以到期殖利率5.83%買了面額1 億元的5 年期公債，該期公債之票面利率為6.25%，請問該公司 買了何種債券？",
+      "options": [
+        "折價債券",
+        "平價債券",
+        "溢價債券",
+        "零息債券"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 19
+      }
+    },
+    {
+      "id": "investment-1150823-2-20",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 20 題】下列何種基金可利用衍生性金融商品，進行投資？(A)保本型基金(B)避險基金(C)指數股票型基金(D)組 合型基金",
+      "options": [
+        "A、C",
+        "B、D",
+        "C、D",
+        "A、B"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 20
+      }
+    },
+    {
+      "id": "investment-1150823-2-21",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 21 題】貨幣之時間價值為：",
+      "options": [
+        "本金",
+        "利息",
+        "風險",
+        "通貨膨脹"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 21
+      }
+    },
+    {
+      "id": "investment-1150823-2-22",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 22 題】下列有關變異係數的敘述何者正確？",
+      "options": [
+        "衡量單一資產報酬率之平均風險",
+        "衡量單一資產報酬率之變異的絕對指標",
+        "僅適用於比較兩種預期報酬率相同之資產",
+        "每一單位預期報酬率所承擔之風險"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 22
+      }
+    },
+    {
+      "id": "investment-1150823-2-23",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 23 題】關於債券價格與到期日的關係（假設殖利率不變下），下列何者錯誤？",
+      "options": [
+        "當債券折價發行時，隨著債券到期日逐漸逼近，債券價格漸漸上升，直到債券到期時，債券價格會 等於面額",
+        "當債券溢價發行時，隨著債券到期日逐漸逼近，債券價格漸漸下降，直到債券到期時，債券價格會 等於面額",
+        "當債券依面額發行時，隨著債券到期日逐漸逼近，債券價格不會變動，一直維持在面額水準",
+        "當債券溢價發行時，隨著債券到期日逐漸逼近，債券價格漸漸上升，直到債券到期時，債券價格會 等於面額"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 23
+      }
+    },
+    {
+      "id": "investment-1150823-2-24",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 24 題】下列何者求償權順位最低？",
+      "options": [
+        "附屬信用債券",
+        "特別股",
+        "普通股",
+        "抵押債券"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 24
+      }
+    },
+    {
+      "id": "investment-1150823-2-25",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 25 題】關於公司債的違約風險，無法由何種機構得知？",
+      "options": [
+        "台灣銀行",
+        "中華信用評等公司",
+        "穆迪公司",
+        "標準普爾公司"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 25
+      }
+    },
+    {
+      "id": "investment-1150823-2-26",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 26 題】下列有關可轉換公司債的敘述，何者正確？(A)轉換權利在公司手上(B)可轉換成特別股(C)可能會稀釋掉 原先股東所可享受的權益",
+      "options": [
+        "A、B",
+        "B、C",
+        "A、C",
+        "以上(1)(2)(3)選項皆非"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 26
+      }
+    },
+    {
+      "id": "investment-1150823-2-27",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 27 題】5 年期，面額10,000 元，票面利率為7%的公債，目前殖利率為6.5%，若殖利率維持不變，則1 年後此 債券價格將？",
+      "options": [
+        "上漲",
+        "不變",
+        "下跌",
+        "無法判定"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 27
+      }
+    },
+    {
+      "id": "investment-1150823-2-28",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 28 題】下列何者不是固定型收益證券？(A)公司債利息(B)特別股的股息(C)普通股的股息(D)政府公債",
+      "options": [
+        "A、D",
+        "B、C",
+        "A、C",
+        "A、B"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 28
+      }
+    },
+    {
+      "id": "investment-1150823-2-29",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 29 題】根據債券評價公式，在其他條件不變下，下列何種情況債券的價格會較高？",
+      "options": [
+        "票面利率越低",
+        "每年付息的次數越少",
+        "殖利率越高",
+        "以上皆非"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 29
+      }
+    },
+    {
+      "id": "investment-1150823-2-30",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 30 題】可以藉由投資組合方式而被分散之風險為？",
+      "options": [
+        "系統風險",
+        "公司獨特風險",
+        "市場風險",
+        "貝他風險"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 30
+      }
+    },
+    {
+      "id": "investment-1150823-2-31",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 31 題】下列哪一項屬於金融資產？",
+      "options": [
+        "建築物",
+        "機器",
+        "土地",
+        "股票"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 31
+      }
+    },
+    {
+      "id": "investment-1150823-2-32",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 32 題】關於基金風險收益等級與主要基金類型的關聯，下列敘述何者正確：",
+      "options": [
+        "貨幣型基金屬於RR2 等級",
+        "債券型基金屬於RR2 和RR3 等級",
+        "平衡型基金屬於RR4 等級",
+        "股票型基金屬於RR2 等級"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 32
+      }
+    },
+    {
+      "id": "investment-1150823-2-33",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 33 題】依詹森指標，在評估投資績效時，下列敘述何者正確？",
+      "options": [
+        "若投資組合有正的α，表示其有超額報酬",
+        "若投資組合有負的α，表示其有超額報酬",
+        "若投資組合的α等於0，表示其有超額報酬",
+        "若投資組合有正的貝它值，表示其有超額報酬"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 33
+      }
+    },
+    {
+      "id": "investment-1150823-2-34",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 34 題】依股利折現模式評價時，其他情況不變，股利成長率下降，投資人要求報酬率提高，將造成股票真實價 值：",
+      "options": [
+        "增加",
+        "減少",
+        "不變",
+        "可能增加或減少"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 34
+      }
+    },
+    {
+      "id": "investment-1150823-2-35",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 35 題】下列有關共同基金的敘述，何者正確？(A)基金的資產在保管機構內的帳戶是獨立的(B)基金保管機構提 供基金買賣服務及有關的資訊服務(C)基金經理公司是共同基金中的受託人",
+      "options": [
+        "A、B",
+        "B、C",
+        "A、C",
+        "以上(1)(2)(3)選項皆非"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 35
+      }
+    },
+    {
+      "id": "investment-1150823-2-36",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 36 題】在債券到期前，發行公司以既定的價額贖回該債券，導致投資者的報酬發生變動的風險，稱之為：",
+      "options": [
+        "贖回風險",
+        "到期風險",
+        "利率風險",
+        "違約風險"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 36
+      }
+    },
+    {
+      "id": "investment-1150823-2-37",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 37 題】在同一市場內，同時買進與賣出數量相同、標的相同的商品期貨，但到期日不同的價差交易係指：",
+      "options": [
+        "市場內價差交易",
+        "市場間價差交易",
+        "商品間價差交易",
+        "加工產品間的價差交易"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 37
+      }
+    },
+    {
+      "id": "investment-1150823-2-38",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 38 題】下列何者為資本市場的證券？",
+      "options": [
+        "銀行承兌匯票",
+        "附條件交易",
+        "商業本票",
+        "公司債"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 38
+      }
+    },
+    {
+      "id": "investment-1150823-2-39",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 39 題】下列有關期貨與股票的比較，何者為真？(A)期貨契約的槓桿程度高於股票市場(B)期貨契約與股票於交 易時均已聲明到期日(C)期貨契約比股票更易受到數量的限制(D)期貨契約對於賣空的限制比股票更為寬 鬆",
+      "options": [
+        "A、D",
+        "B、C",
+        "A、C、D",
+        "B、C、D"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 39
+      }
+    },
+    {
+      "id": "investment-1150823-2-40",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 40 題】根據資本資產定價模型（CAPM），如果A 公司的貝他值為1.2，無風險利率為3%，其期望報酬率為 12%。若無風險利率上升為4%，其他條件不變下，請問該公司的期望報酬率：",
+      "options": [
+        "上升1%",
+        "上升2%",
+        "上升3%",
+        "無法判斷"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 40
+      }
+    },
+    {
+      "id": "investment-1150823-2-41",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 41 題】可贖回之公司債，其最佳收回時機係：",
+      "options": [
+        "市場利率>票面利率時",
+        "市場利率<票面利率時",
+        "市場利率=票面利率時",
+        "視投資環境變化而定"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 41
+      }
+    },
+    {
+      "id": "investment-1150823-2-42",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 42 題】若債券之次級市場不發達，則下列何種風險會特別明顯：",
+      "options": [
+        "再投資風險",
+        "利率風險",
+        "財務風險",
+        "流動性風險"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 42
+      }
+    },
+    {
+      "id": "investment-1150823-2-43",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 43 題】何者不是政府債券的特性？",
+      "options": [
+        "無違約風險",
+        "變現性高",
+        "有限制條款",
+        "殖利率較低"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 43
+      }
+    },
+    {
+      "id": "investment-1150823-2-44",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 44 題】投資於國際股票市場之所以可能比只投資於單一國家的股市要來得好，主要是因為：",
+      "options": [
+        "其他國家的股市可能比較有效率",
+        "其他國家的股市可能比較沒有效率",
+        "其他國家的股市可能投資報酬率比較高",
+        "各國股市報酬率不是完全正相關"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 44
+      }
+    },
+    {
+      "id": "investment-1150823-2-45",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 45 題】下列有關保本型債券特性之敘述何者正確：",
+      "options": [
+        "選擇權部位方面，投資人是賣方",
+        "可拆解為零息債券與賣出選擇權之組合",
+        "若按面額發行，在相同到期日之下，保本率越高，參與率越高",
+        "「看多型」保本型債券可鎖定下方風險"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 45
+      }
+    },
+    {
+      "id": "investment-1150823-2-46",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 46 題】投資於股票的報酬率等於：",
+      "options": [
+        "資本利得/投資金額",
+        "股利所得/投資金額",
+        "(資本利得-股利所得)/投資金額",
+        "(資本利得+股利所得)/投資金額"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 46
+      }
+    },
+    {
+      "id": "investment-1150823-2-47",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 47 題】已知A、B 兩公司的企業體質類似，若B 公司股票預估本益比是20，而A、B 兩股每股盈餘分別是1 元 與2 元，則A 公司股票的預估股價是？",
+      "options": [
+        "20 元",
+        "40 元",
+        "30 元",
+        "10 元"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 47
+      }
+    },
+    {
+      "id": "investment-1150823-2-48",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 48 題】投資者乙買入某股票，每股成本為100 元，他預期1 年後可賣到123 元，且可收到現金股利2 元，則他 的預期報酬率是多少？",
+      "options": [
+        "12.5%",
+        "23.0%",
+        "24.0%",
+        "25.0%"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 48
+      }
+    },
+    {
+      "id": "investment-1150823-2-49",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 49 題】投資組合分散風險，指的是分散：",
+      "options": [
+        "利率風險",
+        "外匯風險",
+        "公司獨特的風險",
+        "以上皆非"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 49
+      }
+    },
+    {
+      "id": "investment-1150823-2-50",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 50 題】擔保公司債之擔保內容可能為：",
+      "options": [
+        "違約風險",
+        "利率風險",
+        "流動性風險",
+        "匯率風險"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 50
+      }
+    },
+    {
+      "id": "investment-1150823-2-51",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 51 題】當股價大幅下跌時，下列何種選擇權交易策略損失最大：",
+      "options": [
+        "買進買權",
+        "賣出買權",
+        "買進賣權",
+        "賣出賣權"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 51
+      }
+    },
+    {
+      "id": "investment-1150823-2-52",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 52 題】投資債券的購買力風險又稱為：",
+      "options": [
+        "再投資風險",
+        "價格風險",
+        "信用風險",
+        "通貨膨脹風險"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 52
+      }
+    },
+    {
+      "id": "investment-1150823-2-53",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 53 題】下列哪一項不會影響選擇權價格：(A)標的物價格(B)標的物價格的波動性(C)履約價格(D)無風險利率 (E)投資人對風險的態度",
+      "options": [
+        "B 與C",
+        "A 與D",
+        "E",
+        "C 與D"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 53
+      }
+    },
+    {
+      "id": "investment-1150823-2-54",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 54 題】下列何者是屬於美式選擇權？",
+      "options": [
+        "我國股票選擇權",
+        "在台灣證券交易所交易的認購權證",
+        "我國台指選擇權",
+        "以上皆是"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 54
+      }
+    },
+    {
+      "id": "investment-1150823-2-55",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 55 題】下列何者會增加系統風險？",
+      "options": [
+        "公司決定投入高昂的研發成本開發新電腦晶片",
+        "公司決定購買更多的財產保險",
+        "中央銀行決定調高利率",
+        "公司經理人的經營效率很高"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 55
+      }
+    },
+    {
+      "id": "investment-1150823-2-56",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 56 題】下列有關價外選擇權（out-of-the-money option）的敘述何者正確：",
+      "options": [
+        "對賣權而言，當標的物價格大於履約價格時，稱為價外賣權",
+        "對賣權而言，當標的物價格小於履約價格時，稱為價外賣權",
+        "對賣權而言，當標的物價格等於履約價格時，稱為價外賣權",
+        "以上皆非"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 56
+      }
+    },
+    {
+      "id": "investment-1150823-2-57",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 57 題】下列資產風險性何者最大？",
+      "options": [
+        "政府債券",
+        "公司債",
+        "特別股",
+        "普通股"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 57
+      }
+    },
+    {
+      "id": "investment-1150823-2-58",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 58 題】一般而言，當投資標的之報酬率越大時，投資人所必須承擔的風險會如何改變：",
+      "options": [
+        "越大",
+        "越小",
+        "不一定",
+        "相同"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 58
+      }
+    },
+    {
+      "id": "investment-1150823-2-59",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 59 題】國庫券與公債的重大差異是：",
+      "options": [
+        "倒帳風險",
+        "期限",
+        "稅負",
+        "收益率"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 59
+      }
+    },
+    {
+      "id": "investment-1150823-2-60",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 60 題】一般債券的風險有：",
+      "options": [
+        "信用風險",
+        "流動性風險",
+        "利率風險",
+        "以上皆是"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 60
+      }
+    },
+    {
+      "id": "investment-1150823-2-61",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 61 題】關於資本資產定價模型（CAPM）中，所有投資組合皆會：",
+      "options": [
+        "提供相同的報酬率",
+        "和效率投資組合落在同一條線上",
+        "提供相同的市場風險",
+        "均落在證券市場線上"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 61
+      }
+    },
+    {
+      "id": "investment-1150823-2-62",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 62 題】下列有關商業本票的敘述，何者為真？(A)目前我國貨幣市場上所交易的商業本票主要為交易性商業本票 (B)次級市場較不活絡(C)利率大致和銀行承兌匯票相差不多",
+      "options": [
+        "A、B",
+        "B、C",
+        "A、C",
+        "以上皆非"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 62
+      }
+    },
+    {
+      "id": "investment-1150823-2-63",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 63 題】請問無風險投資的貝他係數是多少？",
+      "options": [
+        "1",
+        "0",
+        "－1",
+        "沒有定義"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 63
+      }
+    },
+    {
+      "id": "investment-1150823-2-64",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 64 題】中華民國政府所發行的中央公債屬：",
+      "options": [
+        "公司債券",
+        "抵押債券",
+        "擔保債券",
+        "信用債券"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 64
+      }
+    },
+    {
+      "id": "investment-1150823-2-65",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 65 題】投資債券的利率風險又稱為：",
+      "options": [
+        "再投資風險",
+        "價格風險",
+        "信用風險",
+        "流動性風險"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 65
+      }
+    },
+    {
+      "id": "investment-1150823-2-66",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 66 題】公司股利成長率之值有下列何種情形時，就不可以應用股利成長模式來估計股價？",
+      "options": [
+        "低於股票要求報酬率",
+        "高於股票要求報酬率",
+        "大於0",
+        "不管公司股利成長率的值是多少，都可以使用股利成長模式估計股價"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 66
+      }
+    },
+    {
+      "id": "investment-1150823-2-67",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 67 題】如果投資人的風險趨避程度變大，將使證券市場線（SML）：",
+      "options": [
+        "平行移動",
+        "斜率改變",
+        "線上點的移動",
+        "無法判斷"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 67
+      }
+    },
+    {
+      "id": "investment-1150823-2-68",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 68 題】如果新消息發布，證券價格可以迅速且正確的調整，這表示市場具有：",
+      "options": [
+        "充分揭露性",
+        "穩健性",
+        "效果性",
+        "效率性"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 68
+      }
+    },
+    {
+      "id": "investment-1150823-2-69",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 69 題】以下何種不屬於普通股股東之基本權利？",
+      "options": [
+        "參與選舉權",
+        "優先認股權",
+        "盈餘優先分配權",
+        "剩餘財產分配權"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 69
+      }
+    },
+    {
+      "id": "investment-1150823-2-70",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 70 題】公司債的市價主要受到下列何者之影響：",
+      "options": [
+        "市場利率",
+        "票面利率",
+        "銀行短期活存利率",
+        "銀行長期活存利率"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 70
+      }
+    },
+    {
+      "id": "investment-1150823-2-71",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 71 題】當景氣對策信號由綠燈轉為黃紅燈，再轉為紅燈時，央行應會採取下列何種措施：",
+      "options": [
+        "調高重貼現率",
+        "寬鬆貨幣政策",
+        "增加公共投資",
+        "調降利率"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 71
+      }
+    },
+    {
+      "id": "investment-1150823-2-72",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 72 題】下列有關開放式共同基金的敘述，何者正確？(A)直接向基金公司申購或贖回(B)基金可投資比率為百分 之百(C)買賣價格為基金淨值",
+      "options": [
+        "A、B",
+        "B、C",
+        "A、C",
+        "以上皆非"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 72
+      }
+    },
+    {
+      "id": "investment-1150823-2-73",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 73 題】下列何者是本益比法的缺點？",
+      "options": [
+        "合理本益比的高低標準沒有一致性答案，常有爭議",
+        "當盈餘為負數時，本益比模式沒有意義",
+        "若盈餘很小時，本益比算出來可能很高",
+        "以上皆是"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 73
+      }
+    },
+    {
+      "id": "investment-1150823-2-74",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 74 題】殖利率等於息票利率（即票面利率）的債券稱為：",
+      "options": [
+        "折價債券",
+        "平價債券",
+        "溢價債券",
+        "以上皆非"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 74
+      }
+    },
+    {
+      "id": "investment-1150823-2-75",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 75 題】股票報酬率標準差愈大，則其風險：",
+      "options": [
+        "愈大",
+        "愈小",
+        "不一定",
+        "不變"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 75
+      }
+    },
+    {
+      "id": "investment-1150823-2-76",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 76 題】下列那些證券經常使用附買回的交易方式？",
+      "options": [
+        "公司債",
+        "股票",
+        "定期存款",
+        "短期票券"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 76
+      }
+    },
+    {
+      "id": "investment-1150823-2-77",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 77 題】假設以A 公司為資產標的物之賣權，其履約價格為600 元，該賣權權利金目前報價為20 元，同時該股 票價格為612 元，請問該賣權之時間價值為多少元？",
+      "options": [
+        "0 元",
+        "8 元",
+        "12 元",
+        "20 元"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 77
+      }
+    },
+    {
+      "id": "investment-1150823-2-78",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 78 題】有關選擇權特性，下列何者「錯誤」？",
+      "options": [
+        "買權的賣方是賣出選擇權並收取權利金",
+        "買權的賣方預期未來行情看漲",
+        "賣權的賣方之獲利有限，但損失很大",
+        "賣權的賣方有買進標的資產之義務"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 78
+      }
+    },
+    {
+      "id": "investment-1150823-2-79",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 79 題】投資風險可藉由投資組合分散降低的原因為：",
+      "options": [
+        "各證券存在有非系統性風險",
+        "各證券之相關係數小於1",
+        "可行集合（feasible set）曲線內彎",
+        "以上皆是"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 79
+      }
+    },
+    {
+      "id": "investment-1150823-2-80",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 80 題】銀行公會將基金風險收益等級編制為幾個等級？",
+      "options": [
+        "RR1、RR2、RR3、RR4",
+        "RR1、RR2、RR3、RR4、RR5",
+        "RR1、RR2、RR3、RR4、RR5、RR6",
+        "RR1、RR2、RR3、RR4、RR5、RR6、RR7"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 80
+      }
+    },
+    {
+      "id": "investment-1150823-2-81",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 81 題】中央銀行調降法定存款準備率對哪類金融機構最為有利？",
+      "options": [
+        "保險業",
+        "商業銀行",
+        "證券投資信託公司",
+        "證券公司"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 81
+      }
+    },
+    {
+      "id": "investment-1150823-2-82",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 82 題】期貨選擇權是一種？",
+      "options": [
+        "期貨",
+        "選擇權",
+        "遠期契約",
+        "以上皆是"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 82
+      }
+    },
+    {
+      "id": "investment-1150823-2-83",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 83 題】共同基金的優點是：",
+      "options": [
+        "專家管理",
+        "分散投資風險",
+        "人人均可投資",
+        "以上皆是"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 83
+      }
+    },
+    {
+      "id": "investment-1150823-2-84",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 84 題】下列何者不適用來決定債券的評等？",
+      "options": [
+        "利息保障倍數",
+        "流動比率",
+        "負債比率",
+        "股東人數"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 84
+      }
+    },
+    {
+      "id": "investment-1150823-2-85",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 85 題】下列何者是特別股相對於普通股較特別之處？",
+      "options": [
+        "特別股股東具有較普通股股東優先發放股利的權利",
+        "特別股股利通常是無法累積的",
+        "特別股具有較高的報酬率",
+        "特別股股東具有選擇權"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 85
+      }
+    },
+    {
+      "id": "investment-1150823-2-86",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 86 題】當某一公司流通在外債券的評等由BBB 升為A，此一公司債券價格因而上漲，則此舉最可能的現象為 何？",
+      "options": [
+        "違約風險減少、票面利率下降",
+        "流動性減少、殖利率下降",
+        "通貨膨脹風險減少、票面利率下降",
+        "違約風險減少、殖利率下降"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 86
+      }
+    },
+    {
+      "id": "investment-1150823-2-87",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 87 題】若弱式效率市場成立，則投資人無法利用何種資訊或分析進行投資，以獲得超額報酬：",
+      "options": [
+        "公開資訊",
+        "技術分析",
+        "任何資訊",
+        "以上皆非"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 87
+      }
+    },
+    {
+      "id": "investment-1150823-2-88",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 88 題】5 年期，面額為10,000 元，票面利率為8%，每半年付息的公債，目前殖利率為6%，試問每期的票面利 息是多少？",
+      "options": [
+        "800 元",
+        "600 元",
+        "400 元",
+        "300 元"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 88
+      }
+    },
+    {
+      "id": "investment-1150823-2-89",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 89 題】根據資本資產定價模型（CAPM），如果C 公司的貝他值為0.98，市場風險溢酬為5%，無風險利率為 3.2%。若無風險利率上升為4%，其他條件不變下，請問該公司的期望報酬率：",
+      "options": [
+        "增加",
+        "減少",
+        "不變",
+        "無法判斷"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 89
+      }
+    },
+    {
+      "id": "investment-1150823-2-90",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 90 題】中央銀行的政策中，下列何者會使貨幣供給減少：",
+      "options": [
+        "外匯市場上買入美元避免新臺幣過度升值",
+        "公開市場上買回國庫券",
+        "調降重貼現率",
+        "調高存款準備率"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 90
+      }
+    },
+    {
+      "id": "investment-1150823-2-91",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 91 題】商業銀行及其他金融機構為了在市場吸收短期閒置資金而發行的一種憑證稱為：",
+      "options": [
+        "銀行承兌匯票",
+        "商業本票",
+        "可轉讓定期存單",
+        "國庫券"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 91
+      }
+    },
+    {
+      "id": "investment-1150823-2-92",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 92 題】某服務業公司經理建議應採取多角化的經營策略，積極跨入電子產業，請問其建議係建立在何者基礎之 上？",
+      "options": [
+        "高風險高報酬",
+        "分散風險",
+        "增加投資報酬",
+        "以上皆非"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 92
+      }
+    },
+    {
+      "id": "investment-1150823-2-93",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 93 題】關於我國臺灣證券交易所編製的「發行量加權股價指數」，下列何者錯誤？",
+      "options": [
+        "其編製法是採用「加權指數」法",
+        "當個股除權時，指數不會變動",
+        "其較難做為基金經理人投資績效評量的標準",
+        "當個股除息時，指數不會變動"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 93
+      }
+    },
+    {
+      "id": "investment-1150823-2-94",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 94 題】下列何者非中央銀行增加貨幣供給的工具？",
+      "options": [
+        "調降重貼現率",
+        "降低法定存款準備率",
+        "買進債券",
+        "買入新臺幣、賣出美元"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 94
+      }
+    },
+    {
+      "id": "investment-1150823-2-95",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 95 題】下列何種債券之信用等級最高？",
+      "options": [
+        "北二高交通建設公債",
+        "上市公司無擔保公司債",
+        "上櫃公司有銀行擔保公司債",
+        "專業銀行金融債券"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 95
+      }
+    },
+    {
+      "id": "investment-1150823-2-96",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 96 題】一般投資要考慮的三個要素，包括時間、報酬與：",
+      "options": [
+        "成本",
+        "利潤",
+        "風險",
+        "景氣"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 96
+      }
+    },
+    {
+      "id": "investment-1150823-2-97",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 97 題】根據資本資產定價模型（CAPM），如果甲公司的貝他值大於1，則該公司的期望報酬率：",
+      "options": [
+        "大於市場報酬率",
+        "小於市場報酬率",
+        "等於市場報酬率",
+        "無法判斷"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 97
+      }
+    },
+    {
+      "id": "investment-1150823-2-98",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 98 題】下列有關期貨契約與遠期契約之相同處的敘述，何者為真？(A)均約定交易價格(B)均約定交易時日(C)均 約定交易數量",
+      "options": [
+        "A、B",
+        "B、C",
+        "A、C",
+        "A、B、C"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 98
+      }
+    },
+    {
+      "id": "investment-1150823-2-99",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【115/08/23 第二節 第 99 題】下列何種資產的投資風險最大？",
+      "options": [
+        "公債",
+        "國庫券",
+        "股票",
+        "期貨"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "115/08/23",
+        "subject": "第二節",
+        "number": 99
+      }
     }
   ]
 }

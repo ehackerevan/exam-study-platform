@@ -28,3 +28,9 @@ test('Inline multiple-choice practice requires the full answer set and ignores o
   const partial = practice(q);await partial.submit([0]);assert.equal(partial.progress.questionStats.q2.lastResult, false);
   const full = practice(q);await full.submit([2, 0]);assert.equal(full.progress.questionStats.q2.lastResult, true);
 });
+
+test('Official alternate answers remain single-choice; either alternative is correct', async () => {
+  const q={id:'official-alternates',question:'官方複數正解',type:'single-choice',options:['甲','乙','丙','丁'],answer:0,acceptedAnswers:[0,3]};
+  for(const value of [0,3]){const p=practice(q);await p.submit([value]);assert.equal(p.progress.questionStats[q.id].correctCount,1);assert(p.container.children[0].innerHTML.includes('A 或 D'));assert(!p.container.children[0].innerHTML.includes('type="checkbox"'));}
+  const p=practice(q);await p.submit([1]);assert.equal(p.progress.questionStats[q.id].wrongCount,1);
+});

@@ -1,0 +1,474 @@
+{
+  "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+  "baseline_commit": "6f3d25e800ec74cc07a3616e724a7d052c682dcd",
+  "checked_date_taipei": "2026-11-30",
+  "original_requested_readme": "考古題/官方來源_20261028/README.md",
+  "migrated_readme": "02_考古題與題庫/原始PDF原卷/其他測驗參考簡章/README.md",
+  "new_question_counts": {
+    "消費金融內控第50期": 130,
+    "衍生性金融商品第21期": 60,
+    "投資型保險115/08/23": 149,
+    "永續發展115-4缺漏補齊": 9
+  },
+  "same_content_across_prior_exams": {
+    "消費金融內控第50期": 83,
+    "衍生性金融商品第21期": 7,
+    "投資型保險115/08/23": 19
+  },
+  "quarantined_count": 1,
+  "corrections": [
+    {
+      "id": "financial-market-522",
+      "before_answer": 2,
+      "after_answer": 1,
+      "official_answer": 2,
+      "revision_date": "2026-11-02",
+      "source": "https://webline.sfi.org.tw/download/test_ftp/116金融市場常識題套修正公告.pdf",
+      "page": 1
+    },
+    {
+      "id": "financial-market-543",
+      "before_answer": 1,
+      "after_answer": 0,
+      "official_answer": 1,
+      "revision_date": "2026-11-02",
+      "source": "https://webline.sfi.org.tw/download/test_ftp/116金融市場常識題套修正公告.pdf",
+      "page": 1
+    },
+    {
+      "id": "past-63-practice-68",
+      "before_answer": 0,
+      "after_answer": 0,
+      "acceptedAnswers": [
+        0,
+        3
+      ],
+      "official_answer": "1、4",
+      "source": "https://service.tabf.org.tw/BEExam/Doc/ExamHistoryEdit/695007-3.pdf",
+      "page": 1,
+      "note": "單選題複數正解，擇一即可；維持原主答案與ID"
+    },
+    {
+      "id": "past-63-practice-69",
+      "before_answer": 2,
+      "after_answer": 2,
+      "acceptedAnswers": [
+        1,
+        2
+      ],
+      "official_answer": "2、3",
+      "source": "https://service.tabf.org.tw/BEExam/Doc/ExamHistoryEdit/695007-3.pdf",
+      "page": 1,
+      "note": "單選題複數正解，擇一即可；維持原主答案與ID"
+    },
+    {
+      "id": "esg-115-5-40",
+      "before_answer": 2,
+      "after_answer": 2,
+      "acceptedAnswers": [
+        0,
+        2
+      ],
+      "official_answer": "答1或3均給分",
+      "source": "https://service.tabf.org.tw/BEExam/Doc/ExamHistoryEdit/695012-2.pdf",
+      "page": 1,
+      "note": "新版官方答案表第40題黃色標示，單選擇一即可"
+    }
+  ],
+  "files": [
+    {
+      "file": "aml1-663417-1.pdf",
+      "source": "https://service.tabf.org.tw/BEExam/Doc/ExamHistoryEdit/663417-1.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "b248de88e6915328b2536dff973b16017f0ec964596e36731e105430f62d6e90",
+      "bytes": 811662,
+      "pages": 2,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "防制洗錢115年第1次"
+    },
+    {
+      "file": "aml1-663417-2.pdf",
+      "source": "https://service.tabf.org.tw/BEExam/Doc/ExamHistoryEdit/663417-2.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "f1705bc9f65e8539bfaaae941d980b082b4a0352d3096f3b115b7031b6bea958",
+      "bytes": 117611,
+      "pages": 1,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "防制洗錢115年第1次"
+    },
+    {
+      "file": "cf50-699275-1.pdf",
+      "source": "https://service.tabf.org.tw/BEExam/Doc/ExamHistoryEdit/699275-1.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "cdc2664ec18559ff1a71bf438b6cdfaa67651a5dd3db7674fba0e6ae38ecf07b",
+      "bytes": 697147,
+      "pages": 2,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "銀行內部控制與內部稽核（消費金融）第50期"
+    },
+    {
+      "file": "cf50-699275-2.pdf",
+      "source": "https://service.tabf.org.tw/BEExam/Doc/ExamHistoryEdit/699275-2.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "a80ff1e36c4c79d14a09e3526cfd24224adf7ffe331fb954f53806263dcdf05d",
+      "bytes": 644970,
+      "pages": 2,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "銀行內部控制與內部稽核（消費金融）第50期"
+    },
+    {
+      "file": "cf50-699275-3.pdf",
+      "source": "https://service.tabf.org.tw/BEExam/Doc/ExamHistoryEdit/699275-3.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "0151ece02fcb74a0b707bac8dd1e25cd7c997bdc172d81303a3b0a9cb2811d2b",
+      "bytes": 120992,
+      "pages": 1,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "銀行內部控制與內部稽核（消費金融）第50期"
+    },
+    {
+      "file": "der21-699277-1.pdf",
+      "source": "https://service.tabf.org.tw/BEExam/Doc/ExamHistoryEdit/699277-1.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "d4d753558ef230969573c8ad281a78e912312ad56ace2915117430e9cd1ceee0",
+      "bytes": 651014,
+      "pages": 2,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "衍生性金融商品第21期"
+    },
+    {
+      "file": "der21-699277-2.pdf",
+      "source": "https://service.tabf.org.tw/BEExam/Doc/ExamHistoryEdit/699277-2.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "416fe337c8ec236a775c92ee4c0f1e8f0e9ae18ee1c928d30dd9673eca796ef2",
+      "bytes": 93834,
+      "pages": 1,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "衍生性金融商品第21期"
+    },
+    {
+      "file": "esg-book-revisions.pdf",
+      "source": "https://webline.sfi.org.tw/download/test_ftp/esg.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "039b09d8fc111e33894ecaab8d05e53a2067204f2d65f734204224819312c81d",
+      "bytes": 239365,
+      "pages": 4,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "永續學習指南與題庫115年版（修訂至115/10/31）"
+    },
+    {
+      "file": "esg5-695012-1.pdf",
+      "source": "https://service.tabf.org.tw/BEExam/Doc/ExamHistoryEdit/695012-1.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "f18865713eaaa769720193d37a3f5b553d003fa4c5efe0963a809bc0730a04d3",
+      "bytes": 729310,
+      "pages": 2,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "永續發展115年第5次"
+    },
+    {
+      "file": "esg5-695012-2.pdf",
+      "source": "https://service.tabf.org.tw/BEExam/Doc/ExamHistoryEdit/695012-2.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "f8d11ef192743915820ce3ec5b1bd6893923dd47f3115908241154edfa138a99",
+      "bytes": 5193164,
+      "pages": 1,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "永續發展115年第5次"
+    },
+    {
+      "file": "ft22-695011-1.pdf",
+      "source": "https://service.tabf.org.tw/BEExam/Doc/ExamHistoryEdit/695011-1.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "df1bb6e3be12000b326523e4dcecd5cfc5a9cfa3733cb925d90d1e851c813933",
+      "bytes": 754200,
+      "pages": 2,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "金融科技力第22屆"
+    },
+    {
+      "file": "ft22-695011-2.pdf",
+      "source": "https://service.tabf.org.tw/BEExam/Doc/ExamHistoryEdit/695011-2.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "07af8fc646d8e03710acd1d7e27044d8cf6523fdd86c50e928dd32ee9aad41e2",
+      "bytes": 204318,
+      "pages": 1,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "金融科技力第22屆"
+    },
+    {
+      "file": "investment-677.pdf",
+      "source": "https://edu.tii.org.tw/exam/users/message_download/677",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "34aa366ee0d977855309f7a42d7baf6eff16d84c8e19ba7e8e9313f9ae3cc9d4",
+      "bytes": 398997,
+      "pages": 2,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "投資型保險115/08/23（第一／二節依檔名與逐題紀錄）"
+    },
+    {
+      "file": "investment-678.pdf",
+      "source": "https://edu.tii.org.tw/exam/users/message_download/678",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "4f0dcb9bb16350563d4531103c674ed8dec567b8ecf03d075ad4b1a407e64afd",
+      "bytes": 83313,
+      "pages": 1,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "投資型保險115/08/23（第一／二節依檔名與逐題紀錄）"
+    },
+    {
+      "file": "investment-679.pdf",
+      "source": "https://edu.tii.org.tw/exam/users/message_download/679",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "3a95fdd89bffba0f727e0929e523bf763198c4128c5551a5c2409213ee211267",
+      "bytes": 445423,
+      "pages": 4,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "投資型保險115/08/23（第一／二節依檔名與逐題紀錄）"
+    },
+    {
+      "file": "investment-680.pdf",
+      "source": "https://edu.tii.org.tw/exam/users/message_download/680",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "8710f9e752f043162a86a481fd2dec5c1b9bc8a8228dcfa93829f451a21576f3",
+      "bytes": 108106,
+      "pages": 1,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "投資型保險115/08/23（第一／二節依檔名與逐題紀錄）"
+    },
+    {
+      "file": "sfi-10.pdf",
+      "source": "https://webline.sfi.org.tw/download/test_ftp/職業道德-113.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "4418d672a718c40487cdd9ae2ecbd2bc9eeb7ce508a98c1cc427b679ff865610",
+      "bytes": 737484,
+      "pages": 49,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "金融市場常識與職業道德113年版"
+    },
+    {
+      "file": "sfi-11.pdf",
+      "source": "https://webline.sfi.org.tw/download/test_ftp/金融市場常識題套修正to公告(113.9.23).pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "2b994a01ce774fff0a92462dff0a2055a8cc110411f341762b879bdea14e7816",
+      "bytes": 59313,
+      "pages": 1,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "金融市場常識與職業道德113年版"
+    },
+    {
+      "file": "sfi-12.pdf",
+      "source": "https://webline.sfi.org.tw/download/test_ftp/116金融市場題庫NEW.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "095466a80b7a2eb9c171c239c3e5a0323518e2004d3f2bd312b4e7f1b617ce9d",
+      "bytes": 802390,
+      "pages": 34,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "金融市場常識與職業道德116年版"
+    },
+    {
+      "file": "sfi-13.pdf",
+      "source": "https://webline.sfi.org.tw/download/test_ftp/116職業道德題庫.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "1926413b2355389a089c342e4d117a198bfe04a844076b8c330367a925e209a1",
+      "bytes": 878702,
+      "pages": 47,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "金融市場常識與職業道德116年版"
+    },
+    {
+      "file": "sfi-14.pdf",
+      "source": "https://webline.sfi.org.tw/download/test_ftp/116金融市場常識題套修正公告.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "e914b457fb47e7fa141bf4051202ebfc6191473361b704fe93109ce531005826",
+      "bytes": 66648,
+      "pages": 1,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "金融市場常識與職業道德116年版"
+    },
+    {
+      "file": "sfi-9.pdf",
+      "source": "https://webline.sfi.org.tw/download/test_ftp/金融市場常識-113.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "7ff7e35be2dc2fd2fcc5fb19ae549cdea9f64100d30e3b94a89050da9ab057a5",
+      "bytes": 622709,
+      "pages": 29,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "金融市場常識與職業道德113年版"
+    },
+    {
+      "file": "tii-aml-674.pdf",
+      "source": "https://edu.tii.org.tw/exam/users/message_download/674",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "899b922d65b0c0e55d2b4e4333dee0c2eb3e1bda1f124d8dd87bd74b684ee8e5",
+      "bytes": 696713,
+      "pages": 4,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "防制洗錢115年第2次"
+    },
+    {
+      "file": "tii-aml-675.pdf",
+      "source": "https://edu.tii.org.tw/exam/users/message_download/675",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "84d1453454d7fd0f748b7d38fc5d22a43d577f92c1f1d3f2cb3733748118153e",
+      "bytes": 146154,
+      "pages": 1,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "防制洗錢115年第2次"
+    },
+    {
+      "file": "tii-esg-672.pdf",
+      "source": "https://edu.tii.org.tw/exam/users/message_download/672",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "673eab4fdf7ce8ab8ea5ebdffe848ae99ddbf173b28a5aa34ca216b087915ae1",
+      "bytes": 677770,
+      "pages": 4,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "永續發展115年第3次"
+    },
+    {
+      "file": "tii-esg-673.pdf",
+      "source": "https://edu.tii.org.tw/exam/users/message_download/673",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "2803701b058dfa455f2c18db0a26fc51d6727da0efadf4f74b7821cfd0d847f8",
+      "bytes": 105809,
+      "pages": 1,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "永續發展115年第3次"
+    },
+    {
+      "file": "trust63-695007-1.pdf",
+      "source": "https://service.tabf.org.tw/BEExam/Doc/ExamHistoryEdit/695007-1.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "c03f5b316923dd90dfe988fd8b8b2f5a94565723e65ac421370f87fcdfdfa848",
+      "bytes": 655898,
+      "pages": 2,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "信託第63期"
+    },
+    {
+      "file": "trust63-695007-2.pdf",
+      "source": "https://service.tabf.org.tw/BEExam/Doc/ExamHistoryEdit/695007-2.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "fa800fadee2e9abe221bf4d62379103ff7cc2dcf9261c978a19fbdd9ecdf6eb8",
+      "bytes": 669080,
+      "pages": 2,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "信託第63期"
+    },
+    {
+      "file": "trust63-695007-3.pdf",
+      "source": "https://service.tabf.org.tw/BEExam/Doc/ExamHistoryEdit/695007-3.pdf",
+      "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+      "sha256": "1ebf34c04e856edd44ece625892f2c9901f47544828133e40c6ed7c848d3dac7",
+      "bytes": 109326,
+      "pages": 1,
+      "storage": "PDF由.gitignore排除；只追蹤來源及逐題覆核紀錄",
+      "exam_or_version": "信託第63期"
+    },
+    {
+      "file": "sfi-esg-latest.pdf",
+      "source": "https://examweb.sfi.org.tw/Download/01/81.pdf",
+      "retrieved_at": "2026-11-30T09:29:18.280570+00:00",
+      "sha256": "2b58b8e936a3b442a5a599954db6f4083dca39376565bbbfdf88869c4a9eb301",
+      "bytes": 358728,
+      "pages": 4,
+      "exam_or_version": "永續115年第4次",
+      "storage": "PDF受.gitignore排除"
+    },
+    {
+      "file": "sfi-esg-latest-answers.pdf",
+      "source": "https://examweb.sfi.org.tw/Download/01/81a.pdf",
+      "retrieved_at": "2026-11-30T09:29:18.280570+00:00",
+      "sha256": "923782e96e443e07733ff37b1b1fd8f158661feb59f1b691174af33fd9ae60d7",
+      "bytes": 57378,
+      "pages": 1,
+      "exam_or_version": "永續115年第4次",
+      "storage": "PDF受.gitignore排除"
+    },
+    {
+      "file": "sfi-aml-latest.pdf",
+      "source": "https://examweb.sfi.org.tw/Download/01/99.pdf",
+      "retrieved_at": "2026-11-30T09:29:18.280570+00:00",
+      "sha256": "95a336c0c0a445bc3b433400b2edbdab78effabf1dc4610728f01df19885c9e9",
+      "bytes": 336273,
+      "pages": 7,
+      "exam_or_version": "防制洗錢114年第4次（以PDF標題為準，不以下載頁前一次標籤推定年度）",
+      "storage": "PDF受.gitignore排除"
+    },
+    {
+      "file": "sfi-aml-latest-answers.pdf",
+      "source": "https://examweb.sfi.org.tw/Download/01/99a.pdf",
+      "retrieved_at": "2026-11-30T09:29:18.280570+00:00",
+      "sha256": "c70d06d8c37649418ff5ce28bd6ff3fcd342f055e1189058de095385ec3a0429",
+      "bytes": 56120,
+      "pages": 1,
+      "exam_or_version": "防制洗錢114年第4次（以PDF標題為準，不以下載頁前一次標籤推定年度）",
+      "storage": "PDF受.gitignore排除"
+    }
+  ],
+  "exam_dates": {
+    "cf50": "2026-11-21",
+    "der21": "2026-11-21",
+    "investment-1150823": "2026-08-23"
+  },
+  "publication_dates": {
+    "cf50": "2026-11-23",
+    "der21": "2026-11-23",
+    "investment-answers": "2026-11-16",
+    "sfi-116-revision": "2026-11-02"
+  },
+  "limits": [
+    "正式練習只收核對原卷及官方答案表相符者；不是逐題現行法規法律審查。",
+    "保發答案檔公告115/11/16；場次及節次依官方下載頁115/8/23標籤對應，未把公告日當測驗日。",
+    "不同場次的相同內容保留各自來源ID；同場次題號禁止重複匯入。",
+    "信託63期新答案檔雜湊與20261028來源不同，已逐項比較130個答案欄位，兩題新增可接受答案。"
+  ],
+  "archive_existing_question_backfill": {
+    "永續發展": 80,
+    "金融科技力": 0
+  },
+  "archive_total_after": 8345,
+  "search_results": [
+    {
+      "course": "信託",
+      "result": "第63期已收錄；實務68、69新增可接受答案",
+      "official_source": "https://www.tabf.org.tw/LicenseHistoryExam.aspx?PHID=463"
+    },
+    {
+      "course": "金融科技力",
+      "result": "第22屆已收錄，PDF雜湊相同",
+      "official_source": "https://www.tabf.org.tw/LicenseHistoryExam.aspx?PHID=466"
+    },
+    {
+      "course": "消費金融",
+      "result": "第50期新增130題",
+      "official_source": "https://www.tabf.org.tw/LicenseHistoryExam.aspx?PHID=474"
+    },
+    {
+      "course": "永續發展",
+      "result": "115-5已收錄，第40題接受1或3；115-4補齊9題；115-6尚未舉行",
+      "official_source": "https://www.tabf.org.tw/LicenseHistoryExam.aspx?PHID=467"
+    },
+    {
+      "course": "防制洗錢",
+      "result": "無可確認新場次；證基會Node217前一次實際PDF為114-4，不冒用下載頁115年度標籤",
+      "official_source": "https://www.sfi.org.tw/Node?id=217"
+    },
+    {
+      "course": "金融常識及職業道德",
+      "result": "116版115/11/2更正522、543；113版維持",
+      "official_source": "https://webline.sfi.org.tw/T/ethics/download.asp"
+    },
+    {
+      "course": "投資型保險",
+      "result": "115/8/23取得150題，其中149題可收、1題待核",
+      "official_source": "https://edu.tii.org.tw/exam/users/exam_message/1"
+    },
+    {
+      "course": "衍生性金融商品",
+      "result": "第21期新增60題",
+      "official_source": "https://www.tabf.org.tw/LicenseHistoryExam.aspx?PHID=476"
+    }
+  ]
+}

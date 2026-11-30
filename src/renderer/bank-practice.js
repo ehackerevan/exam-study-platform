@@ -53,7 +53,7 @@
     const key = `${question.packId}:${question.id}`;
     const result = results.get(key);
     const submitted = !!result?.submitted;
-    const expected = String(question.answer).split(',').map(value => Number(value.trim()) - 1);
+    const expected = question.acceptedAnswers || String(question.answer).split(',').map(value => Number(value.trim()) - 1);
     const selected = result?.selected || [];
     const multiple = question.type === 'multiple-choice';
     const card = document.createElement('article'); card.className = embedded ? 'bank-saved-practice' : 'q-card';
@@ -63,7 +63,7 @@
       <p>本次作答保存為本機訪客進度。</p>
       <form><fieldset><legend>${multiple ? '請選出所有正確選項' : '請選擇一個答案'}</legend>
       <div class="chapter-inline-options">${question.options.map((option,index) => `<label class="option-item ${submitted && expected.includes(index) ? 'correct' : submitted && selected.includes(index) ? 'wrong' : ''}"><input type="${multiple ? 'checkbox' : 'radio'}" name="answer" value="${index}" ${selected.includes(index) ? 'checked' : ''} ${submitted ? 'disabled' : ''}><span>${String.fromCharCode(65 + index)}. ${escape(option)}</span></label>`).join('')}</div></fieldset>
-      <p class="bank-feedback" role="status" tabindex="-1">${submitted ? `${result.correct ? '作答正確' : '作答錯誤'}；正確答案：${expected.map(index => String.fromCharCode(65 + index)).join('、')}${result.saved ? '。' : '。進度儲存失敗，原有紀錄未覆寫。'}` : ''}</p>
+      <p class="bank-feedback" role="status" tabindex="-1">${submitted ? `${result.correct ? '作答正確' : '作答錯誤'}；正確答案：${expected.map(index => String.fromCharCode(65 + index)).join(question.acceptedAnswers?' 或 ':'、')}${result.saved ? '。' : '。進度儲存失敗，原有紀錄未覆寫。'}` : ''}</p>
       <button type="submit" class="btn btn-primary">${submitted ? '重新作答' : '送出答案'}</button>${result?.unsaved ? '<button type="button" class="btn btn-secondary" data-export-unsaved>匯出本頁未保存進度</button>' : ''}</form>`;
     const form = card.querySelector('form');
     const exportButton = form.querySelector('[data-export-unsaved]');
@@ -80,7 +80,7 @@
       }
       const values = [...form.querySelectorAll('input:checked')].map(input => Number(input.value));
       if (!values.length) { card.querySelector('.bank-feedback').textContent = '請先選擇答案。'; form.querySelector('input').focus(); return; }
-      const correct = values.length === expected.length && expected.every(value => values.includes(value));
+      const correct = question.acceptedAnswers ? values.length===1 && expected.includes(values[0]) : values.length === expected.length && expected.every(value => values.includes(value));
       let saved = false, unsaved = null;
       form.dataset.saving = 'true'; form.querySelector('button[type=submit]').disabled = true;
       try { await saveAnswer(question, correct); saved = true; } catch (error) { unsaved = error.unsavedProgress || null; }

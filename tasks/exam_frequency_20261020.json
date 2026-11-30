@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_on": "2026-11-23",
+  "generated_on": "2026-11-30",
   "scope": "六科清理後 canonical 題庫的每筆題目紀錄；信託來源為 full_exam_bank.json，其餘來源為 questions.json；重複題幹跨考期仍按各筆紀錄計數",
   "method": {
     "counting_grain": "每個 canonical source question ID；同一題幹若在不同考期重現，按每筆歷屆紀錄計數",
@@ -1345,12 +1345,12 @@
       "label": "金融科技力"
     },
     "消費金融內部控制與稽核重點教材": {
-      "question_record_count": 3249,
-      "unique_question_id_count": 3249,
+      "question_record_count": 3379,
+      "unique_question_id_count": 3379,
       "duplicate_question_id_count": 0,
-      "parsed_exam_metadata_count": 3249,
+      "parsed_exam_metadata_count": 3379,
       "unparsed_exam_metadata_count": 0,
-      "exam_session_count": 25,
+      "exam_session_count": 26,
       "invalid_answer_index_count": 0,
       "short_stem_at_most_10_characters_count": 1,
       "short_stem_sample_ids": [
@@ -1360,10 +1360,10 @@
       "records_in_collision_groups": 0,
       "extra_records_in_collision_groups": 0,
       "collision_samples": [],
-      "repeated_stem_across_exam_terms_group_count": 778,
-      "topic_classified_unique_question_count": 2028,
-      "topic_classification_coverage_percent": 62.42,
-      "unclassified_question_count": 1221,
+      "repeated_stem_across_exam_terms_group_count": 810,
+      "topic_classified_unique_question_count": 2120,
+      "topic_classification_coverage_percent": 62.74,
+      "unclassified_question_count": 1259,
       "unclassified_sample_ids": [
         "cf-25-法規-11",
         "cf-25-法規-14",
@@ -2597,7 +2597,45 @@
         "cf-28-實務-42",
         "cf-28-實務-68",
         "cf-28-實務-79",
-        "cf-28-實務-80"
+        "cf-28-實務-80",
+        "cf-50-法規-1",
+        "cf-50-法規-3",
+        "cf-50-法規-16",
+        "cf-50-法規-27",
+        "cf-50-法規-29",
+        "cf-50-法規-30",
+        "cf-50-法規-31",
+        "cf-50-法規-37",
+        "cf-50-法規-43",
+        "cf-50-法規-44",
+        "cf-50-法規-49",
+        "cf-50-法規-50",
+        "cf-50-實務-10",
+        "cf-50-實務-11",
+        "cf-50-實務-13",
+        "cf-50-實務-14",
+        "cf-50-實務-15",
+        "cf-50-實務-16",
+        "cf-50-實務-22",
+        "cf-50-實務-27",
+        "cf-50-實務-29",
+        "cf-50-實務-32",
+        "cf-50-實務-33",
+        "cf-50-實務-34",
+        "cf-50-實務-36",
+        "cf-50-實務-37",
+        "cf-50-實務-38",
+        "cf-50-實務-39",
+        "cf-50-實務-43",
+        "cf-50-實務-51",
+        "cf-50-實務-53",
+        "cf-50-實務-69",
+        "cf-50-實務-72",
+        "cf-50-實務-73",
+        "cf-50-實務-74",
+        "cf-50-實務-75",
+        "cf-50-實務-78",
+        "cf-50-實務-79"
       ],
       "unclassified_knowledge_point": "其他／未分類",
       "classification_method": "題幹與所有選項比對此程式列出的觀念詞；無關鍵詞命中時才使用已配置的一般教材章節備援分類。",
@@ -2605,9 +2643,9 @@
         {
           "rank": 1,
           "concept": "授信、徵信與擔保品",
-          "question_count": 829,
-          "share_of_all_records_percent": 25.52,
-          "exam_session_count": 25,
+          "question_count": 864,
+          "share_of_all_records_percent": 25.57,
+          "exam_session_count": 26,
           "question_ids": [
             "cf-25-法規-1",
             "cf-25-法規-4",
@@ -3437,7 +3475,42 @@
             "cf-28-實務-61",
             "cf-28-實務-66",
             "cf-28-實務-70",
-            "cf-28-實務-78"
+            "cf-28-實務-78",
+            "cf-50-法規-2",
+            "cf-50-法規-4",
+            "cf-50-法規-5",
+            "cf-50-法規-12",
+            "cf-50-法規-13",
+            "cf-50-法規-14",
+            "cf-50-法規-19",
+            "cf-50-法規-20",
+            "cf-50-法規-23",
+            "cf-50-法規-39",
+            "cf-50-法規-42",
+            "cf-50-法規-45",
+            "cf-50-法規-46",
+            "cf-50-實務-17",
+            "cf-50-實務-18",
+            "cf-50-實務-19",
+            "cf-50-實務-20",
+            "cf-50-實務-21",
+            "cf-50-實務-23",
+            "cf-50-實務-26",
+            "cf-50-實務-40",
+            "cf-50-實務-47",
+            "cf-50-實務-49",
+            "cf-50-實務-50",
+            "cf-50-實務-54",
+            "cf-50-實務-56",
+            "cf-50-實務-57",
+            "cf-50-實務-58",
+            "cf-50-實務-60",
+            "cf-50-實務-62",
+            "cf-50-實務-63",
+            "cf-50-實務-64",
+            "cf-50-實務-65",
+            "cf-50-實務-68",
+            "cf-50-實務-77"
           ],
           "sample_question_ids": [
             "cf-25-法規-1",
@@ -3450,9 +3523,9 @@
         {
           "rank": 2,
           "concept": "內部控制與內部稽核",
-          "question_count": 586,
-          "share_of_all_records_percent": 18.04,
-          "exam_session_count": 25,
+          "question_count": 619,
+          "share_of_all_records_percent": 18.32,
+          "exam_session_count": 26,
           "question_ids": [
             "cf-25-法規-2",
             "cf-25-法規-3",
@@ -4039,7 +4112,40 @@
             "cf-28-實務-32",
             "cf-28-實務-69",
             "cf-28-實務-75",
-            "cf-28-實務-77"
+            "cf-28-實務-77",
+            "cf-50-法規-6",
+            "cf-50-法規-7",
+            "cf-50-法規-8",
+            "cf-50-法規-9",
+            "cf-50-法規-10",
+            "cf-50-法規-11",
+            "cf-50-法規-15",
+            "cf-50-法規-24",
+            "cf-50-法規-28",
+            "cf-50-法規-32",
+            "cf-50-法規-36",
+            "cf-50-法規-38",
+            "cf-50-法規-40",
+            "cf-50-法規-48",
+            "cf-50-實務-1",
+            "cf-50-實務-2",
+            "cf-50-實務-3",
+            "cf-50-實務-4",
+            "cf-50-實務-5",
+            "cf-50-實務-6",
+            "cf-50-實務-7",
+            "cf-50-實務-8",
+            "cf-50-實務-25",
+            "cf-50-實務-28",
+            "cf-50-實務-30",
+            "cf-50-實務-31",
+            "cf-50-實務-41",
+            "cf-50-實務-44",
+            "cf-50-實務-45",
+            "cf-50-實務-55",
+            "cf-50-實務-61",
+            "cf-50-實務-62",
+            "cf-50-實務-76"
           ],
           "sample_question_ids": [
             "cf-25-法規-2",
@@ -4052,9 +4158,9 @@
         {
           "rank": 3,
           "concept": "信用卡與循環信用",
-          "question_count": 456,
-          "share_of_all_records_percent": 14.04,
-          "exam_session_count": 25,
+          "question_count": 472,
+          "share_of_all_records_percent": 13.97,
+          "exam_session_count": 26,
           "question_ids": [
             "cf-25-法規-9",
             "cf-25-法規-38",
@@ -4511,7 +4617,23 @@
             "cf-28-實務-71",
             "cf-28-實務-73",
             "cf-28-實務-74",
-            "cf-28-實務-76"
+            "cf-28-實務-76",
+            "cf-50-法規-20",
+            "cf-50-法規-21",
+            "cf-50-法規-22",
+            "cf-50-法規-41",
+            "cf-50-法規-47",
+            "cf-50-實務-9",
+            "cf-50-實務-12",
+            "cf-50-實務-42",
+            "cf-50-實務-48",
+            "cf-50-實務-50",
+            "cf-50-實務-52",
+            "cf-50-實務-54",
+            "cf-50-實務-58",
+            "cf-50-實務-70",
+            "cf-50-實務-71",
+            "cf-50-實務-77"
           ],
           "sample_question_ids": [
             "cf-25-法規-9",
@@ -4524,9 +4646,9 @@
         {
           "rank": 4,
           "concept": "銀行作業、委外與風險管理",
-          "question_count": 397,
-          "share_of_all_records_percent": 12.22,
-          "exam_session_count": 25,
+          "question_count": 408,
+          "share_of_all_records_percent": 12.07,
+          "exam_session_count": 26,
           "question_ids": [
             "cf-25-法規-8",
             "cf-25-法規-12",
@@ -4924,7 +5046,18 @@
             "cf-28-法規-40",
             "cf-28-法規-41",
             "cf-28-實務-30",
-            "cf-28-實務-55"
+            "cf-28-實務-55",
+            "cf-50-法規-14",
+            "cf-50-法規-17",
+            "cf-50-法規-18",
+            "cf-50-法規-19",
+            "cf-50-法規-25",
+            "cf-50-法規-26",
+            "cf-50-實務-24",
+            "cf-50-實務-46",
+            "cf-50-實務-68",
+            "cf-50-實務-71",
+            "cf-50-實務-80"
           ],
           "sample_question_ids": [
             "cf-25-法規-8",
@@ -4937,9 +5070,9 @@
         {
           "rank": 5,
           "concept": "逾期放款、催收與呆帳",
-          "question_count": 274,
-          "share_of_all_records_percent": 8.43,
-          "exam_session_count": 25,
+          "question_count": 286,
+          "share_of_all_records_percent": 8.46,
+          "exam_session_count": 26,
           "question_ids": [
             "cf-25-法規-39",
             "cf-25-法規-40",
@@ -5214,7 +5347,19 @@
             "cf-28-實務-63",
             "cf-28-實務-67",
             "cf-28-實務-72",
-            "cf-28-實務-78"
+            "cf-28-實務-78",
+            "cf-50-法規-12",
+            "cf-50-法規-13",
+            "cf-50-法規-17",
+            "cf-50-法規-22",
+            "cf-50-實務-18",
+            "cf-50-實務-49",
+            "cf-50-實務-57",
+            "cf-50-實務-58",
+            "cf-50-實務-59",
+            "cf-50-實務-63",
+            "cf-50-實務-66",
+            "cf-50-實務-67"
           ],
           "sample_question_ids": [
             "cf-25-法規-39",
@@ -5227,9 +5372,9 @@
         {
           "rank": 6,
           "concept": "消費者保護與個資",
-          "question_count": 50,
-          "share_of_all_records_percent": 1.54,
-          "exam_session_count": 21,
+          "question_count": 54,
+          "share_of_all_records_percent": 1.6,
+          "exam_session_count": 22,
           "question_ids": [
             "cf-25-法規-21",
             "cf-25-實務-80",
@@ -5280,7 +5425,11 @@
             "cf-27-實務-41",
             "cf-27-實務-69",
             "cf-28-法規-21",
-            "cf-28-法規-42"
+            "cf-28-法規-42",
+            "cf-50-法規-33",
+            "cf-50-法規-34",
+            "cf-50-法規-35",
+            "cf-50-實務-35"
           ],
           "sample_question_ids": [
             "cf-25-法規-21",
@@ -5293,9 +5442,9 @@
         {
           "rank": 7,
           "concept": "防制洗錢與交易監控",
-          "question_count": 27,
+          "question_count": 28,
           "share_of_all_records_percent": 0.83,
-          "exam_session_count": 14,
+          "exam_session_count": 15,
           "question_ids": [
             "cf-25-法規-8",
             "cf-25-法規-10",
@@ -5323,7 +5472,8 @@
             "cf-49-法規-39",
             "cf-49-實務-37",
             "cf-27-法規-17",
-            "cf-28-法規-18"
+            "cf-28-法規-18",
+            "cf-50-法規-18"
           ],
           "sample_question_ids": [
             "cf-25-法規-8",
@@ -5338,9 +5488,9 @@
         {
           "rank": 1,
           "law_or_rule": "金融控股公司及銀行業內部控制及稽核制度實施辦法",
-          "question_count": 186,
-          "share_of_all_records_percent": 5.72,
-          "exam_session_count": 25,
+          "question_count": 193,
+          "share_of_all_records_percent": 5.71,
+          "exam_session_count": 26,
           "question_ids": [
             "cf-25-法規-3",
             "cf-25-法規-6",
@@ -5527,7 +5677,14 @@
             "cf-28-法規-6",
             "cf-28-法規-7",
             "cf-28-法規-8",
-            "cf-28-法規-12"
+            "cf-28-法規-12",
+            "cf-50-法規-7",
+            "cf-50-法規-8",
+            "cf-50-法規-9",
+            "cf-50-法規-10",
+            "cf-50-法規-11",
+            "cf-50-實務-55",
+            "cf-50-實務-62"
           ],
           "sample_question_ids": [
             "cf-25-法規-3",
@@ -5540,9 +5697,9 @@
         {
           "rank": 2,
           "law_or_rule": "銀行法",
-          "question_count": 150,
+          "question_count": 156,
           "share_of_all_records_percent": 4.62,
-          "exam_session_count": 25,
+          "exam_session_count": 26,
           "question_ids": [
             "cf-25-法規-1",
             "cf-25-法規-22",
@@ -5693,7 +5850,13 @@
             "cf-27-實務-28",
             "cf-28-法規-1",
             "cf-28-法規-2",
-            "cf-28-法規-47"
+            "cf-28-法規-47",
+            "cf-50-法規-1",
+            "cf-50-法規-2",
+            "cf-50-法規-4",
+            "cf-50-法規-46",
+            "cf-50-法規-47",
+            "cf-50-實務-3"
           ],
           "sample_question_ids": [
             "cf-25-法規-1",
@@ -5706,9 +5869,9 @@
         {
           "rank": 3,
           "law_or_rule": "信用卡業務機構管理辦法",
-          "question_count": 71,
+          "question_count": 74,
           "share_of_all_records_percent": 2.19,
-          "exam_session_count": 25,
+          "exam_session_count": 26,
           "question_ids": [
             "cf-25-法規-38",
             "cf-25-實務-44",
@@ -5780,7 +5943,10 @@
             "cf-27-法規-20",
             "cf-27-法規-21",
             "cf-28-法規-19",
-            "cf-28-實務-46"
+            "cf-28-實務-46",
+            "cf-50-法規-21",
+            "cf-50-法規-22",
+            "cf-50-法規-41"
           ],
           "sample_question_ids": [
             "cf-25-法規-38",
@@ -5793,9 +5959,9 @@
         {
           "rank": 4,
           "law_or_rule": "中華民國銀行公會會員徵信準則",
-          "question_count": 36,
-          "share_of_all_records_percent": 1.11,
-          "exam_session_count": 23,
+          "question_count": 37,
+          "share_of_all_records_percent": 1.09,
+          "exam_session_count": 24,
           "question_ids": [
             "cf-25-法規-13",
             "cf-25-法規-41",
@@ -5832,7 +5998,8 @@
             "cf-27-法規-24",
             "cf-28-法規-22",
             "cf-28-法規-23",
-            "cf-28-法規-24"
+            "cf-28-法規-24",
+            "cf-50-法規-23"
           ],
           "sample_question_ids": [
             "cf-25-法規-13",
@@ -5845,9 +6012,9 @@
         {
           "rank": 5,
           "law_or_rule": "金融控股公司法",
-          "question_count": 33,
-          "share_of_all_records_percent": 1.02,
-          "exam_session_count": 21,
+          "question_count": 34,
+          "share_of_all_records_percent": 1.01,
+          "exam_session_count": 22,
           "question_ids": [
             "cf-25-法規-24",
             "cf-25-法規-26",
@@ -5881,7 +6048,8 @@
             "cf-49-法規-5",
             "cf-27-法規-4",
             "cf-28-法規-3",
-            "cf-28-法規-4"
+            "cf-28-法規-4",
+            "cf-50-法規-3"
           ],
           "sample_question_ids": [
             "cf-25-法規-24",
@@ -5894,9 +6062,9 @@
         {
           "rank": 6,
           "law_or_rule": "金融同業間遭歹徒詐騙案件通報要點",
-          "question_count": 29,
-          "share_of_all_records_percent": 0.89,
-          "exam_session_count": 22,
+          "question_count": 32,
+          "share_of_all_records_percent": 0.95,
+          "exam_session_count": 23,
           "question_ids": [
             "cf-25-法規-8",
             "cf-26-法規-9",
@@ -5926,7 +6094,10 @@
             "cf-49-法規-20",
             "cf-27-法規-18",
             "cf-28-法規-17",
-            "cf-28-法規-41"
+            "cf-28-法規-41",
+            "cf-50-法規-17",
+            "cf-50-法規-18",
+            "cf-50-法規-19"
           ],
           "sample_question_ids": [
             "cf-25-法規-8",
@@ -5939,9 +6110,9 @@
         {
           "rank": 7,
           "law_or_rule": "銀行資產評估損失準備提列及逾期放款催收款呆帳處理辦法",
-          "question_count": 26,
-          "share_of_all_records_percent": 0.8,
-          "exam_session_count": 17,
+          "question_count": 28,
+          "share_of_all_records_percent": 0.83,
+          "exam_session_count": 18,
           "question_ids": [
             "cf-25-實務-25",
             "cf-25-實務-52",
@@ -5968,7 +6139,9 @@
             "cf-49-實務-53",
             "cf-49-實務-68",
             "cf-27-實務-44",
-            "cf-28-實務-52"
+            "cf-28-實務-52",
+            "cf-50-法規-13",
+            "cf-50-實務-49"
           ],
           "sample_question_ids": [
             "cf-25-實務-25",
@@ -5981,9 +6154,9 @@
         {
           "rank": 8,
           "law_or_rule": "中華民國銀行公會會員授信準則",
-          "question_count": 19,
-          "share_of_all_records_percent": 0.58,
-          "exam_session_count": 14,
+          "question_count": 20,
+          "share_of_all_records_percent": 0.59,
+          "exam_session_count": 15,
           "question_ids": [
             "cf-26-實務-24",
             "cf-30-實務-23",
@@ -6003,7 +6176,8 @@
             "cf-48-實務-20",
             "cf-49-實務-17",
             "cf-27-實務-22",
-            "cf-27-實務-25"
+            "cf-27-實務-25",
+            "cf-50-實務-20"
           ],
           "sample_question_ids": [
             "cf-26-實務-24",
@@ -6016,9 +6190,9 @@
         {
           "rank": 9,
           "law_or_rule": "金融機構作業委託他人處理內部作業制度及程序辦法",
-          "question_count": 15,
-          "share_of_all_records_percent": 0.46,
-          "exam_session_count": 12,
+          "question_count": 17,
+          "share_of_all_records_percent": 0.5,
+          "exam_session_count": 13,
           "question_ids": [
             "cf-34-法規-16",
             "cf-35-法規-15",
@@ -6034,7 +6208,9 @@
             "cf-48-法規-16",
             "cf-27-實務-74",
             "cf-28-法規-40",
-            "cf-28-實務-55"
+            "cf-28-實務-55",
+            "cf-50-法規-14",
+            "cf-50-實務-71"
           ],
           "sample_question_ids": [
             "cf-34-法規-16",
@@ -6116,10 +6292,10 @@
       "label": "消費金融內部控制與稽核"
     },
     "永續發展基礎能力重點教材": {
-      "question_record_count": 1307,
-      "unique_question_id_count": 1307,
+      "question_record_count": 1316,
+      "unique_question_id_count": 1316,
       "duplicate_question_id_count": 0,
-      "parsed_exam_metadata_count": 1307,
+      "parsed_exam_metadata_count": 1316,
       "unparsed_exam_metadata_count": 0,
       "exam_session_count": 17,
       "invalid_answer_index_count": 0,
@@ -6222,9 +6398,9 @@
           ]
         }
       ],
-      "repeated_stem_across_exam_terms_group_count": 259,
-      "topic_classified_unique_question_count": 840,
-      "topic_classification_coverage_percent": 64.27,
+      "repeated_stem_across_exam_terms_group_count": 262,
+      "topic_classified_unique_question_count": 849,
+      "topic_classification_coverage_percent": 64.51,
       "unclassified_question_count": 467,
       "unclassified_sample_ids": [
         "esg-113-1-7",
@@ -6714,7 +6890,7 @@
           "rank": 1,
           "concept": "永續資訊揭露準則與反漂綠",
           "question_count": 326,
-          "share_of_all_records_percent": 24.94,
+          "share_of_all_records_percent": 24.77,
           "exam_session_count": 17,
           "question_ids": [
             "esg-113-1-14",
@@ -7055,8 +7231,8 @@
         {
           "rank": 2,
           "concept": "ESG與永續治理",
-          "question_count": 312,
-          "share_of_all_records_percent": 23.87,
+          "question_count": 314,
+          "share_of_all_records_percent": 23.86,
           "exam_session_count": 17,
           "question_ids": [
             "esg-113-1-1",
@@ -7370,7 +7546,9 @@
             "esg-115-5-71",
             "esg-115-5-73",
             "esg-115-5-78",
-            "esg-115-5-80"
+            "esg-115-5-80",
+            "esg-115-4-7",
+            "esg-115-4-11"
           ],
           "sample_question_ids": [
             "esg-113-1-1",
@@ -7383,8 +7561,8 @@
         {
           "rank": 3,
           "concept": "溫室氣體盤查、查驗與確信",
-          "question_count": 199,
-          "share_of_all_records_percent": 15.23,
+          "question_count": 200,
+          "share_of_all_records_percent": 15.2,
           "exam_session_count": 17,
           "question_ids": [
             "esg-113-1-6",
@@ -7585,7 +7763,8 @@
             "esg-115-5-45",
             "esg-115-5-51",
             "esg-115-5-55",
-            "esg-115-5-59"
+            "esg-115-5-59",
+            "esg-115-4-49"
           ],
           "sample_question_ids": [
             "esg-113-1-6",
@@ -7599,7 +7778,7 @@
           "rank": 4,
           "concept": "永續金融、債券與責任投資",
           "question_count": 141,
-          "share_of_all_records_percent": 10.79,
+          "share_of_all_records_percent": 10.71,
           "exam_session_count": 17,
           "question_ids": [
             "esg-113-1-22",
@@ -7755,8 +7934,8 @@
         {
           "rank": 5,
           "concept": "氣候公約與轉型政策",
-          "question_count": 67,
-          "share_of_all_records_percent": 5.13,
+          "question_count": 70,
+          "share_of_all_records_percent": 5.32,
           "exam_session_count": 17,
           "question_ids": [
             "esg-113-1-6",
@@ -7825,7 +8004,10 @@
             "esg-115-4-23",
             "esg-original-2026-01",
             "esg-115-5-1",
-            "esg-115-5-16"
+            "esg-115-5-16",
+            "esg-115-4-4",
+            "esg-115-4-15",
+            "esg-115-4-57"
           ],
           "sample_question_ids": [
             "esg-113-1-6",
@@ -7838,8 +8020,8 @@
         {
           "rank": 6,
           "concept": "碳定價、碳費與碳交易",
-          "question_count": 61,
-          "share_of_all_records_percent": 4.67,
+          "question_count": 62,
+          "share_of_all_records_percent": 4.71,
           "exam_session_count": 17,
           "question_ids": [
             "esg-113-1-10",
@@ -7902,7 +8084,8 @@
             "esg-115-5-5",
             "esg-115-5-8",
             "esg-115-5-15",
-            "esg-115-5-73"
+            "esg-115-5-73",
+            "esg-115-4-9"
           ],
           "sample_question_ids": [
             "esg-113-1-10",
@@ -7916,7 +8099,7 @@
           "rank": 7,
           "concept": "溫室氣體盤查與碳定價（章節未細分）",
           "question_count": 4,
-          "share_of_all_records_percent": 0.31,
+          "share_of_all_records_percent": 0.3,
           "exam_session_count": 4,
           "question_ids": [
             "esg-113-4-74",
@@ -7934,16 +8117,20 @@
         {
           "rank": 8,
           "concept": "社會與治理風險、第三方確信及永續保險",
-          "question_count": 2,
-          "share_of_all_records_percent": 0.15,
-          "exam_session_count": 1,
+          "question_count": 4,
+          "share_of_all_records_percent": 0.3,
+          "exam_session_count": 2,
           "question_ids": [
             "esg-original-2026-16",
-            "esg-original-2026-18"
+            "esg-original-2026-18",
+            "esg-115-4-25",
+            "esg-115-4-67"
           ],
           "sample_question_ids": [
             "esg-original-2026-16",
-            "esg-original-2026-18"
+            "esg-original-2026-18",
+            "esg-115-4-25",
+            "esg-115-4-67"
           ]
         }
       ],
@@ -7952,7 +8139,7 @@
           "rank": 1,
           "law_or_rule": "上市櫃公司永續發展實務守則",
           "question_count": 32,
-          "share_of_all_records_percent": 2.45,
+          "share_of_all_records_percent": 2.43,
           "exam_session_count": 16,
           "question_ids": [
             "esg-113-1-3",
@@ -8000,7 +8187,7 @@
           "rank": 2,
           "law_or_rule": "上市公司編製與申報永續報告書作業辦法",
           "question_count": 26,
-          "share_of_all_records_percent": 1.99,
+          "share_of_all_records_percent": 1.98,
           "exam_session_count": 12,
           "question_ids": [
             "esg-113-1-26",
@@ -8040,9 +8227,44 @@
         },
         {
           "rank": 3,
+          "law_or_rule": "巴黎協定",
+          "question_count": 19,
+          "share_of_all_records_percent": 1.44,
+          "exam_session_count": 13,
+          "question_ids": [
+            "esg-113-2-79",
+            "esg-113-3-14",
+            "esg-113-3-80",
+            "esg-113-4-11",
+            "esg-113-5-67",
+            "esg-114-1-16",
+            "esg-114-4-13-720",
+            "esg-114-4-19-726",
+            "esg-114-5-5",
+            "esg-114-5-23",
+            "esg-114-6-4",
+            "esg-115-1-75",
+            "esg-115-1-80",
+            "esg-115-2-19",
+            "esg-115-3-4",
+            "esg-115-3-20",
+            "esg-original-2026-01",
+            "esg-115-4-4",
+            "esg-115-4-15"
+          ],
+          "sample_question_ids": [
+            "esg-113-2-79",
+            "esg-113-3-14",
+            "esg-113-3-80",
+            "esg-113-4-11",
+            "esg-113-5-67"
+          ]
+        },
+        {
+          "rank": 4,
           "law_or_rule": "永續金融揭露規範（SFDR）",
           "question_count": 18,
-          "share_of_all_records_percent": 1.38,
+          "share_of_all_records_percent": 1.37,
           "exam_session_count": 13,
           "question_ids": [
             "esg-113-1-22",
@@ -8073,43 +8295,41 @@
           ]
         },
         {
-          "rank": 4,
-          "law_or_rule": "巴黎協定",
-          "question_count": 17,
-          "share_of_all_records_percent": 1.3,
-          "exam_session_count": 12,
+          "rank": 5,
+          "law_or_rule": "聯合國氣候變化綱要公約",
+          "question_count": 15,
+          "share_of_all_records_percent": 1.14,
+          "exam_session_count": 11,
           "question_ids": [
-            "esg-113-2-79",
-            "esg-113-3-14",
-            "esg-113-3-80",
-            "esg-113-4-11",
-            "esg-113-5-67",
-            "esg-114-1-16",
-            "esg-114-4-13-720",
-            "esg-114-4-19-726",
-            "esg-114-5-5",
-            "esg-114-5-23",
-            "esg-114-6-4",
-            "esg-115-1-75",
-            "esg-115-1-80",
-            "esg-115-2-19",
-            "esg-115-3-4",
-            "esg-115-3-20",
-            "esg-original-2026-01"
+            "esg-113-2-1",
+            "esg-113-2-22",
+            "esg-113-2-23",
+            "esg-113-3-22",
+            "esg-113-4-8",
+            "esg-113-5-3",
+            "esg-113-5-24",
+            "esg-114-4-1-708",
+            "esg-114-5-13",
+            "esg-114-6-6",
+            "esg-114-6-23",
+            "esg-115-1-8",
+            "esg-115-3-24",
+            "esg-115-5-1",
+            "esg-115-4-57"
           ],
           "sample_question_ids": [
-            "esg-113-2-79",
-            "esg-113-3-14",
-            "esg-113-3-80",
-            "esg-113-4-11",
-            "esg-113-5-67"
+            "esg-113-2-1",
+            "esg-113-2-22",
+            "esg-113-2-23",
+            "esg-113-3-22",
+            "esg-113-4-8"
           ]
         },
         {
-          "rank": 5,
+          "rank": 6,
           "law_or_rule": "氣候變遷因應法（含舊稱溫室氣體減量及管理法）",
           "question_count": 14,
-          "share_of_all_records_percent": 1.07,
+          "share_of_all_records_percent": 1.06,
           "exam_session_count": 11,
           "question_ids": [
             "esg-113-1-6",
@@ -8133,36 +8353,6 @@
             "esg-113-3-54",
             "esg-113-5-8",
             "esg-114-1-23"
-          ]
-        },
-        {
-          "rank": 6,
-          "law_or_rule": "聯合國氣候變化綱要公約",
-          "question_count": 14,
-          "share_of_all_records_percent": 1.07,
-          "exam_session_count": 10,
-          "question_ids": [
-            "esg-113-2-1",
-            "esg-113-2-22",
-            "esg-113-2-23",
-            "esg-113-3-22",
-            "esg-113-4-8",
-            "esg-113-5-3",
-            "esg-113-5-24",
-            "esg-114-4-1-708",
-            "esg-114-5-13",
-            "esg-114-6-6",
-            "esg-114-6-23",
-            "esg-115-1-8",
-            "esg-115-3-24",
-            "esg-115-5-1"
-          ],
-          "sample_question_ids": [
-            "esg-113-2-1",
-            "esg-113-2-22",
-            "esg-113-2-23",
-            "esg-113-3-22",
-            "esg-113-4-8"
           ]
         },
         {

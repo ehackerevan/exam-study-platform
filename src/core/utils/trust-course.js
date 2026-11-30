@@ -35,6 +35,7 @@ export function loadTrustCourse(sourceDir) {
         question: question.stem,
         options: question.options,
         answer: question.answer,
+        ...(question.acceptedAnswers ? {acceptedAnswers:question.acceptedAnswers} : {}),
         sourceExam: { term: `第 ${question.term} 屆`, subject: question.subject, number: question.number },
         ...(featured.get(`${question.term}|${question.subject}|${question.number}`) || {})
       };

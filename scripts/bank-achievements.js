@@ -28,8 +28,8 @@ export function attachBankAchievements(html) {
       const rawKey = key(category, question.period, question.subject, question.number);
       const matches = exams.get(key(category, question.period, subject || question.subject, question.number));
       if (rawCounts.get(rawKey) !== 1 || matches?.length !== 1) continue;
-      const canonical = matches[0], expected = (Array.isArray(canonical.answer) ? canonical.answer : [canonical.answer]).map(value => value + 1).sort().join(',');
-      if (String(question.answer).split(',').map(value => Number(value.trim())).sort().join(',') !== expected || JSON.stringify(question.options) !== JSON.stringify(canonical.options)) continue;
+      const canonical = matches[0], expected = (canonical.acceptedAnswers || (Array.isArray(canonical.answer) ? canonical.answer : [canonical.answer])).map(value => value + 1).sort().join(',');
+      if ((question.acceptedAnswers ? question.acceptedAnswers.map(value=>value+1) : String(question.answer).split(',').map(value => Number(value.trim()))).sort().join(',') !== expected || JSON.stringify(question.options) !== JSON.stringify(canonical.options)) continue;
       links[rawKey] = {id:canonical.id, packId:pack.id, contentVersion:pack.contentVersion, studyHref:file + '?view=quiz'};
     }
   }
@@ -53,7 +53,7 @@ export function attachBankAchievements(html) {
       const {hidden,unreadable,snapshot}=readHidden();hiddenSnapshot=snapshot;
       const visible=list.filter(q=>{const match=links[key(q)];return !match||!hidden.get(match.packId)?.has(match.id);});
       hiddenNote.textContent='依本機訪客紀錄排除已隱藏題號；僅適用可對照的題目，其他考期題號不連帶隱藏。'+(list.length>visible.length?' 本次排除 '+(list.length-visible.length)+' 題。':'')+(unreadable?' 部分進度無法讀取，相關題目暫時顯示；原紀錄未覆寫。':'');
-      original(visible);const cards=[...document.querySelectorAll('#questionsContainer>.q-card')];visible.slice(0,300).forEach((q,i)=>{const match=links[key(q)];if(match&&cards[i]){const card=cards[i];card.dataset.savedPractice='true';card.querySelector('.options-list').replaceWith(window.StudyBankPractice.createCard({...q,...match},true));card.querySelector('.btn-reveal').onclick=()=>{const expected=String(q.answer).split(',').map(x=>Number(x.trim())-1);card.querySelectorAll('label').forEach((label,index)=>{if(expected.includes(index))label.classList.add('correct');});const feedback=card.querySelector('.bank-feedback');feedback.textContent='標準答案：'+expected.map(i=>String.fromCharCode(65+i)).join('、')+'。查看答案不計入學習進度。';};}});window.StudyBankPractice.updateScore();
+      original(visible);const cards=[...document.querySelectorAll('#questionsContainer>.q-card')];visible.slice(0,300).forEach((q,i)=>{const match=links[key(q)];if(match&&cards[i]){const card=cards[i];card.dataset.savedPractice='true';card.querySelector('.options-list').replaceWith(window.StudyBankPractice.createCard({...q,...match},true));card.querySelector('.btn-reveal').onclick=()=>{const expected=q.acceptedAnswers || String(q.answer).split(',').map(x=>Number(x.trim())-1);card.querySelectorAll('label').forEach((label,index)=>{if(expected.includes(index))label.classList.add('correct');});const feedback=card.querySelector('.bank-feedback');feedback.textContent='標準答案：'+expected.map(i=>String.fromCharCode(65+i)).join(q.acceptedAnswers?' 或 ':'、')+'。查看答案不計入學習進度。';};}});window.StudyBankPractice.updateScore();
     };
     const refreshHidden=()=>{if(readHidden().snapshot!==hiddenSnapshot)applyFilters();};
     window.addEventListener('storage',event=>{if(event.key===null||packs.some(pack=>event.key==='study-pack.'+pack.id+'.progress'))refreshHidden();});window.addEventListener('focus',refreshHidden);window.addEventListener('pageshow',refreshHidden);

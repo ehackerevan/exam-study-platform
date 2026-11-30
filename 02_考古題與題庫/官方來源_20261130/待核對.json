@@ -1,0 +1,27 @@
+[
+  {
+    "file": "investment-679.pdf",
+    "page": 4,
+    "number": 100,
+    "subject": "第二節",
+    "question": "下列有關影響證券選擇的因素之敘述，何者正確？",
+    "options": [
+      "所謂市場性是指長期而言出售相當數量的證券不會受到重大的價格損失",
+      "市場性或流動性",
+      "證券的報酬包括營業收入與資本利得",
+      "風險越高的證券通常預期報酬率越低"
+    ],
+    "answer": 1,
+    "officialAnswer": "2",
+    "answerFile": "investment-680.pdf",
+    "id": "investment-1150823-2-100",
+    "chapterId": "exam",
+    "source_url": "https://edu.tii.org.tw/exam/users/message_download/679",
+    "retrieved_at": "2026-11-30T09:13:35.686574+00:00",
+    "question_sha256": "3a95fdd89bffba0f727e0929e523bf763198c4128c5551a5c2409213ee211267",
+    "same_content_existing_ids": [],
+    "review": "原卷題幹、選項順序及官方答案表逐題核對；空白換行正規化；章節按既有相同題或人工主題歸類",
+    "status": "pending",
+    "reason": "原卷第二節第100題選項2僅有「市場性或流動性」，疑似缺文；官方表列2，但不足以確認完整題意，等待主辦機構勘誤。"
+  }
+]

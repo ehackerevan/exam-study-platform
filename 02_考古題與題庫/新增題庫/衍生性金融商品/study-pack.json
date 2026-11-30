@@ -3260,6 +3260,1086 @@
         "subject": "衍生性金融商品概論與實務",
         "number": 60
       }
+    },
+    {
+      "id": "derivatives-第21期-1",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 1 題】指定銀行辦理外匯衍生性商品業務，必須遵循相關規範，有關規範的敘述，下列何者錯誤？",
+      "options": [
+        "央行訂定之「銀行業辦理外匯業務管理辦法」",
+        "金管會訂定之「銀行辦理衍生性金融商品業務內部作業制度及程序管理辦法」",
+        "銀行公會訂定之自律規範",
+        "央行與金管會的函令不是規範，是修法前的準備"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 1
+      }
+    },
+    {
+      "id": "derivatives-第21期-2",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 2 題】依銀行業辦理外匯業務管理辦法規定，有關外匯衍生性金融商品相關規範，下列何者非屬其適用對象？",
+      "options": [
+        "指定銀行 (DBU)",
+        "農業金庫",
+        "本國銀行之海外分行",
+        "外商銀行之在台分行"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 2
+      }
+    },
+    {
+      "id": "derivatives-第21期-3",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 3 題】許多有關複雜性高風險衍生性金融商品爭議的發生可能來自於誤解或處理不當，故當金融消費評議中心在受理爭議 事件與試行調處之前，依規定應請投資人就爭議事件，先向何單位提出申訴？",
+      "options": [
+        "該金融服務業",
+        "金管會",
+        "立法院",
+        "法院"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 3
+      }
+    },
+    {
+      "id": "derivatives-第21期-4",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 4 題】銀行之董（理）事會應適時檢討銀行辦理衍生性金融商品業務之經營策略及作業準則，並應評估績效及風險，且除 外國銀行在臺分行依總行規定定期辦理檢討者外，應至少多久檢討一次？",
+      "options": [
+        "每月",
+        "每季",
+        "每半年",
+        "每年"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 4
+      }
+    },
+    {
+      "id": "derivatives-第21期-5",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 5 題】下列何者屬於銀行辦理衍生性金融商品業務內部作業制度及程序管理辦法所稱之複雜性高風險商品？",
+      "options": [
+        "比價期數超過三期且隱含賣出選擇權特性之衍生性金融商品",
+        "期貨商品",
+        "遠期契約",
+        "陽春型選擇權"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 5
+      }
+    },
+    {
+      "id": "derivatives-第21期-6",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 6 題】銀行向一般客戶提供結構型商品交易服務，進行客戶風險承受程度綜合評估，應至少區分為幾個等級？",
+      "options": [
+        "二個",
+        "三個",
+        "五個",
+        "六個"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 6
+      }
+    },
+    {
+      "id": "derivatives-第21期-7",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 7 題】本國銀行國外分行與專業機構投資人以外之境外法人辦理衍生性金融商品交易，應向下列何者報送客戶衍生性金融 商品交易額度？",
+      "options": [
+        "金融監督管理委員會",
+        "財團法人中華民國證券櫃檯買賣中心",
+        "財團法人金融聯合徵信中心",
+        "經濟部投資審議委員會"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 7
+      }
+    },
+    {
+      "id": "derivatives-第21期-8",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 8 題】指定銀行經許可辦理外匯衍生性商品業務前，下列何者不須先向中央銀行申請許可？",
+      "options": [
+        "指定銀行總行授權其指定分行辦理推介外匯衍生性商品",
+        "無本金交割新臺幣遠期外匯交易",
+        "涉及新臺幣匯率之外匯衍生性商品",
+        "代客操作外幣保證金交易"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 8
+      }
+    },
+    {
+      "id": "derivatives-第21期-9",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 9 題】指定銀行辦理未涉及新臺幣匯率之外匯衍生性商品業務，得連結下列何種標的？",
+      "options": [
+        "由證券櫃檯買賣中心或證券交易所編製之臺股指數及其相關金融商品",
+        "未公開上市之大陸地區個股、股價指數或指數股票型基金",
+        "國內外私募之有價證券",
+        "國內證券投資信託事業於海外發行且未於證券市場掛牌交易之受益憑證"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 9
+      }
+    },
+    {
+      "id": "derivatives-第21期-10",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 10 題】銀行提供複雜性高風險商品交易，匯率類之契約期限不得超過：",
+      "options": [
+        "六個月",
+        "一年",
+        "兩年",
+        "沒有限制"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 10
+      }
+    },
+    {
+      "id": "derivatives-第21期-11",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 11 題】依「銀行辦理衍生性金融商品業務內部作業制度及程序管理辦法」規定，所稱高淨值投資法人應符合之條件，包括 最近一期經會計師查核或核閱之財務報告淨資產超過新臺幣多少元者？",
+      "options": [
+        "一百億元",
+        "二百億元",
+        "三百億元",
+        "五百億元"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 11
+      }
+    },
+    {
+      "id": "derivatives-第21期-12",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 12 題】依「銀行辦理衍生性金融商品業務內部作業制度及程序管理辦法」規定，銀行衍生性金融商品部位之評價頻率，其 為交易部位者，應以多久評估一次為原則？",
+      "options": [
+        "每月",
+        "每周",
+        "每季",
+        "即時或每日"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 12
+      }
+    },
+    {
+      "id": "derivatives-第21期-13",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 13 題】依「銀行辦理衍生性金融商品業務內部作業制度及程序管理辦法」規定，經核准辦理衍生性金融商品業務之銀行， 有下列哪一情形時，其辦理之衍生性金融商品以避險為限？",
+      "options": [
+        "最近一季底逾期放款比率為百分之五",
+        "備抵呆帳提列充足",
+        "資本適足率為百分之十點五",
+        "長期信用評等達Standard & Poor’s Rating Service BBB+級"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 13
+      }
+    },
+    {
+      "id": "derivatives-第21期-14",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 14 題】指定銀行擬以函報中央銀行備查未涉及新臺幣匯率之外匯衍生性商品，連結同一風險標的，透過相同交易契約再行 組合，且非為複雜性高風險商品，其申辦程序為何？",
+      "options": [
+        "開辦前申請許可",
+        "開辦前函報備查",
+        "開辦後函報備查",
+        "得不經申請逕行辦理"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 14
+      }
+    },
+    {
+      "id": "derivatives-第21期-15",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 15 題】辦理新台幣匯率選擇權，下列敘述何者錯誤？",
+      "options": [
+        "到期履約時，得以總額或差額交割，並於契約中訂明",
+        "承作對象國內外法人皆可",
+        "到期履約得以新臺幣或已承作交易之外幣為之，並於契約中訂明",
+        "得逕行辦理與其他衍生商品組合之新臺幣選擇權"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 15
+      }
+    },
+    {
+      "id": "derivatives-第21期-16",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 16 題】金融機構員工未經授權進行結構型商品交易是屬於下列哪一種風險？",
+      "options": [
+        "市場風險",
+        "信用風險",
+        "作業風險",
+        "流動性風險"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 16
+      }
+    },
+    {
+      "id": "derivatives-第21期-17",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 17 題】選擇權的Vega 風險是指下列何者？",
+      "options": [
+        "選擇權標的物變動一單位時，選擇權權利金將會變動的幅度",
+        "因選擇權的 Delta 變動所形成的風險",
+        "選擇權標的物的現貨價格波動程度1%時，選擇權權利金變動的幅度",
+        "當到期日逐日逼近時，選擇權權利金降低的幅度"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 17
+      }
+    },
+    {
+      "id": "derivatives-第21期-18",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 18 題】關於控制作業風險的步驟下列敘述何者正確?",
+      "options": [
+        "執行交易--確認交易—交易核可--辦理交割",
+        "執行交易—交易核可--確認交易--辦理交割",
+        "執行交易--確認交易—辦理交割--交易文件歸檔備查",
+        "執行交易—交易核可--確認交易--交易文件歸檔備查"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 18
+      }
+    },
+    {
+      "id": "derivatives-第21期-19",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 19 題】在國外營運機構淨投資之避險會計下，當處分國外營運機構時，帳上認列為權益調整項目之累積利益或損失應如何 處理？",
+      "options": [
+        "自其他綜合損益重分類為損益，作重分類調整",
+        "仍舊放在其他綜合損益項目項下",
+        "作為國外營運機構淨投資帳面價值之調整",
+        "重分類至保留盈餘"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 19
+      }
+    },
+    {
+      "id": "derivatives-第21期-20",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 20 題】與衍生工具有關之會計項目，何者屬負債類之會計項目？",
+      "options": [
+        "避險之衍生金融資產",
+        "現金流量避險中屬有效避險部分之避險工具損失",
+        "透過損益按公允價值衡量之金融負債評價利益",
+        "持有供交易之金融負債評價調整"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 20
+      }
+    },
+    {
+      "id": "derivatives-第21期-21",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 21 題】關於嵌入式衍生工具之敘述，下列何者正確？",
+      "options": [
+        "企業於首次成為合約之一方時，應評估嵌入式衍生工具是否須與主契約分離並以衍生工具處理",
+        "嵌入式衍生工具與主契約的經濟特性及風險若緊密關聯，仍可拆解入帳",
+        "混合工具按透過損益按公允價值衡量者，仍可拆解入帳",
+        "每一財務報導日應持續重評估嵌入式衍生工具是否須與主契約分開列帳"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 21
+      }
+    },
+    {
+      "id": "derivatives-第21期-22",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 22 題】X1 年1 月1 日，乙公司以$2,000,000 發行轉換公司債，支付手續費$2,000。該轉換公司債之持有人可以$1,000 債券 轉換為50 股之乙公司普通股。經估計公司債與認股權個別公允價值分別為$1,920,000 與$100,000，乙公司應認列「手 續費」之金額為何？",
+      "options": [
+        "$0",
+        "$20",
+        "$22",
+        "$2,000"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 22
+      }
+    },
+    {
+      "id": "derivatives-第21期-23",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 23 題】依據金管會的定義，衍生性金融商品是一種金融交易的合約，其標的資產不包括下列何者？",
+      "options": [
+        "匯率",
+        "利率",
+        "可轉換公司債",
+        "個股與股價指數"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 23
+      }
+    },
+    {
+      "id": "derivatives-第21期-24",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 24 題】投資人有美元存款，欲承作連結歐元之雙元貨幣組合式商品，所連結的外幣選擇權為何？",
+      "options": [
+        "買入(EUR PUT/USD CALL)",
+        "賣出(EUR PUT/USD CALL)",
+        "賣出(EUR CALL/USD PUT)",
+        "買入(EUR CALL/USD PUT)"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 24
+      }
+    },
+    {
+      "id": "derivatives-第21期-25",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 25 題】關於交換買權(Call Swaption)，下列敘述何者正確？",
+      "options": [
+        "其又稱為「支付者交換權」(Payer Swaption)，因其買方在選擇權契約到期時，可選擇是否執行「支付固定利息、 收取浮動利息」的利率交換",
+        "其又稱為「支付者交換權」(Payer Swaption)，因其買方在選擇權契約到期時，可選擇是否執行「支付浮動利息、 收取固定利息」的利率交換",
+        "其又稱為「收取者交換權」(Receiver Swaption)，因其買方在選擇權契約到期時，可選擇是否執行「支付固定利息、 收取浮動利息」的利率交換",
+        "其又稱為「收取者交換權」(Receiver Swaption)，因其買方在選擇權契約到期時，可選擇是否執行「支付浮動利息、 收取固定利息」的利率交換"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 25
+      }
+    },
+    {
+      "id": "derivatives-第21期-26",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 26 題】某一檔債券的利息為每年支付一次，利息支付的金額為根據下列公式：Max〔5% － 3 個月TAIBOR，0〕，則此債 券為：",
+      "options": [
+        "固定收益債券",
+        "浮動利率債券",
+        "反向浮動利率債券",
+        "可轉換債券"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 26
+      }
+    },
+    {
+      "id": "derivatives-第21期-27",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 27 題】根據選擇權評價理論，如果投資人已買入一優利型結構型債券，隨後其連結的選擇權之標的資產波動度越大，則該 優利型結構債券的價值應該：",
+      "options": [
+        "越高",
+        "越低",
+        "不變",
+        "無法確定"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 27
+      }
+    },
+    {
+      "id": "derivatives-第21期-28",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 28 題】「在某一個信賴水準下，持有某一投資組合，經過一個特定期間後，因為市場變動所造成此投資組合可能發生的最 大損失」，上述所描述的是何種定義？",
+      "options": [
+        "標準差",
+        "極端值",
+        "風險值",
+        "變異係數"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 28
+      }
+    },
+    {
+      "id": "derivatives-第21期-29",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 29 題】某一投資部位，一天95%的VaR 為$2,500，則該投資部位十天 95%的VaR 約為多少？",
+      "options": [
+        "4,906",
+        "5,906",
+        "6,906",
+        "7,906"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 29
+      }
+    },
+    {
+      "id": "derivatives-第21期-30",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 30 題】遠期交割之交易係指交割日晚於下列何者之交易？",
+      "options": [
+        "交易日",
+        "生效日",
+        "到期日",
+        "即期交割日"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 30
+      }
+    },
+    {
+      "id": "derivatives-第21期-31",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 31 題】一般來說，Quanto Options 是以何種幣別計價並以何種商品為標的？",
+      "options": [
+        "外國貨幣、本國標的",
+        "本國貨幣、本國標的",
+        "本國貨幣、外國標的",
+        "外國貨幣、外國標的"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 31
+      }
+    },
+    {
+      "id": "derivatives-第21期-32",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 32 題】在信用交換的確認函中必須詳細載明足以導致信用事件發生的事由。下列何者不屬於 ISDA( International Swaps and Derivatives Association)規定的信用事件？",
+      "options": [
+        "企業本身破產",
+        "企業加速償還債務",
+        "拒絕履行債務",
+        "企業本身宣佈重整"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 32
+      }
+    },
+    {
+      "id": "derivatives-第21期-33",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 33 題】信用交換商品訂價常考慮多種變數，下列何者錯誤?",
+      "options": [
+        "參考實體的信用品質",
+        "參考實體與信用保障的賣方的聯合違約機率",
+        "交易期間長短",
+        "參考實體的市場價值"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 33
+      }
+    },
+    {
+      "id": "derivatives-第21期-34",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 34 題】下列何者非為遠期利率協定的主要特性？",
+      "options": [
+        "改善資產負債表膨脹現象",
+        "降低交割風險",
+        "可規避利率風險",
+        "本金需作實體交割"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 34
+      }
+    },
+    {
+      "id": "derivatives-第21期-35",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 35 題】有關外匯換匯(FX Swap)的運用目的，下列敘述何者錯誤？",
+      "options": [
+        "以部位交易為目的",
+        "以外匯匯率調控為目的",
+        "以現金流量管理為目的",
+        "可以套取無風險利潤"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 35
+      }
+    },
+    {
+      "id": "derivatives-第21期-36",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 36 題】關於「Sell EUR call USD put」，下列敘述何者正確？",
+      "options": [
+        "預期EUR 將上漲",
+        "預期EUR 將下跌",
+        "預期USD 將下跌",
+        "與匯率的預期無關"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 36
+      }
+    },
+    {
+      "id": "derivatives-第21期-37",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 37 題】關於信用衍生性商品架構之敘述，下列何者錯誤？",
+      "options": [
+        "信用保護買方需支付一費用予信用保護賣方",
+        "信用保護買方屬於合約中之買方",
+        "信用保護賣方看好標的債務主體不會發生信用事件",
+        "信用保護賣方認為標的債務主體將會發生信用事件"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 37
+      }
+    },
+    {
+      "id": "derivatives-第21期-38",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 38 題】投資人承作雙元貨幣產品，交易條件如下，承作本金：歐元 100,000、連結貨幣為美元、轉換匯率為1.2500、到期 匯率為1.2450，請問投資人到期領取幣別為何？",
+      "options": [
+        "美元",
+        "歐元",
+        "新臺幣",
+        "由客戶任選"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 38
+      }
+    },
+    {
+      "id": "derivatives-第21期-39",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 39 題】假設投資人A 持有一浮動利率債券，票面利率為SOFR + 0.7%，若A 進行利率交換，支付SOFR + 0.2%、並收取7.5% 的固定利率，請問其淨收益率是多少？",
+      "options": [
+        "7.7%",
+        "8.4%",
+        "8.0%",
+        "8.2%"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 39
+      }
+    },
+    {
+      "id": "derivatives-第21期-40",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 40 題】以台O 電股票為標的物之3 個月後到期執行價 150 元的歐式賣權，賣權市價 5 元，台O 電股票市價目前 150 元， 3 個月內不會發放現金股利。已知無風險利率為 0%，請問，條件一樣的歐式買權合理價格最接近多少？",
+      "options": [
+        "-5 元",
+        "0 元",
+        "+5 元",
+        "+10 元"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 40
+      }
+    },
+    {
+      "id": "derivatives-第21期-41",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 41 題】銀行業未涉及新臺幣匯率之商品，如連結同一風險標的，透過相同交易契約之再組合商品得逕行辦理。下列何者符 合？",
+      "options": [
+        "匯率選擇權再組合成匯率期貨",
+        "遠匯交易再組合換匯交易",
+        "匯率選擇權再與多個匯率選擇權組合",
+        "利率選擇權再組合成匯率選擇權"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 41
+      }
+    },
+    {
+      "id": "derivatives-第21期-42",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 42 題】依「銀行辦理衍生性金融商品自律規範」規定，有關銀行對屬自然人之一般客戶提供不保本型結構型商品業務，其 應符合之原則，下列敘述何者錯誤？",
+      "options": [
+        "計價幣別以銀行可受理之幣別（包含人民幣）為限",
+        "結構型商品到期結算金額應達原計價幣別本金60%以上",
+        "本金連結外幣匯率選擇權之結構型產品期限不得超過3 個月",
+        "本金連結黃金選擇權之結構型產品期限不得超過6 個月"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 42
+      }
+    },
+    {
+      "id": "derivatives-第21期-43",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 43 題】依銀行辦理衍生性金融商品業務內部作業制度及程序管理辦法規定，所稱之專業客戶，不包括下列何者？",
+      "options": [
+        "專業機構投資人",
+        "高淨值投資法人",
+        "最近一期經會計師查核之財務報告總資產超過等值新臺幣五千萬元之境外法人",
+        "簽訂信託契約之信託業，其委託人為專業客戶之自然人"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 43
+      }
+    },
+    {
+      "id": "derivatives-第21期-44",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 44 題】銀行辦理衍生性金融商品業務之經辦及相關管理人員，應具備之資格條件，下列何者非屬之？",
+      "options": [
+        "參加國內金融訓練機構舉辦之衍生性金融商品及風險管理課程時數達六十小時以上且取得合格證書",
+        "通過國內金融訓練機構舉辦之衍生性金融商品銷售人員資格測驗並取得合格證書",
+        "在國內外金融機構相關衍生性金融商品業務實習一年",
+        "曾在國內外金融機構有半年以上衍生性金融商品業務之實際經驗"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 44
+      }
+    },
+    {
+      "id": "derivatives-第21期-45",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 45 題】有關專業客戶應符合之資格條件，應由銀行盡合理調查之責任，向客戶取得合理可信之佐證依據，並應至少多久辦 理覆審，以檢視客戶續符合專業客戶之資格條件？",
+      "options": [
+        "每年辦理一次",
+        "每年辦理兩次",
+        "每兩年辦理一次",
+        "不定期辦理"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 45
+      }
+    },
+    {
+      "id": "derivatives-第21期-46",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 46 題】下列何者非屬「多筆交易一次簽約，客戶可隨時就其中之特定筆數交易辦理解約之一系列交易」應符合之條件？",
+      "options": [
+        "交割均互相「獨立」而不具連結性",
+        "可個別結清交易",
+        "客戶僅能簽署於一份交易確認書",
+        "解約係指交易雙方可隨時就其中之特定筆數交易依解約時雙方同意之金額提前終止"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 46
+      }
+    },
+    {
+      "id": "derivatives-第21期-47",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 47 題】銀行與客戶承作1 筆1 年期2 倍槓桿，每期不計槓桿名目本金為500 千美元，比價12 次之USD/CNH TRF 交易，其 個別交易損失上限為：",
+      "options": [
+        "1,800 千美元",
+        "3,000 千美元",
+        "3,600 千美元",
+        "6,000 千美元"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 47
+      }
+    },
+    {
+      "id": "derivatives-第21期-48",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 48 題】依「銀行辦理衍生性金融商品自律規範」規定，結構型商品產品說明書之商品及交易條件應記載事項，下列何者錯 誤？",
+      "options": [
+        "計價幣別、交易日／生效日／到期日",
+        "約定轉換幣別到期本金保本率",
+        "連結標的類別或資產",
+        "最大可能損失"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 48
+      }
+    },
+    {
+      "id": "derivatives-第21期-49",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 49 題】關於投資信用結構型商品(Collateralized Debt Obligation,CDO) ，下列敘述何者錯誤？",
+      "options": [
+        "信用評等代表信評機構對該 CDO 信用品質的意見，並非對其信用品質的保證",
+        "信用評等不能完全反映 CDO 的真實風險",
+        "信評機構會評估CDO 市場價值波動的風險",
+        "信評機構授予每檔CDO 信評後，會持續監控表現"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 49
+      }
+    },
+    {
+      "id": "derivatives-第21期-50",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 50 題】當某一個選擇權的隱含波動率為20%、Vega 值為 0.1，如何解讀所代表的涵義？",
+      "options": [
+        "當標的上漲20%時，該選擇權的Vega 值約略上漲 0.1 元",
+        "當標的上漲 1 元，該選擇權的Vega 值約略上漲 0.1 元",
+        "當隱含波動率上升至21%時，該選擇權的價值約略上漲 0.1 元",
+        "當隱含波動率上升至21%時，該選擇權的Vega 值約略上漲0.1 元"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 50
+      }
+    },
+    {
+      "id": "derivatives-第21期-51",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 51 題】下列何者係結算風險的定義？",
+      "options": [
+        "指投資人的部位無法找到交易對手，或者無法以合理的價格軋平部位",
+        "指當銀行履行契約規定之交割義務後，因全球時差尚未收到交易對手所提供之報償或價值而承擔的風險",
+        "指當選擇權標的物的現貨價格波動程度為1%時，其權利金變動的幅度",
+        "指個股股價或股價指數的變動而使衍生性商品的部位發生損失的風險"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 51
+      }
+    },
+    {
+      "id": "derivatives-第21期-52",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 52 題】利率風險是指因利率變化而引起衍生性商品部位的市場變化，若再加以細分，利率變化的方式上可再區分為三種， 請問何謂「基差風險」（Basis Risk）？",
+      "options": [
+        "因為不同期間利差關係改變而形成的風險",
+        "因為不同市場間利差關係改變而形成的風險",
+        "因殖利率曲線平行移動形成的風險",
+        "殖利率曲線形狀改變形成的風險"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 52
+      }
+    },
+    {
+      "id": "derivatives-第21期-53",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 53 題】關於信用風險的敘述，下列何者錯誤？",
+      "options": [
+        "當期暴險額(current exposure)為 0 表示沒有違約風險",
+        "當期暴險額(current exposure)只有在市場走勢不利客戶時才為正值",
+        "違約風險屬於一種信用風險",
+        "信用風險可分為結算前風險和結算風險"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 53
+      }
+    },
+    {
+      "id": "derivatives-第21期-54",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 54 題】依照IFRS 9 之分類標準，純粹為收取本金及利息之債務工具投資應分類為何種金融資產？",
+      "options": [
+        "透過損益按公允價值衡量之金融資產",
+        "透過其他綜合損益按公允價值衡量之金融資產",
+        "按攤銷後成本衡量之金融資產",
+        "權益法投資"
+      ],
+      "answer": 2,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 54
+      }
+    },
+    {
+      "id": "derivatives-第21期-55",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 55 題】甲公司於X1 年9 月1 日以 $2,000,000 取得一透過其他綜合損益按公允價值衡量之債券投資，X1 年12 月底之公平 市價為$2,010,000，X2 年4 月1 日以$2,014,000 處分該金融資產。下列敘述何者正確？",
+      "options": [
+        "X1 年度金融資產評價利益為 $10,000",
+        "X1 年度處分投資利益為 $10,000",
+        "X2 年度處分投資利益為 $4,000",
+        "X2 年度處分投資利益為 $14,000"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 55
+      }
+    },
+    {
+      "id": "derivatives-第21期-56",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 56 題】依IFRS 9 規定，未採行避險會計之衍生工具，若公允價值衡量為正值，則應列為何種金融資產？",
+      "options": [
+        "透過損益按公允價值衡量之金融資產",
+        "透過其他綜合損益按公允價值衡量之金融資產",
+        "按攤銷後成本衡量之金融資產",
+        "權益法投資"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 56
+      }
+    },
+    {
+      "id": "derivatives-第21期-57",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 57 題】對於避險工具之限制條件，下列敘述何者正確？",
+      "options": [
+        "賣出選擇權通常不宜被指定為避險工具",
+        "買入選擇權通常不宜被指定為避險工具",
+        "衍生工具不可被指定為避險工具",
+        "非衍生工具為透過損益按公允價值衡量之非金融工具(含信用風險 變動入其他綜合損益之金融負債)，或非透過損 益按公允價值衡量之非衍生工具(不限於規避外幣風險)，皆可被指定為避險工具"
+      ],
+      "answer": 0,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 57
+      }
+    },
+    {
+      "id": "derivatives-第21期-58",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 58 題】假設目前美元現匯價格為32 元新臺幣，6 個月期美元和新臺幣之利率為分別2%和3%，則6 個月期的遠期匯率為何？",
+      "options": [
+        "32.0935",
+        "32.1584",
+        "32.2267",
+        "32.281"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 58
+      }
+    },
+    {
+      "id": "derivatives-第21期-59",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 59 題】假設某遠期利率協定之參考利率為7.50%，約定利率為6.50%，訂約金額為$10,000,000，合約期間為90 天，每年天 數為360，請問在定息日時，利差清算金額為何？（取最接近值）",
+      "options": [
+        "$23,256",
+        "$24,540",
+        "$25,000",
+        "$25,848"
+      ],
+      "answer": 1,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 59
+      }
+    },
+    {
+      "id": "derivatives-第21期-60",
+      "chapterId": "exam",
+      "type": "single-choice",
+      "question": "【第 21 期 第 60 題】一檔兩年期之保本零息債券以100 元名目本金發行，到期時的本金償還計算公式如下︰本金償還金額 ＝ 面額 × 〔1 ＋75% ×Max（0, 股價指數成長率）〕。 若這兩年期間，標的股價指數由發行當時的450 點上升至600 點，則投 資人的年平均報酬率大約為何？",
+      "options": [
+        "8.80%",
+        "9.80%",
+        "10.80%",
+        "11.80%"
+      ],
+      "answer": 3,
+      "sourceExam": {
+        "term": "第 21 期",
+        "subject": "衍生性金融商品概論與實務",
+        "number": 60
+      }
     }
   ]
 }

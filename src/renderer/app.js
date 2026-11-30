@@ -455,7 +455,7 @@
     return `<div id="knowledge-${escapeHtml(unit.id)}" class="learning-unit knowledge-topic">${unit.blocks.map(block=>`<div class="learning-unit-block" data-depth="${escapeHtml(block.depth)}"><h4>${escapeHtml(block.title)}</h4>${window.StudyContent.render(block.content)}</div>`).join('')}</div>`;
   }
   function answerIsCorrect(question, selected) {
-    if (question.type !== 'multiple-choice') return selected === question.answer;
+    if (question.type !== 'multiple-choice') return (question.acceptedAnswers || [question.answer]).includes(selected);
     const expected = Array.isArray(question.answer) ? question.answer : [question.answer];
     return Array.isArray(selected) && expected.length === selected.length && expected.every(value => selected.includes(value));
   }
@@ -476,7 +476,7 @@
     container.replaceChildren();
     questions.forEach((question, index) => {
       const state = chapterPracticeAnswers.get(question.id), submitted = !!state?.submitted;
-      const answers = Array.isArray(question.answer) ? question.answer : [question.answer];
+      const answers = question.acceptedAnswers || (Array.isArray(question.answer) ? question.answer : [question.answer]);
       const selected = state?.selected === undefined ? [] : Array.isArray(state.selected) ? state.selected : [state.selected];
       const multiple = question.type === 'multiple-choice', form = document.createElement('form');
       form.className = 'chapter-practice-question';
@@ -485,7 +485,7 @@
         <div class="chapter-inline-options">${question.options.map((option, optionIndex) => `<label class="option-item ${submitted && answers.includes(optionIndex) ? 'correct' : submitted && selected.includes(optionIndex) ? 'wrong' : ''}">
           <input type="${multiple ? 'checkbox' : 'radio'}" name="answer" value="${optionIndex}" ${selected.includes(optionIndex) ? 'checked' : ''} ${submitted ? 'disabled' : ''}>
           <span>${String.fromCharCode(65 + optionIndex)}. ${escapeHtml(option)}</span></label>`).join('')}</div></fieldset>
-        <p class="chapter-inline-feedback" role="status" tabindex="-1">${submitted ? `${state.correct ? '作答正確' : '作答錯誤'}；正確答案：${answers.map(value => String.fromCharCode(65 + value)).join('、')}${question.explanation ? '。解析：' + escapeHtml(question.explanation) : ''}` : ''}</p>
+        <p class="chapter-inline-feedback" role="status" tabindex="-1">${submitted ? `${state.correct ? '作答正確' : '作答錯誤'}；正確答案：${answers.map(value => String.fromCharCode(65 + value)).join(question.acceptedAnswers?' 或 ':'、')}${question.explanation ? '。解析：' + escapeHtml(question.explanation) : ''}` : ''}</p>
         <button class="btn ${submitted ? 'btn-secondary' : 'btn-primary'}" type="submit">${submitted ? '重新作答' : '送出答案'}</button>`;
       form.prepend(createQuestionActions(question,notice=>{
         const top=window.scrollY;renderReader();
@@ -944,7 +944,7 @@
       if (isSubmitted) {
         const isAnswer = q.type === 'multiple-choice'
           ? (Array.isArray(q.answer) && q.answer.includes(optIdx))
-          : q.answer === optIdx;
+          : (q.acceptedAnswers || [q.answer]).includes(optIdx);
 
         if (isAnswer) {
           optDiv.classList.add('correct');
@@ -1006,7 +1006,7 @@
       if (q.type === 'multiple-choice') {
         ansLabel = (Array.isArray(q.answer) ? q.answer : []).map(idx => letters[idx] || idx + 1).join(', ');
       } else {
-        ansLabel = letters[q.answer] || q.answer + 1;
+        ansLabel = (q.acceptedAnswers || [q.answer]).map(i=>letters[i] || i+1).join(' 或 ');
       }
 
       const relatedSnippet = !q.explanation ? (() => {
@@ -1148,7 +1148,7 @@
       const item = document.createElement('li');
       const heading=document.createElement('p');heading.className='summary-question';heading.textContent=question.question;
       const explanation=document.createElement('p');explanation.className='summary-answer';
-      const answerIndices=Array.isArray(question.answer)?question.answer:[question.answer];
+      const answerIndices=question.acceptedAnswers || (Array.isArray(question.answer)?question.answer:[question.answer]);
       explanation.textContent='正確答案：'+answerIndices.map(i=>String.fromCharCode(65+i)+'．'+question.options[i]).join('；');
       item.append(heading,explanation);
       if(question.explanation){const reason=document.createElement('p');reason.textContent=question.explanation;item.append(reason);}

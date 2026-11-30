@@ -122,3 +122,10 @@ test('Validator: accepts unique knowledge point labels and rejects empty or dupl
   pack.questions[0].knowledgePoints = ['雲端運算', '雲端運算'];
   assert(validateStudyPack(pack).issues.some(i => i.code === 'INVALID_KNOWLEDGE_POINTS'));
 });
+
+test('Official alternate answers require valid distinct single-choice indices including the primary answer',()=>{
+ const pack=getValidPack(),q=pack.questions[0];q.type='single-choice';q.answer=0;q.acceptedAnswers=[0,1];
+ assert.equal(validateStudyPack(pack).isValid,true);
+ for(const bad of [[0],[0,0],[0,99],[1,2],['0',1]]){q.acceptedAnswers=bad;assert.equal(validateStudyPack(pack).isValid,false);}
+ q.acceptedAnswers=[0,1];q.type='multiple-choice';q.answer=[0,1];assert.equal(validateStudyPack(pack).isValid,false);
+});
