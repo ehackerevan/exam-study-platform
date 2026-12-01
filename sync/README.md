@@ -31,3 +31,15 @@ Worker 與 GitHub Pages 不同網域，新版登入以伺服器產生的30天隨
 先部署支援 `sessionMode: token` 的 Worker，再發布 Pages 客戶端。維持同一 D1、資料表及 `SYNC_PEPPER`，不執行資料庫遷移。新版客戶端的同步與整合備份都使用同一憑證，且每次讀寫仍核對預期帳號。若需回滾前端，保留新版 Worker 的舊 Cookie 相容功能；使用者可重新輸入原代號登入，雲端進度不受影響。
 
 驗證：`node --test tests/sync.test.js`、`node tests/cookie-free-sync-browser.cjs` 與 `npm run verify`。新瀏覽器測試使用隔離SQLite資料庫與實際Worker程式，完全不收送Cookie，涵蓋建立／登入、重新載入、跨頁與第二裝置取回進度、備份匯出／匯入、過期憑證重新登入及登出撤銷。不以此宣稱已完成實體iPhone測試。
+
+### 外掛 Workers 授權無法補齊時的替代部署
+
+在 Cloudflare 的 API Tokens 建立限本帳戶的 `Account / Workers Scripts / Edit` 權杖，存為本儲存庫 Actions Secret `CLOUDFLARE_API_TOKEN`，不寫入程式碼或聊天。現有 D1 ID 與兩個頻率限制綁定由 `sync/wrangler.jsonc` 沿用；不修改資料庫或 `SYNC_PEPPER`。
+
+執行既有 Pages 工作流程並指定 `deploy_sync_worker=true` 時，只部署登入服務，不發布 Pages。可先對 PR 分支執行：
+
+```sh
+gh workflow run pages.yml --ref fix/safari-cookie-free-session -f deploy_sync_worker=true
+```
+
+該工作先測試工作階段與帳號隔離，再透過 Wrangler 部署。確認 Worker 成功與新驗證方式可用後，才合併 PR 發布 Pages。一般 main push 與未勾選此輸入的手動執行，仍使用原 Pages 發布流程。
