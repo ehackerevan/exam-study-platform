@@ -1,3 +1,12 @@
+## Current：修正 iOS Safari 跨網站 Cookie 封鎖導致無法登入同步（2026-12-01）
+
+- 狀態：已完成本地修正與驗收，待核准合併 main 與部署（Worker → Pages）；工作槽：MAINTAIN；分支：`codex/ios-safari-sync-fallback-20261201`。
+- 需求來源：使用者截圖回報 iPhone Safari（已關閉 Block All Cookies）登入同步代號時出現「登入後無法保存工作階段；請允許此網站使用跨網站 Cookie。」。
+- 根因：前端（`ehackerevan.github.io`）與同步 Worker（`study-pack-sync.ehackerevan.workers.dev`）不同網域；iOS Safari ITP 預設阻擋跨網站 `Set-Cookie`（且不支援 CHIPS `Partitioned`），即使未開啟 Block All Cookies 仍丟棄工作階段 Cookie。
+- 修正：`sync/worker.js` 於 `register`/`login` 同時回傳 `token` 並支援「Cookie 優先、body `token` 降級」驗證（保留 403 跨帳號保護與 CORS Simple Request）；`sync/client.js` 僅在跨網站 Cookie 探測失敗時才將 `token` 存入 `localStorage['study-pack.sync.token']` 並於登出／失效時清除；`src/renderer/complete-backup.js` 同步附帶降級 `token` 且不匯出至備份 JSON；更新 `sync/README.md` 與回歸測試。
+- 驗證：`npm test`（70/70 含 iOS 降級與 Cookie 優先單測）、`npm run validate:offline`（16/16）、`tests/sync-browser.cjs`、`tests/complete-backup-browser.cjs`、`npm run test:e2e` 全部通過；獨立 Reviewer 審查 APPROVE。
+- 未驗證：尚未部署至正式 Cloudflare Worker 與 GitHub Pages，尚未以真實 iPhone Safari 驗證線上登入；發布時須先部署 Worker 再部署 Pages。
+
 ## Current：2026-11-30 各科官方考古題更新
 
 - 需求：同步 main，核對八科官方題本、答案與勘誤，僅收錄可確認的新題。
