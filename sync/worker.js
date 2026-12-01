@@ -23,7 +23,7 @@ export default {async fetch(req,env){
   try {
     if(action==='register'||action==='login'){
       if (!(await env.AUTH_LIMITER.limit({key:req.headers.get('CF-Connecting-IP')})).success) return reply(429);
-      if(!codeValid(data.code)||Object.keys(data).some(k=>!['action','code'].includes(k)))return reply(400);
+      if((data.sessionMode!==undefined&&data.sessionMode!=='token')||!codeValid(data.code)||Object.keys(data).some(k=>!['action','code','sessionMode'].includes(k)))return reply(400);
       const lookup=createHmac('sha256',env.SYNC_PEPPER).update(data.code).digest('hex');
       let account=await env.DB.prepare('SELECT id, salt, verifier FROM sync_accounts WHERE lookup = ?').bind(lookup).first();
       if(action==='register'){
@@ -38,18 +38,20 @@ export default {async fetch(req,env){
       }
       const token=randomBytes(32).toString('hex'),expires=Math.floor(Date.now()/1000)+60*60*24*30;
       await env.DB.prepare('INSERT INTO sync_sessions (token_hash,account_id,expires) VALUES (?,?,?)').bind(digest(token),account.id,expires).run();
-      return reply(200,{account:account.id},{'Set-Cookie':cookie(token,60*60*24*30)});
+      return data.sessionMode==='token'
+        ? reply(200,{account:account.id,sessionToken:token})
+        : reply(200,{account:account.id},{'Set-Cookie':cookie(token,60*60*24*30)});
     }
-    const token=(req.headers.get('Cookie')||'').split(';').map(v=>v.trim()).find(v=>v.startsWith('__Host-study_session='))?.slice('__Host-study_session='.length);
-    if(action==='session'&&(!token||! /^[a-f0-9]{64}$/.test(token)))return reply(200,{account:null});
-    if(!token||! /^[a-f0-9]{64}$/.test(token))return reply(401);
+    const token=Object.hasOwn(data,'sessionToken') ? data.sessionToken : (req.headers.get('Cookie')||'').split(';').map(v=>v.trim()).find(v=>v.startsWith('__Host-study_session='))?.slice('__Host-study_session='.length);
+    if(action==='session'&&(!token||typeof token!=='string'||! /^[a-f0-9]{64}$/.test(token)))return reply(200,{account:null});
+    if(!token||typeof token!=='string'||! /^[a-f0-9]{64}$/.test(token))return reply(401);
     const session=await env.DB.prepare('SELECT account_id FROM sync_sessions WHERE token_hash = ? AND expires > ?').bind(digest(token),Math.floor(Date.now()/1000)).first();
     if(action==='session'&&!session)return reply(200,{account:null});
     if(!session)return reply(401);
     if(action==='session')return reply(200,{account:session.account_id});
     if(['read','read-all','write','logout'].includes(action)&&data.account!==session.account_id)return reply(403);
     if(action==='logout'){
-      await env.DB.prepare('DELETE FROM sync_sessions WHERE token_hash = ?').bind(digest(token)).run();return reply(200,{}, {'Set-Cookie':cookie('',0)});
+      await env.DB.prepare('DELETE FROM sync_sessions WHERE token_hash = ?').bind(digest(token)).run();return reply(200,{},Object.hasOwn(data,'sessionToken')?{}:{'Set-Cookie':cookie('',0)});
     }
     if(action==='read-all'){
       const rows=await env.DB.prepare('SELECT course,revision,data FROM sync_progress WHERE account_id = ?').bind(session.account_id).all();

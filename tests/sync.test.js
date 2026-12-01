@@ -107,3 +107,36 @@ test('改用雲端進度時帳號改變，不把新帳號資料覆蓋到舊帳�
   await node('#sync-use-cloud').onclick();assert.equal(reloaded,false);assert.deepEqual(JSON.parse(localStorage.getItem(key)),{marker:'A-local-new'});assert.equal(JSON.parse(localStorage.getItem(key+'.sync')).dirty,true);assert.equal([...storage.keys()].some(k=>k.includes('.backup.')),false);
  }finally {env.db.close();}
 });
+
+test('cookie-free sessions authenticate, isolate accounts, expire and revoke without changing legacy cookies',async()=>{
+ const env=makeEnv();try{
+  const register=await call(env,{action:'register',code:'Safari-Blocked-Cookies123',sessionMode:'token'});
+  assert.equal(register.status,200);assert.equal(register.headers.get('set-cookie'),null);
+  const {account,sessionToken}=await register.json();assert.match(sessionToken,/^[a-f0-9]{64}$/);
+  assert.equal(env.db.prepare('SELECT token_hash FROM sync_sessions').get().token_hash.includes(sessionToken),false);
+  const other=await call(env,{action:'register',code:'Legacy-Cookie-Account456'});const legacyCookie=other.headers.get('set-cookie').split(';')[0];
+  assert.deepEqual(await(await call(env,{action:'session',sessionToken},legacyCookie)).json(),{account});
+  assert.deepEqual(await(await call(env,{action:'session',sessionToken:'invalid'},legacyCookie)).json(),{account:null});
+  for(const action of ['read','read-all','write','logout'])assert.equal((await call(env,{action,sessionToken,account:'11111111-1111-4111-8111-111111111111',course:'trust-exam'})).status,403);
+  const progress={format:'study-pack-progress-v1',packId:'trust-exam',completedChapters:[]};
+  assert.equal((await call(env,{action:'write',sessionToken,account,course:'trust-exam',revision:0,progress})).status,200);
+  assert.equal((await(await call(env,{action:'read-all',sessionToken,account})).json()).items.length,1);
+  assert.equal((await call(env,{action:'session',sessionToken},'','https://attacker.example')).status,403);
+  const logout=await call(env,{action:'logout',account,sessionToken},legacyCookie);assert.equal(logout.status,200);assert.equal(logout.headers.get('set-cookie'),null);
+  assert.deepEqual(await(await call(env,{action:'session',sessionToken})).json(),{account:null});
+  assert.equal((await call(env,{action:'write',sessionToken,account,course:'trust-exam',revision:1,progress})).status,401);
+  const login=await(await call(env,{action:'login',code:'Safari-Blocked-Cookies123',sessionMode:'token'})).json();assert.equal(login.account,account);assert.notEqual(login.sessionToken,sessionToken);
+  env.db.prepare('UPDATE sync_sessions SET expires=0').run();assert.deepEqual(await(await call(env,{action:'session',sessionToken:login.sessionToken})).json(),{account:null});
+ }finally{env.db.close();}
+});
+
+test('另一分頁切換本機憑證時，舊頁停止上傳且保留待同步進度',async()=>{
+ const env=makeEnv();try{
+  const a=await(await call(env,{action:'register',code:'Token-Account-A1234',sessionMode:'token'})).json(),b=await(await call(env,{action:'register',code:'Token-Account-B5678',sessionMode:'token'})).json();
+  const store=new Map([['study-pack.sync.sessionToken',a.sessionToken]]),localStorage={getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,String(v)),removeItem:k=>store.delete(k)};let writes=0;
+  const context={window:{addEventListener(){}},document:{querySelector:()=>null,getElementById:()=>null,addEventListener(){}},localStorage,AbortSignal,setTimeout:()=>1,clearTimeout(){},confirm:()=>false,fetch:async(url,options)=>{const data=JSON.parse(options.body);if(data.action==='write')writes++;assert.equal(options.credentials,'omit');return call(env,data)}};
+  progressStore(context);vm.runInNewContext(readFileSync('sync/client.js','utf8'),context);
+  const key=await context.window.StudySync.bootstrap('trust-exam','guest',v=>v);assert(key.includes(a.account));const progress={format:'study-pack-progress-v1',packId:'trust-exam',completedChapters:['A-local']};localStorage.setItem(key,JSON.stringify(progress));context.window.StudySync.markDirty();localStorage.setItem('study-pack.sync.sessionToken',b.sessionToken);
+  await context.window.StudySync.flush();await context.window.StudySync.flush();assert.equal(writes,1);assert.deepEqual(JSON.parse(localStorage.getItem(key)),progress);assert(JSON.parse(localStorage.getItem(key+'.sync')).dirty);assert.equal(env.db.prepare('SELECT COUNT(*) AS n FROM sync_progress').get().n,0);
+ }finally{env.db.close();}
+});
