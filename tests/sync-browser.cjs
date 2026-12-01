@@ -10,8 +10,8 @@ const {chromium}=require('playwright'),{pathToFileURL}=require('node:url'),{tmpd
   await c.route('https://study-pack-metrics.ehackerevan.workers.dev/**',r=>r.fulfill({status:r.request().method()==='POST'?204:200,headers:{'Access-Control-Allow-Origin':'*'},body:r.request().method()==='POST'?'':JSON.stringify({totals:[],questions:[]})}));
   await c.route('https://study-pack-sync.ehackerevan.workers.dev/**',async r=>{
    if(offline)return r.abort();const {action,account,code,revision,progress}=JSON.parse(r.request().postData());let status=200,body={};
-   if(action==='register'){if(db.code)status=409;else {db.code=code;signed=true;body={account:db.account}}}
-   else if(action==='login'){if(code!==db.code)status=401;else {signed=true;body={account:db.account}}}
+   if(action==='register'){if(db.code)status=409;else {db.code=code;signed=true;body={account:db.account,sessionToken:'a'.repeat(64)}}}
+   else if(action==='login'){if(code!==db.code)status=401;else {signed=true;body={account:db.account,sessionToken:'a'.repeat(64)}}}
    else if(action==='session'){sessionChecks.push({signed,status});body={account:signed?db.account:null};}
    else if(!signed)status=401;
    else if(account!==db.account)status=403;

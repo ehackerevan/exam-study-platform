@@ -1,3 +1,13 @@
+## Current：Safari 無法保留登入工作階段（2026-12-01）
+
+- 問題：GitHub Pages 跨網域呼叫 Worker，Safari 阻擋第三方 Cookie，登入後 session 仍為訪客。
+- 修改：新版登入使用30天不透明工作階段憑證，保存在本站localStorage並隨POST本文傳送；支援舊Cookie。同步與整合備份一致採用新驗證，保留帳號比對、版本衝突與登出撤銷。
+- 相容：不更動代號、D1、SYNC_PEPPER、進度格式或題目ID；不將登入憑證放入備份。
+- 驗證：實際Worker／隔離SQLite、零Cookie瀏覽器與完整npm run verify。
+- 發布：必須先Worker後Pages。目前Cloudflare連線需重新驗證，Wrangler亦未登入；在後端可部署之前不推送新版前端。
+- 驗證結果：完整npm run verify通過（71項單元、離線、全部瀏覽器及E2E）；Worker dry-run打包通過；真實Worker／隔離SQLite的零Cookie測試涵蓋登入、跨頁、第二裝置、同步、備份匯入匯出與登出撤銷。
+- 狀態：修正與本機驗證完成；等待Cloudflare重新連接後先部署Worker，再合併／發布Pages。
+
 ## Current：2026-11-30 各科官方考古題更新
 
 - 需求：同步 main，核對八科官方題本、答案與勘誤，僅收錄可確認的新題。

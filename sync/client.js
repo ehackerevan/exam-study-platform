@@ -1,11 +1,14 @@
 (function(){
+ const sessionKey='study-pack.sync.sessionToken';
  const endpoint='https://study-pack-sync.ehackerevan.workers.dev';
  let account='',course='',key='',metaKey='',meta=null,enabled=false,timer=null,busy=null,statusNode=null,validator=null;
  const validAccount=value=>typeof value==='string'&&/^[a-f0-9-]{36}$/.test(value);
  function status(text){if(statusNode)statusNode.textContent=text;}
  function conflict(){enabled=false;status('其他裝置的進度已變更；為避免覆蓋，同步已暫停。請先匯出本機備份，或選擇改用雲端進度。');const button=document.getElementById('sync-use-cloud');if(button)button.style.display='';}
  async function request(data){
-  const response=await fetch(endpoint,{method:'POST',credentials:'include',headers:{'Content-Type':'text/plain'},body:JSON.stringify(data),signal:AbortSignal.timeout(3000)});
+  const sessionToken=localStorage.getItem(sessionKey);
+  const payload={...data,...(sessionToken&&!data.sessionMode?{sessionToken}:{})};
+  const response=await fetch(endpoint,{method:'POST',credentials:sessionToken||data.sessionMode==='token'?'omit':'include',headers:{'Content-Type':'text/plain'},body:JSON.stringify(payload),signal:AbortSignal.timeout(3000)});
   if(!response.ok){const e=new Error('request');e.status=response.status;throw e;}
   return response.json();
  }
@@ -34,10 +37,13 @@
    if(action==='register'&&!confirm('建立後請自行保存代號，遺失無法找回。確定建立？'))return;
    status('處理中…');
    try{
-    await request({action,code:value});code.value='';
-    try{const session=await request({action:'session'});if(!validAccount(session.account)){status('登入後無法保存工作階段；請允許此網站使用跨網站 Cookie。');return;}}catch{status('登入後無法保存工作階段；請允許此網站使用跨網站 Cookie。');return;}
+    const result=await request({action,code:value,sessionMode:'token'});code.value='';
+    if(typeof result.sessionToken!=='string'||! /^[a-f0-9]{64}$/.test(result.sessionToken)||!validAccount(result.account))throw Error('session');
+    try{localStorage.setItem(sessionKey,result.sessionToken);if(localStorage.getItem(sessionKey)!==result.sessionToken)throw Error('storage');}
+    catch{status('瀏覽器無法保存登入狀態，請允許此網站儲存資料；本機進度仍保留。');return;}
+    try{const session=await request({action:'session'});if(!validAccount(session.account)){status('登入狀態無法確認，請稍後重新登入；本機進度仍保留。');return;}}catch{status('登入狀態無法確認，請稍後重新登入；本機進度仍保留。');return;}
     location.reload();
-   }catch(e){code.value='';status(e.status===409?'此代號已被使用，請改用其他代號。':e.status===401?'代號不正確。':e.status===429?'操作過於頻繁，請稍後再試。':'連線失敗，或瀏覽器阻擋跨網站 Cookie；進度仍保存在本機。');}
+   }catch(e){code.value='';status(e.status===409?'此代號已被使用，請改用其他代號。':e.status===401?'代號不正確。':e.status===429?'操作過於頻繁，請稍後再試。':'連線失敗，請稍後重試；進度仍保存在本機。');}
   };
   box.querySelector('#sync-use-cloud').onclick=async()=>{
    if(!confirm('將先保留本機備份，再使用最新雲端進度。確定繼續？'))return;
@@ -48,7 +54,7 @@
   };
   box.querySelector('#sync-logout').onclick=async()=>{
    if((meta?.dirty||(!course&&hasPendingProgress()))&&!confirm('本機尚有未同步的進度，登出後會保留在此瀏覽器；確定登出？'))return;
-   try{await request({action:'logout',account});localStorage.removeItem('study-pack.sync.account');location.reload();}catch{status('登出失敗，請檢查網路後重試。');}
+   try{await request({action:'logout',account});localStorage.removeItem(sessionKey);localStorage.removeItem('study-pack.sync.account');location.reload();}catch{status('登出失敗，請檢查網路後重試。');}
   };
   status(account?(course?(enabled?'已登入，進度同步中。':'已登入；同步暫停，本機進度保留。'):'已登入。'):'未登入，進度保存在此瀏覽器。');
  }

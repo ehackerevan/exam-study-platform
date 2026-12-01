@@ -6,10 +6,10 @@
  const indicator=document.getElementById('backup-status'), output=document.getElementById('backup-export'), input=document.getElementById('backup-file'), restore=document.getElementById('backup-import');
  if(!indicator||!output||!input||!restore)return;
  const status=text=>{indicator.textContent=text;};
- async function api(data){const r=await fetch(endpoint,{method:'POST',credentials:'include',headers:{'Content-Type':'text/plain'},body:JSON.stringify(data),signal:AbortSignal.timeout(8000)});if(!r.ok){const e=Error('雲端服務無法使用');e.status=r.status;throw e;}return r.json();}
+ async function api(data){const sessionToken=localStorage.getItem('study-pack.sync.sessionToken');const payload={...data,...(sessionToken?{sessionToken}:{})};const r=await fetch(endpoint,{method:'POST',credentials:sessionToken?'omit':'include',headers:{'Content-Type':'text/plain'},body:JSON.stringify(payload),signal:AbortSignal.timeout(8000)});if(!r.ok){const e=Error('雲端服務無法使用');e.status=r.status;throw e;}return r.json();}
  async function cloud(){
   if(location.protocol==='file:'||location.origin==='null')return null;
-  try{const session=await api({action:'session'});if(!/^[a-f0-9-]{36}$/.test(session.account))throw Error('帳號格式錯誤');return {id:session.account,items:(await api({action:'read-all',account:session.account})).items};}
+  try{const session=await api({action:'session'});if(session.account===null&&!localStorage.getItem('study-pack.sync.account'))return null;if(!/^[a-f0-9-]{36}$/.test(session.account))throw Error('帳號格式錯誤');return {id:session.account,items:(await api({action:'read-all',account:session.account})).items};}
   catch(e){if(e.status===401&&!localStorage.getItem('study-pack.sync.account'))return null;throw Error('無法讀取完整的雲端紀錄，請先登入並確認網路正常。');}
  }
  function valid(value,id){try{window.StudyProgress.validate(value,id);return true;}catch{return false;}}
