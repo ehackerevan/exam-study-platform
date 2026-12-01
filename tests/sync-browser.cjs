@@ -45,7 +45,31 @@ const {chromium}=require('playwright'),{pathToFileURL}=require('node:url'),{tmpd
   await catalog.p.locator('#sync-logout').click();assert(warned,'catalog warns before leaving dirty records');assert(await catalog.p.locator('#sync-logout').isVisible());
   catalog.p.once('dialog',d=>d.accept());await Promise.all([catalog.p.waitForEvent('framenavigated'),catalog.p.locator('#sync-logout').click()]);
   assert(await catalog.p.evaluate(key=>JSON.parse(localStorage.getItem(key)).dirty,dirtyKey),'logout preserves pending records');
+  // 模擬 iOS Safari 封鎖跨網站 Cookie（伺服器僅憑 body token 辨識工作階段）
+  const ios=await browser.newContext({viewport:{width:390,height:844}});let iosToken='b'.repeat(64),iosActive=false;
+  await ios.route('https://static.cloudflareinsights.com/**',r=>r.fulfill({status:200,body:''}));
+  await ios.route('https://study-pack-metrics.ehackerevan.workers.dev/**',r=>r.fulfill({status:r.request().method()==='POST'?204:200,headers:{'Access-Control-Allow-Origin':'*'},body:r.request().method()==='POST'?'':JSON.stringify({totals:[],questions:[]})}));
+  await ios.route('https://study-pack-sync.ehackerevan.workers.dev/**',async r=>{
+   const {action,account,code,revision,progress,token}=JSON.parse(r.request().postData());let status=200,body={};
+   const authed=iosActive&&token===iosToken;
+   if(action==='login'){if(code!==db.code)status=401;else {iosActive=true;body={account:db.account,token:iosToken};}}
+   else if(action==='session'){body={account:authed?db.account:null};}
+   else if(!authed)status=401;
+   else if(account!==db.account)status=403;
+   else if(action==='logout')iosActive=false;
+   else if(action==='read')body={revision:db.revision,data:db.data};
+   else if(action==='write'){if(revision!==db.revision)status=409;else{db.revision++;db.data=progress;body={revision:db.revision};}}
+   await r.fulfill({status,headers:{'Access-Control-Allow-Origin':'null','Access-Control-Allow-Credentials':'true','Content-Type':'application/json'},body:JSON.stringify(body)});
+  });
+  const iosPage=await ios.newPage();iosPage.on('dialog',d=>d.accept());iosPage.on('pageerror',e=>errors.push(e.message));
+  await iosPage.goto(url);await openView(iosPage,'settings');
+  await iosPage.locator('#sync-code').fill('Strong-code-1234');
+  await Promise.all([iosPage.waitForEvent('framenavigated'),iosPage.locator('#sync-login').click()]);
+  await openView(iosPage,'settings');await iosPage.locator('#sync-logout').waitFor();
+  assert.equal(await iosPage.evaluate(()=>localStorage.getItem('study-pack.sync.token')),iosToken);
+  await Promise.all([iosPage.waitForEvent('framenavigated'),iosPage.locator('#sync-logout').click()]);
+  assert.equal(await iosPage.evaluate(()=>localStorage.getItem('study-pack.sync.token')),null);
   assert.equal(await b.p.evaluate(()=>document.documentElement.scrollWidth),390);assert(sessionChecks.some(x=>!x.signed&&x.status===200),'guest session probes are normal responses');assert.deepEqual(errors,[]);
-  console.log('PASS: registration, progress upload and cross-device restore, conflict safety and mobile');
+  console.log('PASS: registration, progress upload and cross-device restore, conflict safety, iOS cookie-blocked fallback and mobile');
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});

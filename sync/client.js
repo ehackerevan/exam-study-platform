@@ -1,11 +1,18 @@
 (function(){
  const endpoint='https://study-pack-sync.ehackerevan.workers.dev';
+ const tokenKey='study-pack.sync.token';
  let account='',course='',key='',metaKey='',meta=null,enabled=false,timer=null,busy=null,statusNode=null,validator=null;
  const validAccount=value=>typeof value==='string'&&/^[a-f0-9-]{36}$/.test(value);
+ const validToken=value=>typeof value==='string'&&/^[a-f0-9]{64}$/.test(value);
+ function readToken(){try{const value=localStorage.getItem(tokenKey)||'';return validToken(value)?value:'';}catch{return '';}}
+ function writeToken(value){try{if(validToken(value))localStorage.setItem(tokenKey,value);else localStorage.removeItem(tokenKey);}catch{}}
+ function clearToken(){try{localStorage.removeItem(tokenKey);}catch{}}
  function status(text){if(statusNode)statusNode.textContent=text;}
  function conflict(){enabled=false;status('其他裝置的進度已變更；為避免覆蓋，同步已暫停。請先匯出本機備份，或選擇改用雲端進度。');const button=document.getElementById('sync-use-cloud');if(button)button.style.display='';}
- async function request(data){
-  const response=await fetch(endpoint,{method:'POST',credentials:'include',headers:{'Content-Type':'text/plain'},body:JSON.stringify(data),signal:AbortSignal.timeout(3000)});
+ async function request(data,useToken=true){
+  const token=useToken&&data.action!=='login'&&data.action!=='register'?readToken():'';
+  const payload=token?{...data,token}:data;
+  const response=await fetch(endpoint,{method:'POST',credentials:'include',headers:{'Content-Type':'text/plain'},body:JSON.stringify(payload),signal:AbortSignal.timeout(3000)});
   if(!response.ok){const e=new Error('request');e.status=response.status;throw e;}
   return response.json();
  }
@@ -34,8 +41,17 @@
    if(action==='register'&&!confirm('建立後請自行保存代號，遺失無法找回。確定建立？'))return;
    status('處理中…');
    try{
-    await request({action,code:value});code.value='';
-    try{const session=await request({action:'session'});if(!validAccount(session.account)){status('登入後無法保存工作階段；請允許此網站使用跨網站 Cookie。');return;}}catch{status('登入後無法保存工作階段；請允許此網站使用跨網站 Cookie。');return;}
+    const auth=await request({action,code:value},false);code.value='';
+    let verified=false;
+    try{const cookieSession=await request({action:'session'},false);if(validAccount(cookieSession.account)&&cookieSession.account===auth.account){clearToken();verified=true;}}catch{}
+    if(!verified&&validToken(auth.token)){
+     writeToken(auth.token);
+     if(readToken()===auth.token){
+      try{const tokenSession=await request({action:'session'},true);if(validAccount(tokenSession.account)&&tokenSession.account===auth.account)verified=true;}catch{}
+     }
+     if(!verified)clearToken();
+    }
+    if(!verified){status('登入後無法保存工作階段；請確認瀏覽器未封鎖本機儲存空間或跨網站 Cookie。');return;}
     location.reload();
    }catch(e){code.value='';status(e.status===409?'此代號已被使用，請改用其他代號。':e.status===401?'代號不正確。':e.status===429?'操作過於頻繁，請稍後再試。':'連線失敗，或瀏覽器阻擋跨網站 Cookie；進度仍保存在本機。');}
   };
@@ -48,16 +64,16 @@
   };
   box.querySelector('#sync-logout').onclick=async()=>{
    if((meta?.dirty||(!course&&hasPendingProgress()))&&!confirm('本機尚有未同步的進度，登出後會保留在此瀏覽器；確定登出？'))return;
-   try{await request({action:'logout',account});localStorage.removeItem('study-pack.sync.account');location.reload();}catch{status('登出失敗，請檢查網路後重試。');}
+   try{await request({action:'logout',account});clearToken();localStorage.removeItem('study-pack.sync.account');location.reload();}catch{status('登出失敗，請檢查網路後重試。');}
   };
   status(account?(course?(enabled?'已登入，進度同步中。':'已登入；同步暫停，本機進度保留。'):'已登入。'):'未登入，進度保存在此瀏覽器。');
  }
  async function bootstrap(id, guestKey, normalize){
   course=id;validator=normalize;let remote;
-  try{account=(await request({action:'session'})).account;if(!validAccount(account)){account='';try{localStorage.removeItem('study-pack.sync.account');}catch{}panel();return guestKey;}
+  try{account=(await request({action:'session'})).account;if(!validAccount(account)){account='';clearToken();try{localStorage.removeItem('study-pack.sync.account');}catch{}panel();return guestKey;}
    localStorage.setItem('study-pack.sync.account',account);remote=await request({action:'read',account,course});
   }catch(e){
-   if(e.status===401){account='';try{localStorage.removeItem('study-pack.sync.account');}catch{}panel();return guestKey;}
+   if(e.status===401){account='';clearToken();try{localStorage.removeItem('study-pack.sync.account');}catch{}panel();return guestKey;}
    try{
     account=account||localStorage.getItem('study-pack.sync.account')||'';
     if(!/^[a-f0-9-]{36}$/.test(account))throw Error('no local account');
@@ -106,8 +122,8 @@
   const login=document.getElementById('catalog-login');login.hidden=false;
   document.querySelector('a[href="#catalog-login"]')?.addEventListener('click',()=>{login.open=true;});
   request({action:'session'}).then(result=>{
-   if(!validAccount(result.account)){localStorage.removeItem('study-pack.sync.account');panel();return;}
+   if(!validAccount(result.account)){clearToken();localStorage.removeItem('study-pack.sync.account');panel();return;}
    account=result.account;localStorage.setItem('study-pack.sync.account',account);panel();
-  }).catch(error=>{if(error.status===401)localStorage.removeItem('study-pack.sync.account');panel();});
+  }).catch(error=>{if(error.status===401){clearToken();localStorage.removeItem('study-pack.sync.account');}panel();});
  }});
 })();

@@ -107,3 +107,56 @@ test('改用雲端進度時帳號改變，不把新帳號資料覆蓋到舊帳�
   await node('#sync-use-cloud').onclick();assert.equal(reloaded,false);assert.deepEqual(JSON.parse(localStorage.getItem(key)),{marker:'A-local-new'});assert.equal(JSON.parse(localStorage.getItem(key+'.sync')).dirty,true);assert.equal([...storage.keys()].some(k=>k.includes('.backup.')),false);
  }finally {env.db.close();}
 });
+
+test('跨網站 Cookie 被封鎖時，Worker 與客戶端可降級以工作階段權杖完成登入、同步、備份與登出',async()=>{
+ const env=makeEnv();try {
+  const reg=await call(env,{action:'register',code:'Safari-Fallback-1234'});assert.equal(reg.status,200);
+  const regBody=await reg.json();assert.match(regBody.token,/^[a-f0-9]{64}$/);
+  const otherReg=await call(env,{action:'register',code:'Safari-Other-5678'});const otherBody=await otherReg.json();
+  const otherCookie=otherReg.headers.get('set-cookie').split(';')[0];
+  assert.deepEqual(await (await call(env,{action:'session',token:regBody.token})).json(),{account:regBody.account});
+  const progress={format:'study-pack-progress-v1',packId:'trust-exam',completedChapters:['ios-ch1'],questionStats:{},lastPosition:{chapterId:''}};
+  assert.equal((await call(env,{action:'write',account:regBody.account,course:'trust-exam',revision:0,progress,token:regBody.token})).status,200);
+  assert.deepEqual((await (await call(env,{action:'read',account:regBody.account,course:'trust-exam',token:regBody.token})).json()).data,progress);
+  assert.equal((await call(env,{action:'read-all',account:regBody.account,token:regBody.token})).status,200);
+  assert.equal((await call(env,{action:'write',account:otherBody.account,course:'trust-exam',revision:0,progress,token:regBody.token})).status,403);
+  assert.deepEqual(await (await call(env,{action:'session',token:regBody.token},otherCookie)).json(),{account:otherBody.account});
+
+  const nodes=new Map(),node=selector=>{if(!nodes.has(selector))nodes.set(selector,{style:{},value:'',textContent:''});return nodes.get(selector);};
+  const box={setAttribute(){},querySelector:node},target={querySelector:()=>({after(){}})};
+  const storage=new Map(),localStorage={getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,String(v)),removeItem:k=>storage.delete(k)};
+  let reloaded=0;
+  const makeContext=(cookieMode)=>({window:{addEventListener(){}},document:{querySelector:s=>s==='#view-settings > div'?target:null,getElementById:()=>null,createElement:()=>box,addEventListener(){}},localStorage,location:{reload(){reloaded++;}},AbortSignal,setTimeout:()=>1,clearTimeout(){},confirm:()=>true,fetch:async(url,options)=>call(env,JSON.parse(options.body),cookieMode?cookieMode.value:'')});
+  const safariCtx=makeContext(null);progressStore(safariCtx);vm.runInNewContext(readFileSync('sync/client.js','utf8'),safariCtx);
+  await safariCtx.window.StudySync.bootstrap('trust-exam','guest',v=>v);
+  node('#sync-code').value='Safari-Fallback-1234';
+  await node('#sync-login').onclick();
+  assert.equal(reloaded,1,'iOS Safari 登入後應透過 token 驗證並重載');
+  const savedToken=storage.get('study-pack.sync.token');assert.match(savedToken,/^[a-f0-9]{64}$/);
+
+  const reloadedCtx=makeContext(null);progressStore(reloadedCtx);vm.runInNewContext(readFileSync('sync/client.js','utf8'),reloadedCtx);
+  const key=await reloadedCtx.window.StudySync.bootstrap('trust-exam','guest',v=>v);
+  assert(key.includes(regBody.account));assert.deepEqual(JSON.parse(storage.get(key)),progress);
+
+  const backupNodes=Object.fromEntries(['backup-status','backup-export','backup-file','backup-import'].map(id=>[id,{}]));
+  const backupData={format:'study-pack-complete-backup-v1',materials:{'教材.html':'教材'},records:{guest:{},account:{'trust-exam':{...progress,completedChapters:['ios-imported']}}}};
+  backupNodes['backup-file'].files=[{size:100,text:async()=>JSON.stringify(backupData)}];
+  const backupCtx={document:{getElementById:id=>backupNodes[id]},location:{protocol:'https:',origin},window:{dispatchEvent(){}},Event,localStorage,AbortSignal,confirm:()=>true,fetch:async(url,options)=>call(env,JSON.parse(options.body))};
+  progressStore(backupCtx);vm.runInNewContext(readFileSync('src/renderer/complete-backup.js','utf8'),backupCtx);
+  await backupNodes['backup-file'].onchange();
+  assert.match(backupNodes['backup-status'].textContent,/已還原全部個人紀錄/);
+  assert.deepEqual((await (await call(env,{action:'read',account:regBody.account,course:'trust-exam',token:savedToken})).json()).data.completedChapters,['ios-imported']);
+
+  await node('#sync-logout').onclick();
+  assert.equal(storage.has('study-pack.sync.token'),false);
+  assert.deepEqual(await (await call(env,{action:'session',token:savedToken})).json(),{account:null});
+
+  const cookieJar={value:''};
+  const desktopCtx={window:{addEventListener(){}},document:{querySelector:s=>s==='#view-settings > div'?target:null,getElementById:()=>null,createElement:()=>box,addEventListener(){}},localStorage,location:{reload(){reloaded++;}},AbortSignal,setTimeout:()=>1,clearTimeout(){},confirm:()=>true,fetch:async(url,options)=>{const res=await call(env,JSON.parse(options.body),cookieJar.value);const sc=res.headers.get('set-cookie');if(sc)cookieJar.value=sc.split(';')[0];return res;}};
+  progressStore(desktopCtx);vm.runInNewContext(readFileSync('sync/client.js','utf8'),desktopCtx);
+  await desktopCtx.window.StudySync.bootstrap('trust-exam','guest',v=>v);
+  node('#sync-code').value='Safari-Fallback-1234';
+  await node('#sync-login').onclick();
+  assert.equal(storage.has('study-pack.sync.token'),false,'支援 Cookie 的瀏覽器不應保存 token 至 localStorage');
+ }finally {env.db.close();}
+});

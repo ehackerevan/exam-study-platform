@@ -38,9 +38,10 @@ export default {async fetch(req,env){
       }
       const token=randomBytes(32).toString('hex'),expires=Math.floor(Date.now()/1000)+60*60*24*30;
       await env.DB.prepare('INSERT INTO sync_sessions (token_hash,account_id,expires) VALUES (?,?,?)').bind(digest(token),account.id,expires).run();
-      return reply(200,{account:account.id},{'Set-Cookie':cookie(token,60*60*24*30)});
+      return reply(200,{account:account.id,token},{'Set-Cookie':cookie(token,60*60*24*30)});
     }
-    const token=(req.headers.get('Cookie')||'').split(';').map(v=>v.trim()).find(v=>v.startsWith('__Host-study_session='))?.slice('__Host-study_session='.length);
+    const cookieToken=(req.headers.get('Cookie')||'').split(';').map(v=>v.trim()).find(v=>v.startsWith('__Host-study_session='))?.slice('__Host-study_session='.length);
+    const token=cookieToken||(typeof data.token==='string'?data.token:'');
     if(action==='session'&&(!token||! /^[a-f0-9]{64}$/.test(token)))return reply(200,{account:null});
     if(!token||! /^[a-f0-9]{64}$/.test(token))return reply(401);
     const session=await env.DB.prepare('SELECT account_id FROM sync_sessions WHERE token_hash = ? AND expires > ?').bind(digest(token),Math.floor(Date.now()/1000)).first();
