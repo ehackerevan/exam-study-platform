@@ -16,7 +16,9 @@
 
   // 常數與門檻設定
   const canGrade = question => question.answerUnderReview !== true;
-  const chapterQuestions = new Map(pack.chapters.map(ch=>[ch.id,pack.questions.filter(q=>q.chapterId===ch.id&&canGrade(q))]));
+  const scorableQuestions = pack.questions.filter(canGrade);
+  const scorableQuestionIds = new Set(scorableQuestions.map(question => question.id));
+  const chapterQuestions = new Map(pack.chapters.map(ch=>[ch.id,scorableQuestions.filter(q=>q.chapterId===ch.id)]));
   const primaryKnowledge = q => q.knowledgePoints?.[0] || '其他／未分類';
   const questionIds = new Set(pack.questions.map(question => question.id));
   const readingSections = chapter => chapter.teachingSections || chapter.sections;
@@ -309,8 +311,8 @@
 
   // ===== 1. Dashboard 渲染 =====
   function renderQuestionCompletion() {
-    const total=questionIds.size;
-    const answered=Object.entries(progress.questionStats).filter(([id,stats])=>questionIds.has(id)&&stats.attempts>0).length;
+    const total=scorableQuestionIds.size;
+    const answered=Object.entries(progress.questionStats).filter(([id,stats])=>scorableQuestionIds.has(id)&&stats.attempts>0).length;
     const percent=total ? (answered===total ? 100 : Math.floor(answered/total*10000)/100) : 0;
     document.getElementById('stat-total-attempts').textContent=answered;
     document.getElementById('stat-question-total').textContent=total;
@@ -354,7 +356,7 @@
     let totalCorrect = 0;
     let currentWrongCount = 0; // lastResult === false
 
-    const statEntries = Object.entries(progress.questionStats).filter(([id]) => questionIds.has(id));
+    const statEntries = Object.entries(progress.questionStats).filter(([id]) => scorableQuestionIds.has(id));
     for (const [, st] of statEntries) {
       totalAttempts += (st.attempts || 0);
       totalWrong += (st.wrongCount || 0);
@@ -377,7 +379,7 @@
     document.getElementById('stat-last-chapter').textContent = lastCh ? lastCh.title : '尚未開始';
 
     const reviewPoints = new Map();
-    pack.questions.filter(question => progress.questionStats[question.id]?.lastResult === false).forEach(question => {
+    scorableQuestions.filter(question => progress.questionStats[question.id]?.lastResult === false).forEach(question => {
       [primaryKnowledge(question)].forEach(point => reviewPoints.set(point, (reviewPoints.get(point) || 0) + 1));
     });
     document.getElementById('knowledge-review-list').textContent = [...reviewPoints].sort((a,b) => b[1] - a[1]).slice(0,5).map(([point,count]) => `${point}：${count} 題待複習`).join('；') || '目前沒有待複習錯題。';
@@ -1370,7 +1372,7 @@
     // 測驗設定表單初始化
     const quizChSelect = document.getElementById('quiz-select-chapter');
     if (quizChSelect) {
-      pack.chapters.filter(c => pack.questions.some(q => q.chapterId === c.id)).forEach(c => {
+      pack.chapters.filter(c => chapterQuestions.get(c.id).length).forEach(c => {
         const opt = document.createElement('option');
         opt.value = c.id;
         opt.textContent = `${c.title}（${chapterQuestions.get(c.id).length} 題）`;
@@ -1382,7 +1384,7 @@
     const knowledgeSelect = document.getElementById('quiz-select-knowledge-point');
     if (knowledgeSelect) {
       const knowledgeQuestions = new Map();
-      for (const question of pack.questions) for (const label of [primaryKnowledge(question)]) {
+      for (const question of scorableQuestions) for (const label of [primaryKnowledge(question)]) {
         if (!knowledgeQuestions.has(label)) knowledgeQuestions.set(label, []);
         knowledgeQuestions.get(label).push(question);
       }
@@ -1401,7 +1403,7 @@
     const examSelect = document.getElementById('quiz-select-exam');
     if (examSelect) {
       const exams = new Map();
-      for (const question of pack.questions) {
+      for (const question of scorableQuestions) {
         const source = question.sourceExam;
         if (source?.term && source.subject) exams.set(JSON.stringify([source.term, source.subject]), source);
       }
@@ -1419,7 +1421,7 @@
     const featuredSelect = document.getElementById('quiz-select-featured');
     if (featuredSelect) {
       const groups = new Map();
-      for (const question of pack.questions) {
+      for (const question of scorableQuestions) {
         if (!question.featuredGroup) continue;
         groups.set(question.featuredGroup, (groups.get(question.featuredGroup) || 0) + 1);
       }
