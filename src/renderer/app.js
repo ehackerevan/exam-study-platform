@@ -15,7 +15,8 @@
   }
 
   // 常數與門檻設定
-  const chapterQuestions = new Map(pack.chapters.map(ch=>[ch.id,pack.questions.filter(q=>q.chapterId===ch.id)]));
+  const canGrade = question => question.answerUnderReview !== true;
+  const chapterQuestions = new Map(pack.chapters.map(ch=>[ch.id,pack.questions.filter(q=>q.chapterId===ch.id&&canGrade(q))]));
   const primaryKnowledge = q => q.knowledgePoints?.[0] || '其他／未分類';
   const questionIds = new Set(pack.questions.map(question => question.id));
   const readingSections = chapter => chapter.teachingSections || chapter.sections;
@@ -654,7 +655,7 @@
     if (!practice.hidden) {
       const questionById = new Map(pack.questions.map(question => [question.id, question]));
       const preferred=(ch.practiceQuestionIds || []).map(id=>questionById.get(id)).filter(Boolean);
-      const practiceQuestions=[...new Map([...preferred,...pack.questions.filter(q=>q.chapterId===ch.id)].filter(q=>!isQuestionHidden(q)).map(q=>[q.id,q])).values()].slice(0,10);
+      const practiceQuestions=[...new Map([...preferred,...pack.questions.filter(q=>q.chapterId===ch.id)].filter(q=>canGrade(q)&&!isQuestionHidden(q)).map(q=>[q.id,q])).values()].slice(0,10);
       document.getElementById('chapter-practice-title').textContent = /00$/.test(ch.id) ? `全科暖身練習（${practiceQuestions.length} 題）` : `更多本章練習（${practiceQuestions.length} 題）`;
       document.getElementById('chapter-practice-scope').textContent = ch.practiceConcepts?.length ? `涵蓋：${ch.practiceConcepts.join('、')}。` : '';
       if(practiceQuestions.length<10)document.getElementById('chapter-practice-scope').textContent+=` 已排除隱藏題目，目前可練 ${practiceQuestions.length} 題。`;
@@ -851,7 +852,7 @@
       pool = [...pack.questions];
     }
 
-    pool=pool.filter(question=>!isQuestionHidden(question)&&(!document.getElementById('only-personal-favorites')?.checked||progress.favoriteQuestionIds.includes(question.id)));
+    pool=pool.filter(question=>canGrade(question)&&!isQuestionHidden(question)&&(!document.getElementById('only-personal-favorites')?.checked||progress.favoriteQuestionIds.includes(question.id)));
     // 洗牌
     if (mode === 'exam') pool.sort((a, b) => a.sourceExam.number - b.sourceExam.number);
     else if (mode !== 'featured') for (let i = pool.length - 1; i > 0; i--) {

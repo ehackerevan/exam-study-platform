@@ -1,0 +1,9074 @@
+{
+  "date": "2026-12-14",
+  "scope": "Recorded ESG/AML duplicate year/term/question identities only. Not a current-law review or a claim that each historical paper is complete.",
+  "archiveTotal": 8505,
+  "collisionGroupsBefore": 231,
+  "collisionGroupsAfter": 0,
+  "changed": 396,
+  "questionNumberAndStemRepairs": 2,
+  "sources": {
+    "sfi-82": {
+      "questionUrl": "https://examweb.sfi.org.tw/Download/01/82.pdf",
+      "answerUrl": "https://examweb.sfi.org.tw/Download/01/82a.pdf",
+      "provenance": "publisher-hosted",
+      "details": "114-08-10 高雄考區",
+      "sourcePdfSha256": "783f72f1b046db97f048457fd6e0e0ec69f9afbaf10f949d6f839016c9809345",
+      "keyPdfSha256": "ce4a48ed4e837e21db571b8232433fa0d738d1fdf73a2d1a2d9c9f4bedf21634"
+    },
+    "aml109-1a": {
+      "questionUrl": "https://passtwexams.com/wp-content/uploads/2026/10/109-1第一場金融研訓院.pdf",
+      "answerUrl": "https://passtwexams.com/wp-content/uploads/2026/10/109-1第一場金融研訓院ans.pdf",
+      "provenance": "publisher document on third-party mirror",
+      "details": "台灣金融研訓院第一場",
+      "sourcePdfSha256": "82e43add98560ff3dcffa36ff0ee40ba04a031dffa34815684f9b55ce194d506",
+      "keyPdfSha256": "37dfc2c29f6e357adf806e117795c22c3edccd535df32282f5ff4629ea4249bc"
+    },
+    "aml109-1b": {
+      "questionUrl": "https://passtwexams.com/wp-content/uploads/2026/10/109-1第二場金融研訓院.pdf",
+      "answerUrl": "https://passtwexams.com/wp-content/uploads/2026/10/109-1第二場金融研訓院ans.pdf",
+      "provenance": "publisher document on third-party mirror",
+      "details": "台灣金融研訓院第二場",
+      "sourcePdfSha256": "94f6c568a29e57b20136dce1c08b78459af3d715e1b8128f8600829b2b625686",
+      "keyPdfSha256": "b7eba243fa8db48d65e98f0046bdb5a70a5c6083fcd398587dfec2e6e0ce3968"
+    },
+    "aml110-am": {
+      "questionUrl": "https://passtwexams.com/wp-content/uploads/2026/08/110-2一金融研訓院.pdf",
+      "answerUrl": "https://passtwexams.com/wp-content/uploads/2026/08/110-2一金融研訓院ans.pdf",
+      "provenance": "publisher document on third-party mirror",
+      "details": "保險事業發展中心上午；鏡像檔名誤稱金研院，以卷首為準",
+      "sourcePdfSha256": "e85f1076f1e2775c16f6b79f2f77502800424efda31d7bb26df2e1fd229a94e8",
+      "keyPdfSha256": "8b01acd29526da4ba6b210e4bc4f124540d3cf0013e42d49aab1524807ac88f7"
+    },
+    "aml110-pm": {
+      "questionUrl": "https://passtwexams.com/wp-content/uploads/2026/08/110-2二金融研訓院.pdf",
+      "answerUrl": "https://passtwexams.com/wp-content/uploads/2026/08/110-2二金融研訓院ans.pdf",
+      "provenance": "publisher document on third-party mirror",
+      "details": "保險事業發展中心下午；鏡像檔名誤稱金研院，以卷首為準",
+      "sourcePdfSha256": "ffb45d77ff7636dc6c85c8f5fe5f9d7f23f54a384aa218b646845b139ea333cd",
+      "keyPdfSha256": "38c92113d26931bbef99a425465693e623098ae8cd8aecb5c3e4421fc7883f44"
+    },
+    "aml112-1": {
+      "questionUrl": "https://passtwexams.com/wp-content/uploads/2026/08/112-1保險事業.pdf",
+      "answerUrl": "https://passtwexams.com/wp-content/uploads/2026/08/112-1保險事業ans.pdf",
+      "provenance": "publisher document on third-party mirror",
+      "details": "保險事業發展中心；以同卷題幹與答案配對",
+      "sourcePdfSha256": "6bfe2c3b6bc8617b54ee662b1c3182970d5e66a333dbde3e9362842780d1e871",
+      "keyPdfSha256": "cf3d36971cd3426cec7de4a87703ae07a30cd85674ed4577014a6afa0481611d"
+    },
+    "aml114-4": {
+      "questionUrl": "https://examweb.sfi.org.tw/Download/01/99.pdf#page=3",
+      "answerUrl": "https://examweb.sfi.org.tw/Download/01/99a.pdf#page=1",
+      "provenance": "historical indexed copy of publisher PDF; current unversioned URLs now serve 115年第4次",
+      "details": "114年第4次第25題，歷史索引題目及答案、證基會2025-12-08公告：https://www.sfi.org.tw/News?id=2488"
+    }
+  },
+  "records": [
+    {
+      "archiveIndex": 4423,
+      "id": "esg-114-4-6",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 6,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 6,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 4460,
+      "id": "esg-114-4-44",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 44,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 44,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 4495,
+      "id": "esg-114-4-1-708",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 1,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 1,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 4496,
+      "id": "esg-114-4-2-709",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 2,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 2,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 4497,
+      "id": "esg-114-4-3-710",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 3,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 3,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 4498,
+      "id": "esg-114-4-4-711",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 4,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 4,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 4499,
+      "id": "esg-114-4-5-712",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 5,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 5,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 4500,
+      "id": "esg-114-4-7-714",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 7,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 7,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 4501,
+      "id": "esg-114-4-8-715",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 8,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 8,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 4502,
+      "id": "esg-114-4-9-716",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 9,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 9,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 4503,
+      "id": "esg-114-4-10-717",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 10,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 10,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 4504,
+      "id": "esg-114-4-11-718",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 11,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 11,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 4505,
+      "id": "esg-114-4-13-720",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 13,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 13,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 4506,
+      "id": "esg-114-4-14-721",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 14,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 14,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 4507,
+      "id": "esg-114-4-15-722",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 15,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 15,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 4508,
+      "id": "esg-114-4-16-723",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 16,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 16,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 4509,
+      "id": "esg-114-4-17-724",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 17,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 17,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 4510,
+      "id": "esg-114-4-18-725",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 18,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 18,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 4511,
+      "id": "esg-114-4-19-726",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 19,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 19,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 4512,
+      "id": "esg-114-4-20-727",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 20,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 20,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 4513,
+      "id": "esg-114-4-21-728",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 21,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 21,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 4514,
+      "id": "esg-114-4-22-729",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 22,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 22,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 4515,
+      "id": "esg-114-4-23-730",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 23,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 23,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 4516,
+      "id": "esg-114-4-24-731",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 24,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 24,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 4517,
+      "id": "esg-114-4-25-732",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 25,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 25,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 4518,
+      "id": "esg-114-4-26-733",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 26,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 26,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 4519,
+      "id": "esg-114-4-27-734",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 27,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 27,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 4520,
+      "id": "esg-114-4-29-736",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 29,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 29,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 4521,
+      "id": "esg-114-4-30-737",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 30,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 30,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 4522,
+      "id": "esg-114-4-31-738",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 31,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 31,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 4523,
+      "id": "esg-114-4-32-739",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 32,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 32,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 4524,
+      "id": "esg-114-4-33-740",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 33,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 33,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 4525,
+      "id": "esg-114-4-34-741",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 34,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 34,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 4526,
+      "id": "esg-114-4-35-742",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 35,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 35,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 4527,
+      "id": "esg-114-4-36-743",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 36,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 36,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 4528,
+      "id": "esg-114-4-37-744",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 37,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 37,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 4529,
+      "id": "esg-114-4-38-745",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 38,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 38,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 4530,
+      "id": "esg-114-4-39-746",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 39,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 39,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 4531,
+      "id": "esg-114-4-40-747",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 40,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 40,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 4532,
+      "id": "esg-114-4-41-748",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 41,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 41,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 4533,
+      "id": "esg-114-4-42-749",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 42,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 42,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 4534,
+      "id": "esg-114-4-43-750",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 43,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 43,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 4535,
+      "id": "esg-114-4-45-752",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 45,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 45,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 4536,
+      "id": "esg-114-4-46-753",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 46,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 46,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 4537,
+      "id": "esg-114-4-47-754",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 47,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 47,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 4538,
+      "id": "esg-114-4-48-755",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 48,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 48,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 4539,
+      "id": "esg-114-4-49-756",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 49,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 49,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4540,
+      "id": "esg-114-4-50-757",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 50,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 50,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4541,
+      "id": "esg-114-4-51-758",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 51,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 51,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4542,
+      "id": "esg-114-4-52-759",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 52,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 52,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4543,
+      "id": "esg-114-4-53",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 53,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 53,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4544,
+      "id": "esg-114-4-54-761",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 54,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 54,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4545,
+      "id": "esg-114-4-55-762",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 55,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 55,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4546,
+      "id": "esg-114-4-56-763",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 56,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 56,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4547,
+      "id": "esg-114-4-57-764",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 57,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 57,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4548,
+      "id": "esg-114-4-58-765",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 58,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 58,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4549,
+      "id": "esg-114-4-59-766",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 59,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 59,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4550,
+      "id": "esg-114-4-60-767",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 60,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 60,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4551,
+      "id": "esg-114-4-61-768",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 61,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 61,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4552,
+      "id": "esg-114-4-62-769",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 62,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 62,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4553,
+      "id": "esg-114-4-63-770",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 63,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 63,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4554,
+      "id": "esg-114-4-64-771",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 64,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 64,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4555,
+      "id": "esg-114-4-65-772",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 65,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 65,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4556,
+      "id": "esg-114-4-66-773",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 66,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 66,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4557,
+      "id": "esg-114-4-67-774",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 67,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 67,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4558,
+      "id": "esg-114-4-68-775",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 68,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 68,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4559,
+      "id": "esg-114-4-69-776",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 69,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 69,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4560,
+      "id": "esg-114-4-70-777",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 70,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 70,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 4561,
+      "id": "esg-114-4-71-778",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 71,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 71,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 4562,
+      "id": "esg-114-4-72-779",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 72,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 72,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 4563,
+      "id": "esg-114-4-73-780",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 73,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 73,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 4564,
+      "id": "esg-114-4-74-781",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 74,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 74,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 4565,
+      "id": "esg-114-4-75-782",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 75,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 75,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 4566,
+      "id": "esg-114-4-76-783",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 76,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 76,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 4567,
+      "id": "esg-114-4-77-784",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 77,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 77,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 4568,
+      "id": "esg-114-4-78-785",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 78,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 78,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 4569,
+      "id": "esg-114-4-79-786",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 79,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 79,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 4570,
+      "id": "esg-114-4-80-787",
+      "category": "永續發展",
+      "before": {
+        "period": "114-4",
+        "number": 80,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114-4（高雄考區）",
+        "number": 80,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "sfi-82",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 5499,
+      "id": "aml-109年第1次-1",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 1,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 1,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5500,
+      "id": "aml-109年第1次-2",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 2,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 2,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5501,
+      "id": "aml-109年第1次-3",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 3,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 3,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5502,
+      "id": "aml-109年第1次-4",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 4,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 4,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5503,
+      "id": "aml-109年第1次-5",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 5,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 5,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5504,
+      "id": "aml-109年第1次-6",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 6,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 6,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5505,
+      "id": "aml-109年第1次-7",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 7,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 7,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5506,
+      "id": "aml-109年第1次-8",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 8,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 8,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5507,
+      "id": "aml-109年第1次-9",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 9,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 9,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5508,
+      "id": "aml-109年第1次-10",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 10,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 10,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5509,
+      "id": "aml-109年第1次-11",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 11,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 11,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5510,
+      "id": "aml-109年第1次-12",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 12,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 12,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5511,
+      "id": "aml-109年第1次-13",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 13,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 13,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5512,
+      "id": "aml-109年第1次-14",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 14,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 14,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5513,
+      "id": "aml-109年第1次-15",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 15,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 15,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5514,
+      "id": "aml-109年第1次-16",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 16,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 16,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5515,
+      "id": "aml-109年第1次-17",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 17,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 17,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5516,
+      "id": "aml-109年第1次-18",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 18,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 18,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5517,
+      "id": "aml-109年第1次-19",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 19,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 19,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5518,
+      "id": "aml-109年第1次-20",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 20,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 20,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5519,
+      "id": "aml-109年第1次-21",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 21,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 21,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5520,
+      "id": "aml-109年第1次-22",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 22,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 22,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5521,
+      "id": "aml-109年第1次-23",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 23,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 23,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5522,
+      "id": "aml-109年第1次-24",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 24,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 24,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5523,
+      "id": "aml-109年第1次-25",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 25,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 25,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5524,
+      "id": "aml-109年第1次-26",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 26,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 26,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5525,
+      "id": "aml-109年第1次-27",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 27,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 27,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5526,
+      "id": "aml-109年第1次-28",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 28,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 28,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5527,
+      "id": "aml-109年第1次-29",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 29,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 29,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5528,
+      "id": "aml-109年第1次-30",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 30,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 30,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5529,
+      "id": "aml-109年第1次-31",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 31,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 31,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5530,
+      "id": "aml-109年第1次-32",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 32,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 32,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5531,
+      "id": "aml-109年第1次-33",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 33,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 33,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5532,
+      "id": "aml-109年第1次-34",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 34,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 34,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5533,
+      "id": "aml-109年第1次-35",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 35,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 35,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5534,
+      "id": "aml-109年第1次-36",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 36,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 36,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5535,
+      "id": "aml-109年第1次-37",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 37,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 37,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5536,
+      "id": "aml-109年第1次-38",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 38,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 38,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5537,
+      "id": "aml-109年第1次-39",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 39,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 39,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5538,
+      "id": "aml-109年第1次-40",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 40,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 40,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5539,
+      "id": "aml-109年第1次-41",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 41,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 41,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5540,
+      "id": "aml-109年第1次-42",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 42,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 42,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5541,
+      "id": "aml-109年第1次-43",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 43,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 43,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5542,
+      "id": "aml-109年第1次-44",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 44,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 44,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5543,
+      "id": "aml-109年第1次-45",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 45,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 45,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5544,
+      "id": "aml-109年第1次-46",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 46,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 46,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5545,
+      "id": "aml-109年第1次-47",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 47,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 47,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5546,
+      "id": "aml-109年第1次-48",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 48,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 48,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5547,
+      "id": "aml-109年第1次-49",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 49,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 49,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5548,
+      "id": "aml-109年第1次-50",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 50,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 50,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5549,
+      "id": "aml-109年第1次-51",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 51,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 51,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5550,
+      "id": "aml-109年第1次-52",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 52,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 52,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5551,
+      "id": "aml-109年第1次-53",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 53,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 53,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5552,
+      "id": "aml-109年第1次-54",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 54,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 54,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5553,
+      "id": "aml-109年第1次-55",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 55,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 55,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5554,
+      "id": "aml-109年第1次-56",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 56,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 56,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5555,
+      "id": "aml-109年第1次-57",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 57,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 57,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5556,
+      "id": "aml-109年第1次-58",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 58,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 58,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5557,
+      "id": "aml-109年第1次-59",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 59,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 59,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5558,
+      "id": "aml-109年第1次-60",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 60,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 60,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5559,
+      "id": "aml-109年第1次-61",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 61,
+        "answer": [
+          1,
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 61,
+        "answer": [
+          1,
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5560,
+      "id": "aml-109年第1次-62",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 62,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 62,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5561,
+      "id": "aml-109年第1次-63",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 63,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 63,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5562,
+      "id": "aml-109年第1次-64",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 64,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 64,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5563,
+      "id": "aml-109年第1次-65",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 65,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 65,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2,
+      "status": "answer-disputed-excluded-from-grading",
+      "answerSources": [
+        {
+          "options": [
+            2,
+            3,
+            4
+          ],
+          "reference": "https://passtwexams.com/wp-content/uploads/2026/10/109-1第一場金融研訓院ans.pdf"
+        },
+        {
+          "options": [
+            3,
+            4
+          ],
+          "reference": "https://fr.scribd.com/document/488978659/%E6%B4%97%E9%8C%A22%E8%A7%A3"
+        }
+      ]
+    },
+    {
+      "archiveIndex": 5564,
+      "id": "aml-109年第1次-66",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 66,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 66,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5565,
+      "id": "aml-109年第1次-67",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 67,
+        "answer": [
+          1,
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 67,
+        "answer": [
+          1,
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5566,
+      "id": "aml-109年第1次-68",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 68,
+        "answer": [
+          1,
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 68,
+        "answer": [
+          1,
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5567,
+      "id": "aml-109年第1次-69",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 69,
+        "answer": [
+          1,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 69,
+        "answer": [
+          1,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5568,
+      "id": "aml-109年第1次-70",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 70,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 70,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5569,
+      "id": "aml-109年第1次-71",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 71,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 71,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5570,
+      "id": "aml-109年第1次-72",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 72,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 72,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5571,
+      "id": "aml-109年第1次-73",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 73,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 73,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5572,
+      "id": "aml-109年第1次-74",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 74,
+        "answer": [
+          2,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 74,
+        "answer": [
+          2,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5573,
+      "id": "aml-109年第1次-75",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 75,
+        "answer": [
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 75,
+        "answer": [
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5574,
+      "id": "aml-109年第1次-76",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 76,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 76,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5575,
+      "id": "aml-109年第1次-77",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 77,
+        "answer": [
+          1,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 77,
+        "answer": [
+          1,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5576,
+      "id": "aml-109年第1次-78",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 78,
+        "answer": [
+          1,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 78,
+        "answer": [
+          1,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5577,
+      "id": "aml-109年第1次-79",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 79,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 79,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5578,
+      "id": "aml-109年第1次-80",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 80,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第一場）",
+        "number": 80,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1a",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5579,
+      "id": "aml-109年第1次-1-554",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 1,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 1,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5580,
+      "id": "aml-109年第1次-2-555",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 2,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 2,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5581,
+      "id": "aml-109年第1次-3-556",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 3,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 3,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5582,
+      "id": "aml-109年第1次-4-557",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 4,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 4,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5583,
+      "id": "aml-109年第1次-5-558",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 5,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 5,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5584,
+      "id": "aml-109年第1次-6-559",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 6,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 6,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5585,
+      "id": "aml-109年第1次-7-560",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 7,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 7,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5586,
+      "id": "aml-109年第1次-8-561",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 8,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 8,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5587,
+      "id": "aml-109年第1次-9-562",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 9,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 9,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5588,
+      "id": "aml-109年第1次-11-563",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 11,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 11,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5589,
+      "id": "aml-109年第1次-12-564",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 12,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 12,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5590,
+      "id": "aml-109年第1次-13-565",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 13,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 13,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5591,
+      "id": "aml-109年第1次-14-566",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 14,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 14,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5592,
+      "id": "aml-109年第1次-15-567",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 15,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 15,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5593,
+      "id": "aml-109年第1次-16-568",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 16,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 16,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5594,
+      "id": "aml-109年第1次-17-569",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 17,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 17,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5595,
+      "id": "aml-109年第1次-18-570",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 18,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 18,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5596,
+      "id": "aml-109年第1次-19-571",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 19,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 19,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5597,
+      "id": "aml-109年第1次-20-572",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 20,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 20,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5598,
+      "id": "aml-109年第1次-21-573",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 21,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 21,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5599,
+      "id": "aml-109年第1次-22-574",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 22,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 22,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5600,
+      "id": "aml-109年第1次-23-575",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 23,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 23,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5601,
+      "id": "aml-109年第1次-24-576",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 24,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 24,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5602,
+      "id": "aml-109年第1次-25-577",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 25,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 25,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5603,
+      "id": "aml-109年第1次-26-578",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 26,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 26,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5604,
+      "id": "aml-109年第1次-27-579",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 27,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 27,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5605,
+      "id": "aml-109年第1次-28-580",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 28,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 28,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5606,
+      "id": "aml-109年第1次-29-581",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 29,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 29,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5607,
+      "id": "aml-109年第1次-30-582",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 30,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 30,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5608,
+      "id": "aml-109年第1次-31-583",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 31,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 31,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5609,
+      "id": "aml-109年第1次-32-584",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 32,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 32,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5610,
+      "id": "aml-109年第1次-33-585",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 33,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 33,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5611,
+      "id": "aml-109年第1次-34-586",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 34,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 34,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5612,
+      "id": "aml-109年第1次-35-587",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 35,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 35,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5613,
+      "id": "aml-109年第1次-36-588",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 36,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 36,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5614,
+      "id": "aml-109年第1次-37-589",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 37,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 37,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5615,
+      "id": "aml-109年第1次-38-590",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 38,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 38,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5616,
+      "id": "aml-109年第1次-39-591",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 39,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 39,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5617,
+      "id": "aml-109年第1次-40-592",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 40,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 40,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5618,
+      "id": "aml-109年第1次-41-593",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 41,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 41,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5619,
+      "id": "aml-109年第1次-42-594",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 42,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 42,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5620,
+      "id": "aml-109年第1次-43-595",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 43,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 43,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5621,
+      "id": "aml-109年第1次-44-596",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 44,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 44,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5622,
+      "id": "aml-109年第1次-45-597",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 45,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 45,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5623,
+      "id": "aml-109年第1次-46-598",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 46,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 46,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5624,
+      "id": "aml-109年第1次-47-599",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 47,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 47,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5625,
+      "id": "aml-109年第1次-48-600",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 48,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 48,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5626,
+      "id": "aml-109年第1次-49-601",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 49,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 49,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5627,
+      "id": "aml-109年第1次-50-602",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 50,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 50,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5628,
+      "id": "aml-109年第1次-51-603",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 51,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 51,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5629,
+      "id": "aml-109年第1次-52-604",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 52,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 52,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5630,
+      "id": "aml-109年第1次-53-605",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 53,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 53,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5631,
+      "id": "aml-109年第1次-54-606",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 54,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 54,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5632,
+      "id": "aml-109年第1次-55-607",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 55,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 55,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5633,
+      "id": "aml-109年第1次-56-608",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 56,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 56,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5634,
+      "id": "aml-109年第1次-57-609",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 57,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 57,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5635,
+      "id": "aml-109年第1次-58-610",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 58,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 58,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5636,
+      "id": "aml-109年第1次-59-611",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 59,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 59,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5637,
+      "id": "aml-109年第1次-60-612",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 60,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 60,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5638,
+      "id": "aml-109年第1次-61-613",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 61,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 61,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5639,
+      "id": "aml-109年第1次-62-614",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 62,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 62,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5640,
+      "id": "aml-109年第1次-63-615",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 63,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 63,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5641,
+      "id": "aml-109年第1次-64-616",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 64,
+        "answer": [
+          1,
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 64,
+        "answer": [
+          1,
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5642,
+      "id": "aml-109年第1次-65-617",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 65,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 65,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5643,
+      "id": "aml-109年第1次-66-618",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 66,
+        "answer": [
+          2,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 66,
+        "answer": [
+          2,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5644,
+      "id": "aml-109年第1次-67-619",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 67,
+        "answer": [
+          1,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 67,
+        "answer": [
+          1,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5645,
+      "id": "aml-109年第1次-68-620",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 68,
+        "answer": [
+          1,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 68,
+        "answer": [
+          1,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5646,
+      "id": "aml-109年第1次-69-621",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 69,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 69,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5647,
+      "id": "aml-109年第1次-70-622",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 70,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 70,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5648,
+      "id": "aml-109年第1次-71-623",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 71,
+        "answer": [
+          1,
+          2
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 71,
+        "answer": [
+          1,
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5649,
+      "id": "aml-109年第1次-72-624",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 72,
+        "answer": [
+          1,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 72,
+        "answer": [
+          1,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5650,
+      "id": "aml-109年第1次-73-625",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 73,
+        "answer": [
+          1,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 73,
+        "answer": [
+          1,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5651,
+      "id": "aml-109年第1次-74-626",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 74,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 74,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5652,
+      "id": "aml-109年第1次-75-627",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 75,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 75,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5653,
+      "id": "aml-109年第1次-76-628",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 76,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 76,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5654,
+      "id": "aml-109年第1次-77-629",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 77,
+        "answer": [
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 77,
+        "answer": [
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5655,
+      "id": "aml-109年第1次-78-630",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 78,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 78,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5656,
+      "id": "aml-109年第1次-79-631",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 79,
+        "answer": [
+          1,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 79,
+        "answer": [
+          1,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5657,
+      "id": "aml-109年第1次-80-632",
+      "category": "防制洗錢",
+      "before": {
+        "period": "109年第1次",
+        "number": 80,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "after": {
+        "period": "109年第1次（第二場）",
+        "number": 80,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml109-1b",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5894,
+      "id": "aml-110年第2次-1",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 1,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 1,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5895,
+      "id": "aml-110年第2次-2",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 2,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 2,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5896,
+      "id": "aml-110年第2次-3",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 3,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 3,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5897,
+      "id": "aml-110年第2次-4",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 4,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 4,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5898,
+      "id": "aml-110年第2次-5",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 5,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 5,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5899,
+      "id": "aml-110年第2次-6",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 6,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 6,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5900,
+      "id": "aml-110年第2次-7",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 7,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 7,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5901,
+      "id": "aml-110年第2次-8",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 8,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 8,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5902,
+      "id": "aml-110年第2次-9",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 9,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 9,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5903,
+      "id": "aml-110年第2次-10",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 10,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 10,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5904,
+      "id": "aml-110年第2次-11",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 11,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 11,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5905,
+      "id": "aml-110年第2次-12",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 12,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 12,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5906,
+      "id": "aml-110年第2次-13",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 13,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 13,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5907,
+      "id": "aml-110年第2次-14",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 14,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 14,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5908,
+      "id": "aml-110年第2次-15",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 15,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 15,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5909,
+      "id": "aml-110年第2次-17",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 17,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 17,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 5910,
+      "id": "aml-110年第2次-18",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 18,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 18,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 5911,
+      "id": "aml-110年第2次-19",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 19,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 19,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 5912,
+      "id": "aml-110年第2次-20",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 20,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 20,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 5913,
+      "id": "aml-110年第2次-21",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 21,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 21,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 5914,
+      "id": "aml-110年第2次-22",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 22,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 22,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 5915,
+      "id": "aml-110年第2次-23",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 23,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 23,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 5916,
+      "id": "aml-110年第2次-24",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 24,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 24,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 5917,
+      "id": "aml-110年第2次-25",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 25,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 25,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 5918,
+      "id": "aml-110年第2次-26",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 26,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 26,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 5919,
+      "id": "aml-110年第2次-27",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 27,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 27,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 5920,
+      "id": "aml-110年第2次-28",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 28,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 28,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 5921,
+      "id": "aml-110年第2次-29",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 29,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 29,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 5922,
+      "id": "aml-110年第2次-30",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 30,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 30,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 5923,
+      "id": "aml-110年第2次-31",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 31,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 31,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 5924,
+      "id": "aml-110年第2次-32",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 32,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 32,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 5925,
+      "id": "aml-110年第2次-33",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 33,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 33,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 5926,
+      "id": "aml-110年第2次-34",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 34,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 34,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 5927,
+      "id": "aml-110年第2次-35",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 35,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 35,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 5928,
+      "id": "aml-110年第2次-36",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 36,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 36,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 5929,
+      "id": "aml-110年第2次-37",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 37,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 37,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 5930,
+      "id": "aml-110年第2次-38",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 38,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 38,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 5931,
+      "id": "aml-110年第2次-39",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 39,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 39,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 5932,
+      "id": "aml-110年第2次-40",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 40,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 40,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 6
+    },
+    {
+      "archiveIndex": 5933,
+      "id": "aml-110年第2次-41",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 41,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 41,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 6
+    },
+    {
+      "archiveIndex": 5934,
+      "id": "aml-110年第2次-42",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 42,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 42,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 6
+    },
+    {
+      "archiveIndex": 5935,
+      "id": "aml-110年第2次-44",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 44,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 44,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 6
+    },
+    {
+      "archiveIndex": 5936,
+      "id": "aml-110年第2次-45",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 45,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 45,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 6
+    },
+    {
+      "archiveIndex": 5937,
+      "id": "aml-110年第2次-46",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 46,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 46,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 7
+    },
+    {
+      "archiveIndex": 5938,
+      "id": "aml-110年第2次-47",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 47,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 47,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 7
+    },
+    {
+      "archiveIndex": 5939,
+      "id": "aml-110年第2次-48",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 48,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 48,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 7
+    },
+    {
+      "archiveIndex": 5940,
+      "id": "aml-110年第2次-49",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 49,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 49,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 7
+    },
+    {
+      "archiveIndex": 5941,
+      "id": "aml-110年第2次-50",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 50,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 50,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 7
+    },
+    {
+      "archiveIndex": 5942,
+      "id": "aml-110年第2次-51",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 51,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 51,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 7
+    },
+    {
+      "archiveIndex": 5943,
+      "id": "aml-110年第2次-52",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 52,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 52,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 7
+    },
+    {
+      "archiveIndex": 5944,
+      "id": "aml-110年第2次-53",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 53,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 53,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 7
+    },
+    {
+      "archiveIndex": 5945,
+      "id": "aml-110年第2次-54",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 54,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 54,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 8
+    },
+    {
+      "archiveIndex": 5946,
+      "id": "aml-110年第2次-55",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 55,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 55,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 8
+    },
+    {
+      "archiveIndex": 5947,
+      "id": "aml-110年第2次-56",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 56,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 56,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 8
+    },
+    {
+      "archiveIndex": 5948,
+      "id": "aml-110年第2次-57",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 57,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 57,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 8
+    },
+    {
+      "archiveIndex": 5949,
+      "id": "aml-110年第2次-58",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 58,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 58,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 8
+    },
+    {
+      "archiveIndex": 5950,
+      "id": "aml-110年第2次-59",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 59,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 59,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 8
+    },
+    {
+      "archiveIndex": 5951,
+      "id": "aml-110年第2次-60",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 60,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 60,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 8
+    },
+    {
+      "archiveIndex": 5952,
+      "id": "aml-110年第2次-61",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 61,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 61,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 9
+    },
+    {
+      "archiveIndex": 5953,
+      "id": "aml-110年第2次-62",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 62,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 62,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 9
+    },
+    {
+      "archiveIndex": 5954,
+      "id": "aml-110年第2次-63",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 63,
+        "answer": [
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 63,
+        "answer": [
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 9
+    },
+    {
+      "archiveIndex": 5955,
+      "id": "aml-110年第2次-64",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 64,
+        "answer": [
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 64,
+        "answer": [
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 9
+    },
+    {
+      "archiveIndex": 5956,
+      "id": "aml-110年第2次-65",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 65,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 65,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 9
+    },
+    {
+      "archiveIndex": 5957,
+      "id": "aml-110年第2次-66",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 66,
+        "answer": [
+          1,
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 66,
+        "answer": [
+          1,
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 9
+    },
+    {
+      "archiveIndex": 5958,
+      "id": "aml-110年第2次-67",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 67,
+        "answer": [
+          1,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 67,
+        "answer": [
+          1,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 9
+    },
+    {
+      "archiveIndex": 5959,
+      "id": "aml-110年第2次-68",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 68,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 68,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 9
+    },
+    {
+      "archiveIndex": 5960,
+      "id": "aml-110年第2次-69",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 69,
+        "answer": [
+          2,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 69,
+        "answer": [
+          2,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 10
+    },
+    {
+      "archiveIndex": 5961,
+      "id": "aml-110年第2次-70",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 70,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 70,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 10
+    },
+    {
+      "archiveIndex": 5962,
+      "id": "aml-110年第2次-71",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 71,
+        "answer": [
+          2,
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 71,
+        "answer": [
+          2,
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 10
+    },
+    {
+      "archiveIndex": 5963,
+      "id": "aml-110年第2次-72",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 72,
+        "answer": [
+          1,
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 72,
+        "answer": [
+          1,
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 10
+    },
+    {
+      "archiveIndex": 5964,
+      "id": "aml-110年第2次-73",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 73,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 73,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 10
+    },
+    {
+      "archiveIndex": 5965,
+      "id": "aml-110年第2次-74",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 74,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 74,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 10
+    },
+    {
+      "archiveIndex": 5966,
+      "id": "aml-110年第2次-75",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 75,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 75,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 10
+    },
+    {
+      "archiveIndex": 5967,
+      "id": "aml-110年第2次-76",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 76,
+        "answer": [
+          1,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 76,
+        "answer": [
+          1,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 10
+    },
+    {
+      "archiveIndex": 5968,
+      "id": "aml-110年第2次-77",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 77,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 77,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 11
+    },
+    {
+      "archiveIndex": 5969,
+      "id": "aml-110年第2次-78",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 78,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 78,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 11
+    },
+    {
+      "archiveIndex": 5970,
+      "id": "aml-110年第2次-79",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 79,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 79,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 11
+    },
+    {
+      "archiveIndex": 5971,
+      "id": "aml-110年第2次-80",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 80,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（上午）",
+        "number": 80,
+        "answer": [
+          1,
+          2,
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-am",
+      "questionPage": 11
+    },
+    {
+      "archiveIndex": 5972,
+      "id": "aml-110年第2次-1-950",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 1,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 1,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5973,
+      "id": "aml-110年第2次-2-951",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 2,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 2,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5974,
+      "id": "aml-110年第2次-3-952",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 3,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 3,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5975,
+      "id": "aml-110年第2次-4-953",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 4,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 4,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5976,
+      "id": "aml-110年第2次-5-954",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 5,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 5,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5977,
+      "id": "aml-110年第2次-6-955",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 6,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 6,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5978,
+      "id": "aml-110年第2次-7-956",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 7,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 7,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 5979,
+      "id": "aml-110年第2次-8-957",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 8,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 8,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5980,
+      "id": "aml-110年第2次-9-958",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 9,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 9,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5981,
+      "id": "aml-110年第2次-10-959",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 10,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 10,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5982,
+      "id": "aml-110年第2次-11-960",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 11,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 11,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5983,
+      "id": "aml-110年第2次-12-961",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 12,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 12,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5984,
+      "id": "aml-110年第2次-13-962",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 13,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 13,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5985,
+      "id": "aml-110年第2次-14-963",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 14,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 14,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5986,
+      "id": "aml-110年第2次-15-964",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 15,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 15,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5987,
+      "id": "aml-110年第2次-16",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 16,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 16,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 2
+    },
+    {
+      "archiveIndex": 5988,
+      "id": "aml-110年第2次-17-966",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 17,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 17,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 5989,
+      "id": "aml-110年第2次-18-967",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 18,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 18,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 5990,
+      "id": "aml-110年第2次-19-968",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 19,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 19,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 5991,
+      "id": "aml-110年第2次-20-969",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 20,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 20,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 5992,
+      "id": "aml-110年第2次-21-970",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 21,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 21,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 5993,
+      "id": "aml-110年第2次-22-971",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 22,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 22,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 5994,
+      "id": "aml-110年第2次-23-972",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 23,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 23,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 5995,
+      "id": "aml-110年第2次-24-973",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 24,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 24,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 5996,
+      "id": "aml-110年第2次-25-974",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 25,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 25,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 3
+    },
+    {
+      "archiveIndex": 5997,
+      "id": "aml-110年第2次-26-975",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 26,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 26,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 5998,
+      "id": "aml-110年第2次-27-976",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 27,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 27,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 5999,
+      "id": "aml-110年第2次-28-977",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 28,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 28,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 6000,
+      "id": "aml-110年第2次-29-978",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 29,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 29,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 6001,
+      "id": "aml-110年第2次-30-979",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 30,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 30,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 6002,
+      "id": "aml-110年第2次-31-980",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 31,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 31,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 6003,
+      "id": "aml-110年第2次-32-981",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 32,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 32,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 6004,
+      "id": "aml-110年第2次-33-982",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 33,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 33,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 6005,
+      "id": "aml-110年第2次-34-983",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 34,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 34,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 4
+    },
+    {
+      "archiveIndex": 6006,
+      "id": "aml-110年第2次-35-984",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 35,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 35,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 6007,
+      "id": "aml-110年第2次-36-985",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 36,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 36,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 6008,
+      "id": "aml-110年第2次-37-986",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 37,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 37,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 6009,
+      "id": "aml-110年第2次-38-987",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 38,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 38,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 6010,
+      "id": "aml-110年第2次-39-988",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 39,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 39,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 6011,
+      "id": "aml-110年第2次-40-989",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 40,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 40,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 6012,
+      "id": "aml-110年第2次-41-990",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 41,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 41,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 6013,
+      "id": "aml-110年第2次-42-991",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 42,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 42,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 6014,
+      "id": "aml-110年第2次-43-992",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 43,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 43,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 5
+    },
+    {
+      "archiveIndex": 6015,
+      "id": "aml-110年第2次-45-994",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 45,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 45,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 6
+    },
+    {
+      "archiveIndex": 6016,
+      "id": "aml-110年第2次-46-995",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 46,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 46,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 6
+    },
+    {
+      "archiveIndex": 6017,
+      "id": "aml-110年第2次-47-996",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 47,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 47,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 6
+    },
+    {
+      "archiveIndex": 6018,
+      "id": "aml-110年第2次-48-997",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 48,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 48,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 6
+    },
+    {
+      "archiveIndex": 6019,
+      "id": "aml-110年第2次-49-998",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 49,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 49,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 6
+    },
+    {
+      "archiveIndex": 6020,
+      "id": "aml-110年第2次-50-999",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 50,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 50,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 6
+    },
+    {
+      "archiveIndex": 6021,
+      "id": "aml-110年第2次-51-1000",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 51,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 51,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 6
+    },
+    {
+      "archiveIndex": 6022,
+      "id": "aml-110年第2次-52-1001",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 52,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 52,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 7
+    },
+    {
+      "archiveIndex": 6023,
+      "id": "aml-110年第2次-53-1002",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 53,
+        "answer": [
+          1
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 53,
+        "answer": [
+          1
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 7
+    },
+    {
+      "archiveIndex": 6024,
+      "id": "aml-110年第2次-54-1003",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 54,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 54,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 7
+    },
+    {
+      "archiveIndex": 6025,
+      "id": "aml-110年第2次-55-1004",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 55,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 55,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 7
+    },
+    {
+      "archiveIndex": 6026,
+      "id": "aml-110年第2次-56-1005",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 56,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 56,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 7
+    },
+    {
+      "archiveIndex": 6027,
+      "id": "aml-110年第2次-57-1006",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 57,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 57,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 7
+    },
+    {
+      "archiveIndex": 6028,
+      "id": "aml-110年第2次-58-1007",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 58,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 58,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 7
+    },
+    {
+      "archiveIndex": 6029,
+      "id": "aml-110年第2次-59-1008",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 59,
+        "answer": [
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 59,
+        "answer": [
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 7
+    },
+    {
+      "archiveIndex": 6030,
+      "id": "aml-110年第2次-60-1009",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 60,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 60,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 7
+    },
+    {
+      "archiveIndex": 6031,
+      "id": "aml-110年第2次-61-1010",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 61,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 61,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 8
+    },
+    {
+      "archiveIndex": 6032,
+      "id": "aml-110年第2次-62-1011",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 62,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 62,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 8
+    },
+    {
+      "archiveIndex": 6033,
+      "id": "aml-110年第2次-63-1012",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 63,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 63,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 8
+    },
+    {
+      "archiveIndex": 6034,
+      "id": "aml-110年第2次-64-1013",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 64,
+        "answer": [
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 64,
+        "answer": [
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 8
+    },
+    {
+      "archiveIndex": 6035,
+      "id": "aml-110年第2次-65-1014",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 65,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 65,
+        "answer": [
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 8
+    },
+    {
+      "archiveIndex": 6036,
+      "id": "aml-110年第2次-66-1015",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 66,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 66,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 8
+    },
+    {
+      "archiveIndex": 6037,
+      "id": "aml-110年第2次-67-1016",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 67,
+        "answer": [
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 67,
+        "answer": [
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 8
+    },
+    {
+      "archiveIndex": 6038,
+      "id": "aml-110年第2次-68-1017",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 68,
+        "answer": [
+          1,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 68,
+        "answer": [
+          1,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 8
+    },
+    {
+      "archiveIndex": 6039,
+      "id": "aml-110年第2次-69-1018",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 69,
+        "answer": [
+          1,
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 69,
+        "answer": [
+          1,
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 9
+    },
+    {
+      "archiveIndex": 6040,
+      "id": "aml-110年第2次-70-1019",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 70,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 70,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 9
+    },
+    {
+      "archiveIndex": 6041,
+      "id": "aml-110年第2次-71-1020",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 71,
+        "answer": [
+          1,
+          2
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 71,
+        "answer": [
+          1,
+          2
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 9
+    },
+    {
+      "archiveIndex": 6042,
+      "id": "aml-110年第2次-72-1021",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 72,
+        "answer": [
+          2,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 72,
+        "answer": [
+          2,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 9
+    },
+    {
+      "archiveIndex": 6043,
+      "id": "aml-110年第2次-73-1022",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 73,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 73,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 9
+    },
+    {
+      "archiveIndex": 6044,
+      "id": "aml-110年第2次-74-1023",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 74,
+        "answer": [
+          2,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 74,
+        "answer": [
+          2,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 9
+    },
+    {
+      "archiveIndex": 6045,
+      "id": "aml-110年第2次-75-1024",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 75,
+        "answer": [
+          1,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 75,
+        "answer": [
+          1,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 9
+    },
+    {
+      "archiveIndex": 6046,
+      "id": "aml-110年第2次-76-1025",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 76,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 76,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 9
+    },
+    {
+      "archiveIndex": 6047,
+      "id": "aml-110年第2次-77-1026",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 77,
+        "answer": [
+          2,
+          3
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 77,
+        "answer": [
+          2,
+          3
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 10
+    },
+    {
+      "archiveIndex": 6048,
+      "id": "aml-110年第2次-78-1027",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 78,
+        "answer": [
+          1,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 78,
+        "answer": [
+          1,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 10
+    },
+    {
+      "archiveIndex": 6049,
+      "id": "aml-110年第2次-79-1028",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 79,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 79,
+        "answer": [
+          1,
+          2,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 10
+    },
+    {
+      "archiveIndex": 6050,
+      "id": "aml-110年第2次-80-1029",
+      "category": "防制洗錢",
+      "before": {
+        "period": "110年第2次",
+        "number": 80,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "period": "110年第2次（下午）",
+        "number": 80,
+        "answer": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "stemRestored": false,
+      "source": "aml110-pm",
+      "questionPage": 10
+    },
+    {
+      "archiveIndex": 6383,
+      "id": "aml-112年第1次-50",
+      "category": "防制洗錢",
+      "before": {
+        "period": "112年第1次",
+        "number": 50,
+        "answer": [
+          2
+        ]
+      },
+      "after": {
+        "period": "112年第1次",
+        "number": 13,
+        "answer": [
+          2
+        ]
+      },
+      "stemRestored": true,
+      "source": "aml112-1",
+      "questionPage": 1
+    },
+    {
+      "archiveIndex": 7110,
+      "id": "aml-114年第4次-6-2092",
+      "category": "防制洗錢",
+      "before": {
+        "period": "114年第4次",
+        "number": 6,
+        "answer": [
+          4
+        ]
+      },
+      "after": {
+        "period": "114年第4次",
+        "number": 25,
+        "answer": [
+          4
+        ]
+      },
+      "stemRestored": true,
+      "source": "aml114-4",
+      "questionPage": 3
+    }
+  ],
+  "unresolvedAnswerConflicts": 1
+}

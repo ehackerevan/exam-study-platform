@@ -1,0 +1,1671 @@
+[
+  {
+    "id": "aml-115年第4次-1",
+    "chapterId": "aml01",
+    "page": 1,
+    "number": 1,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-2",
+    "chapterId": "aml02",
+    "page": 1,
+    "number": 2,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-3",
+    "chapterId": "aml01",
+    "page": 1,
+    "number": 3,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-4",
+    "chapterId": "aml01",
+    "page": 1,
+    "number": 4,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-5",
+    "chapterId": "aml01",
+    "page": 1,
+    "number": 5,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-6",
+    "chapterId": "aml01",
+    "page": 1,
+    "number": 6,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-7",
+    "chapterId": "aml01",
+    "page": 1,
+    "number": 7,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-8",
+    "chapterId": "aml03",
+    "page": 1,
+    "number": 8,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-9",
+    "chapterId": "aml04",
+    "page": 1,
+    "number": 9,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-10",
+    "chapterId": "aml01",
+    "page": 1,
+    "number": 10,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-11",
+    "chapterId": "aml01",
+    "page": 2,
+    "number": 11,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-12",
+    "chapterId": "aml01",
+    "page": 2,
+    "number": 12,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-13",
+    "chapterId": "aml03",
+    "page": 2,
+    "number": 13,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-14",
+    "chapterId": "aml04",
+    "page": 2,
+    "number": 14,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-15",
+    "chapterId": "aml02",
+    "page": 2,
+    "number": 15,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-16",
+    "chapterId": "aml05",
+    "page": 2,
+    "number": 16,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-17",
+    "chapterId": "aml05",
+    "page": 2,
+    "number": 17,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-18",
+    "chapterId": "aml02",
+    "page": 2,
+    "number": 18,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-19",
+    "chapterId": "aml02",
+    "page": 2,
+    "number": 19,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-20",
+    "chapterId": "aml03",
+    "page": 2,
+    "number": 20,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-21",
+    "chapterId": "aml04",
+    "page": 2,
+    "number": 21,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-22",
+    "chapterId": "aml03",
+    "page": 2,
+    "number": 22,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-23",
+    "chapterId": "aml01",
+    "page": 2,
+    "number": 23,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-24",
+    "chapterId": "aml02",
+    "page": 3,
+    "number": 24,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-25",
+    "chapterId": "aml01",
+    "page": 3,
+    "number": 25,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-26",
+    "chapterId": "aml01",
+    "page": 3,
+    "number": 26,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-27",
+    "chapterId": "aml03",
+    "page": 3,
+    "number": 27,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-28",
+    "chapterId": "aml01",
+    "page": 3,
+    "number": 28,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-29",
+    "chapterId": "aml01",
+    "page": 3,
+    "number": 29,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-30",
+    "chapterId": "aml01",
+    "page": 3,
+    "number": 30,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-31",
+    "chapterId": "aml01",
+    "page": 3,
+    "number": 31,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-32",
+    "chapterId": "aml04",
+    "page": 3,
+    "number": 32,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-33",
+    "chapterId": "aml01",
+    "page": 3,
+    "number": 33,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-34",
+    "chapterId": "aml03",
+    "page": 3,
+    "number": 34,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-35",
+    "chapterId": "aml02",
+    "page": 3,
+    "number": 35,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-36",
+    "chapterId": "aml02",
+    "page": 4,
+    "number": 36,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-37",
+    "chapterId": "aml02",
+    "page": 4,
+    "number": 37,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-38",
+    "chapterId": "aml02",
+    "page": 4,
+    "number": 38,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-39",
+    "chapterId": "aml02",
+    "page": 4,
+    "number": 39,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-40",
+    "chapterId": "aml01",
+    "page": 4,
+    "number": 40,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-41",
+    "chapterId": "aml02",
+    "page": 4,
+    "number": 41,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-42",
+    "chapterId": "aml03",
+    "page": 4,
+    "number": 42,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-43",
+    "chapterId": "aml02",
+    "page": 4,
+    "number": 43,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-44",
+    "chapterId": "aml02",
+    "page": 4,
+    "number": 44,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-45",
+    "chapterId": "aml02",
+    "page": 4,
+    "number": 45,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-46",
+    "chapterId": "aml01",
+    "page": 4,
+    "number": 46,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-47",
+    "chapterId": "aml02",
+    "page": 4,
+    "number": 47,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-48",
+    "chapterId": "aml04",
+    "page": 5,
+    "number": 48,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-49",
+    "chapterId": "aml02",
+    "page": 5,
+    "number": 49,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-50",
+    "chapterId": "aml03",
+    "page": 5,
+    "number": 50,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-51",
+    "chapterId": "aml04",
+    "page": 5,
+    "number": 51,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-52",
+    "chapterId": "aml03",
+    "page": 5,
+    "number": 52,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-53",
+    "chapterId": "aml01",
+    "page": 5,
+    "number": 53,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-54",
+    "chapterId": "aml02",
+    "page": 5,
+    "number": 54,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-55",
+    "chapterId": "aml02",
+    "page": 5,
+    "number": 55,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-56",
+    "chapterId": "aml01",
+    "page": 5,
+    "number": 56,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-57",
+    "chapterId": "aml03",
+    "page": 5,
+    "number": 57,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-58",
+    "chapterId": "aml01",
+    "page": 5,
+    "number": 58,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-59",
+    "chapterId": "aml02",
+    "page": 5,
+    "number": 59,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-60",
+    "chapterId": "aml01",
+    "page": 6,
+    "number": 60,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-61",
+    "chapterId": "aml03",
+    "page": 6,
+    "number": 61,
+    "officialAnswer": "AB",
+    "answer": [
+      0,
+      1
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-62",
+    "chapterId": "aml02",
+    "page": 6,
+    "number": 62,
+    "officialAnswer": "AC",
+    "answer": [
+      0,
+      2
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-63",
+    "chapterId": "aml02",
+    "page": 6,
+    "number": 63,
+    "officialAnswer": "AB",
+    "answer": [
+      0,
+      1
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-64",
+    "chapterId": "aml01",
+    "page": 6,
+    "number": 64,
+    "officialAnswer": "ABC",
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-65",
+    "chapterId": "aml02",
+    "page": 6,
+    "number": 65,
+    "officialAnswer": "AD",
+    "answer": [
+      0,
+      3
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-66",
+    "chapterId": "aml02",
+    "page": 6,
+    "number": 66,
+    "officialAnswer": "BCD",
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-67",
+    "chapterId": "aml01",
+    "page": 6,
+    "number": 67,
+    "officialAnswer": "ACD",
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-68",
+    "chapterId": "aml01",
+    "page": 6,
+    "number": 68,
+    "officialAnswer": "CD",
+    "answer": [
+      2,
+      3
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-69",
+    "chapterId": "aml01",
+    "page": 6,
+    "number": 69,
+    "officialAnswer": "AD",
+    "answer": [
+      0,
+      3
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-70",
+    "chapterId": "aml01",
+    "page": 6,
+    "number": 70,
+    "officialAnswer": "ABCD",
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-71",
+    "chapterId": "aml03",
+    "page": 6,
+    "number": 71,
+    "officialAnswer": "ABD",
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-72",
+    "chapterId": "aml02",
+    "page": 7,
+    "number": 72,
+    "officialAnswer": "ABCD",
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-73",
+    "chapterId": "aml02",
+    "page": 7,
+    "number": 73,
+    "officialAnswer": "ABD",
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-74",
+    "chapterId": "aml01",
+    "page": 7,
+    "number": 74,
+    "officialAnswer": "BD",
+    "answer": [
+      1,
+      3
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-75",
+    "chapterId": "aml02",
+    "page": 7,
+    "number": 75,
+    "officialAnswer": "CD",
+    "answer": [
+      2,
+      3
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-76",
+    "chapterId": "aml03",
+    "page": 7,
+    "number": 76,
+    "officialAnswer": "BD",
+    "answer": [
+      1,
+      3
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-77",
+    "chapterId": "aml01",
+    "page": 7,
+    "number": 77,
+    "officialAnswer": "AD",
+    "answer": [
+      0,
+      3
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-78",
+    "chapterId": "aml01",
+    "page": 7,
+    "number": 78,
+    "officialAnswer": "AB",
+    "answer": [
+      0,
+      1
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-79",
+    "chapterId": "aml01",
+    "page": 7,
+    "number": 79,
+    "officialAnswer": "CD",
+    "answer": [
+      2,
+      3
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "aml-115年第4次-80",
+    "chapterId": "aml03",
+    "page": 7,
+    "number": 80,
+    "officialAnswer": "BD",
+    "answer": [
+      1,
+      3
+    ],
+    "source": "99.pdf",
+    "answerSource": "99a.pdf"
+  },
+  {
+    "id": "esg-115-6-1",
+    "chapterId": "esg04",
+    "page": 1,
+    "number": 1,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-2",
+    "chapterId": "esg03",
+    "page": 1,
+    "number": 2,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-3",
+    "chapterId": "esg01",
+    "page": 1,
+    "number": 3,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-4",
+    "chapterId": "esg01",
+    "page": 1,
+    "number": 4,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-5",
+    "chapterId": "esg02",
+    "page": 1,
+    "number": 5,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-6",
+    "chapterId": "esg03",
+    "page": 1,
+    "number": 6,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-7",
+    "chapterId": "esg04",
+    "page": 1,
+    "number": 7,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-8",
+    "chapterId": "esg01",
+    "page": 1,
+    "number": 8,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-9",
+    "chapterId": "esg02",
+    "page": 1,
+    "number": 9,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-10",
+    "chapterId": "esg04",
+    "page": 1,
+    "number": 10,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-11",
+    "chapterId": "esg01",
+    "page": 1,
+    "number": 11,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-12",
+    "chapterId": "esg02",
+    "page": 1,
+    "number": 12,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-13",
+    "chapterId": "esg02",
+    "page": 1,
+    "number": 13,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-14",
+    "chapterId": "esg03",
+    "page": 1,
+    "number": 14,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-15",
+    "chapterId": "esg01",
+    "page": 1,
+    "number": 15,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-16",
+    "chapterId": "esg01",
+    "page": 1,
+    "number": 16,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-17",
+    "chapterId": "esg03",
+    "page": 1,
+    "number": 17,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-18",
+    "chapterId": "esg02",
+    "page": 2,
+    "number": 18,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-19",
+    "chapterId": "esg01",
+    "page": 2,
+    "number": 19,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-20",
+    "chapterId": "esg01",
+    "page": 2,
+    "number": 20,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-21",
+    "chapterId": "esg02",
+    "page": 2,
+    "number": 21,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-22",
+    "chapterId": "esg04",
+    "page": 2,
+    "number": 22,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-23",
+    "chapterId": "esg01",
+    "page": 2,
+    "number": 23,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-24",
+    "chapterId": "esg04",
+    "page": 2,
+    "number": 24,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-25",
+    "chapterId": "esg01",
+    "page": 2,
+    "number": 25,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-26",
+    "chapterId": "esg04",
+    "page": 2,
+    "number": 26,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-27",
+    "chapterId": "esg04",
+    "page": 2,
+    "number": 27,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-28",
+    "chapterId": "esg04",
+    "page": 2,
+    "number": 28,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-29",
+    "chapterId": "esg04",
+    "page": 2,
+    "number": 29,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-30",
+    "chapterId": "esg04",
+    "page": 2,
+    "number": 30,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-31",
+    "chapterId": "esg04",
+    "page": 2,
+    "number": 31,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-32",
+    "chapterId": "esg02",
+    "page": 3,
+    "number": 32,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-33",
+    "chapterId": "esg04",
+    "page": 3,
+    "number": 33,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-34",
+    "chapterId": "esg02",
+    "page": 3,
+    "number": 34,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-35",
+    "chapterId": "esg04",
+    "page": 3,
+    "number": 35,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-36",
+    "chapterId": "esg04",
+    "page": 3,
+    "number": 36,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-37",
+    "chapterId": "esg02",
+    "page": 3,
+    "number": 37,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-38",
+    "chapterId": "esg04",
+    "page": 3,
+    "number": 38,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-39",
+    "chapterId": "esg04",
+    "page": 3,
+    "number": 39,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-40",
+    "chapterId": "esg04",
+    "page": 3,
+    "number": 40,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-41",
+    "chapterId": "esg01",
+    "page": 3,
+    "number": 41,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-42",
+    "chapterId": "esg01",
+    "page": 3,
+    "number": 42,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-43",
+    "chapterId": "esg01",
+    "page": 3,
+    "number": 43,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-44",
+    "chapterId": "esg06",
+    "page": 3,
+    "number": 44,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-45",
+    "chapterId": "esg06",
+    "page": 3,
+    "number": 45,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-46",
+    "chapterId": "esg02",
+    "page": 3,
+    "number": 46,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-47",
+    "chapterId": "esg04",
+    "page": 3,
+    "number": 47,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-48",
+    "chapterId": "esg06",
+    "page": 3,
+    "number": 48,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-49",
+    "chapterId": "esg02",
+    "page": 4,
+    "number": 49,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-50",
+    "chapterId": "esg04",
+    "page": 4,
+    "number": 50,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-51",
+    "chapterId": "esg02",
+    "page": 4,
+    "number": 51,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-52",
+    "chapterId": "esg04",
+    "page": 4,
+    "number": 52,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-53",
+    "chapterId": "esg04",
+    "page": 4,
+    "number": 53,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-54",
+    "chapterId": "esg06",
+    "page": 4,
+    "number": 54,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-55",
+    "chapterId": "esg01",
+    "page": 4,
+    "number": 55,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-56",
+    "chapterId": "esg01",
+    "page": 4,
+    "number": 56,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-57",
+    "chapterId": "esg01",
+    "page": 4,
+    "number": 57,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-58",
+    "chapterId": "esg06",
+    "page": 4,
+    "number": 58,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-59",
+    "chapterId": "esg06",
+    "page": 4,
+    "number": 59,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-60",
+    "chapterId": "esg02",
+    "page": 4,
+    "number": 60,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-61",
+    "chapterId": "esg03",
+    "page": 4,
+    "number": 61,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-62",
+    "chapterId": "esg03",
+    "page": 4,
+    "number": 62,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-63",
+    "chapterId": "esg03",
+    "page": 4,
+    "number": 63,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-64",
+    "chapterId": "esg06",
+    "page": 4,
+    "number": 64,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-65",
+    "chapterId": "esg03",
+    "page": 4,
+    "number": 65,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-66",
+    "chapterId": "esg01",
+    "page": 4,
+    "number": 66,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-67",
+    "chapterId": "esg04",
+    "page": 4,
+    "number": 67,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-68",
+    "chapterId": "esg04",
+    "page": 4,
+    "number": 68,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-69",
+    "chapterId": "esg06",
+    "page": 5,
+    "number": 69,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-70",
+    "chapterId": "esg06",
+    "page": 5,
+    "number": 70,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-71",
+    "chapterId": "esg03",
+    "page": 5,
+    "number": 71,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-72",
+    "chapterId": "esg03",
+    "page": 5,
+    "number": 72,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-73",
+    "chapterId": "esg03",
+    "page": 5,
+    "number": 73,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-74",
+    "chapterId": "esg03",
+    "page": 5,
+    "number": 74,
+    "officialAnswer": "A",
+    "answer": 0,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-75",
+    "chapterId": "esg03",
+    "page": 5,
+    "number": 75,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-76",
+    "chapterId": "esg03",
+    "page": 5,
+    "number": 76,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-77",
+    "chapterId": "esg06",
+    "page": 5,
+    "number": 77,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-78",
+    "chapterId": "esg03",
+    "page": 5,
+    "number": 78,
+    "officialAnswer": "B",
+    "answer": 1,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-79",
+    "chapterId": "esg03",
+    "page": 5,
+    "number": 79,
+    "officialAnswer": "D",
+    "answer": 3,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  },
+  {
+    "id": "esg-115-6-80",
+    "chapterId": "esg04",
+    "page": 5,
+    "number": 80,
+    "officialAnswer": "C",
+    "answer": 2,
+    "source": "81.pdf",
+    "answerSource": "81a.pdf"
+  }
+]

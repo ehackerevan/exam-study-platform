@@ -8,5 +8,12 @@ await p.goto(pathToFileURL(path.resolve('dist/歷屆考古題_完整題庫大全
 const card=p.locator('#questionsContainer>.q-card').filter({has:p.locator('.tag-num').filter({hasText:/^第 40 題$/})});assert.equal(await card.count(),1);assert.equal(await card.locator('.tag-type-multi').count(),0);
 await card.locator('.btn-reveal').click();assert((await card.locator('.bank-feedback').textContent()).includes('A 或 C'));assert.equal(await card.locator('label.correct').count(),2);
 for(const index of [0,2,1]){await card.locator('input[value="'+index+'"]').check();await card.locator('button[type=submit]').click();await card.getByRole('button',{name:'重新作答',exact:true}).waitFor();assert((await card.locator('.bank-feedback').textContent()).includes(index===1?'作答錯誤':'作答正確'));await card.locator('button[type=submit]').click();}
+await p.locator('#periodSelect').selectOption('115-6');assert.equal(await p.locator('#questionsContainer>.q-card').count(),80);
+await p.locator('#categorySelect').selectOption('防制洗錢');await p.locator('#periodSelect').selectOption('115年第4次');assert.equal(await p.locator('#questionsContainer>.q-card').count(),80);
+const multi=p.locator('#questionsContainer>.q-card').filter({has:p.locator('.tag-num').filter({hasText:/^第 61 題$/})});assert.equal(await multi.count(),1);assert.equal(await multi.locator('.tag-type-multi').count(),1);
+const choices=multi.locator('input');const submit=multi.locator('button[type=submit]');const feedback=multi.locator('.bank-feedback');
+await choices.nth(0).check();await submit.click();await multi.getByRole('button',{name:'重新作答',exact:true}).waitFor();assert((await feedback.textContent()).includes('作答錯誤'),'partial answer must fail');
+await submit.click();await choices.nth(0).check();await choices.nth(1).check();await submit.click();await multi.getByRole('button',{name:'重新作答',exact:true}).waitFor();assert((await feedback.textContent()).includes('作答正確'),'exact set A+B must pass');
+console.log('PASS: both newly published periods have 80 questions and new AML Q61 requires the complete correct set');
 assert.deepEqual(errors,[]);console.log('PASS: official trust alternatives accept either one answer, keep single-choice UI, reject other options, reveal both alternatives and preserve v1 progress counts');
 }finally{await b.close()}})().catch(e=>{console.error(e);process.exitCode=1});

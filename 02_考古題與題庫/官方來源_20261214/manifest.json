@@ -1,0 +1,56 @@
+{
+  "asOf": "2026-12-14",
+  "examDate": "2026-12-06",
+  "publishedDate": "2026-12-07",
+  "sourceNotice": "https://www.sfi.org.tw/News?id=3707",
+  "sourceIndex": "https://www.sfi.org.tw/Node?id=217",
+  "files": [
+    {
+      "name": "study-20261214-99.pdf",
+      "url": "https://examweb.sfi.org.tw/Download/01/99.pdf",
+      "bytes": 266375,
+      "sha256": "92f9a464ffb8e061211f3f3c9ae49f1a6534bf843e4fcdb63fb7697c43a4ed10",
+      "pages": 7
+    },
+    {
+      "name": "study-20261214-99a.pdf",
+      "url": "https://examweb.sfi.org.tw/Download/01/99a.pdf",
+      "bytes": 56306,
+      "sha256": "8b68277fccfb0b837b24c08705227b2570ba4b09c58836e4916ced68fa6a06ed",
+      "pages": 1
+    },
+    {
+      "name": "study-20261214-81.pdf",
+      "url": "https://examweb.sfi.org.tw/Download/01/81.pdf",
+      "bytes": 348426,
+      "sha256": "f0ec80fedb3e36ec1b320c1725a0bc6cf50ec34af90a7fc9578ed4fd89b1c073",
+      "pages": 5
+    },
+    {
+      "name": "study-20261214-81a.pdf",
+      "url": "https://examweb.sfi.org.tw/Download/01/81a.pdf",
+      "bytes": 55330,
+      "sha256": "1ad61004d1c6e04e8e9784b129a725dbdf2289d2309b870aa3d7c99e3533ce7c",
+      "pages": 1
+    }
+  ],
+  "subjects": {
+    "aml": {
+      "before": 2776,
+      "after": 2856,
+      "sourcePeriod": "115年第4次",
+      "added": 80,
+      "multipleChoice": 20
+    },
+    "esg": {
+      "before": 1316,
+      "after": 1396,
+      "sourcePeriod": "115-6",
+      "added": 80,
+      "multipleChoice": 0
+    }
+  },
+  "chapterMapping": "依題幹主題人工指定單一主要章節；非官方分章。保留歷屆答案，不重新判定現行法規。",
+  "rawBefore": 8345,
+  "rawAfter": 8505
+}

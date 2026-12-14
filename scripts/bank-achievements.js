@@ -27,7 +27,7 @@ export function attachBankAchievements(html) {
     for (const question of raw.filter(item => item.category === category)) {
       const rawKey = key(category, question.period, question.subject, question.number);
       const matches = exams.get(key(category, question.period, subject || question.subject, question.number));
-      if (rawCounts.get(rawKey) !== 1 || matches?.length !== 1) continue;
+      if (question.answerUnderReview || rawCounts.get(rawKey) !== 1 || matches?.length !== 1) continue;
       const canonical = matches[0], expected = (canonical.acceptedAnswers || (Array.isArray(canonical.answer) ? canonical.answer : [canonical.answer])).map(value => value + 1).sort().join(',');
       if ((question.acceptedAnswers ? question.acceptedAnswers.map(value=>value+1) : String(question.answer).split(',').map(value => Number(value.trim()))).sort().join(',') !== expected || JSON.stringify(question.options) !== JSON.stringify(canonical.options)) continue;
       links[rawKey] = {id:canonical.id, packId:pack.id, contentVersion:pack.contentVersion, studyHref:file + '?view=quiz'};

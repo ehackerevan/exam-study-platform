@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_on": "2026-11-30",
+  "generated_on": "2026-12-14",
   "scope": "六科清理後 canonical 題庫的每筆題目紀錄；信託來源為 full_exam_bank.json，其餘來源為 questions.json；重複題幹跨考期仍按各筆紀錄計數",
   "method": {
     "counting_grain": "每個 canonical source question ID；同一題幹若在不同考期重現，按每筆歷屆紀錄計數",
@@ -6292,115 +6292,24 @@
       "label": "消費金融內部控制與稽核"
     },
     "永續發展基礎能力重點教材": {
-      "question_record_count": 1316,
-      "unique_question_id_count": 1316,
+      "question_record_count": 1396,
+      "unique_question_id_count": 1396,
       "duplicate_question_id_count": 0,
-      "parsed_exam_metadata_count": 1316,
+      "parsed_exam_metadata_count": 1396,
       "unparsed_exam_metadata_count": 0,
-      "exam_session_count": 17,
+      "exam_session_count": 19,
       "invalid_answer_index_count": 0,
       "short_stem_at_most_10_characters_count": 1,
       "short_stem_sample_ids": [
         "esg-115-3-69"
       ],
-      "same_exam_subject_number_collision_group_count": 73,
-      "records_in_collision_groups": 146,
-      "extra_records_in_collision_groups": 73,
-      "collision_samples": [
-        {
-          "term": "114-4",
-          "subject": "永續發展基礎能力",
-          "number": 1,
-          "question_ids": [
-            "esg-114-4-1",
-            "esg-114-4-1-708"
-          ]
-        },
-        {
-          "term": "114-4",
-          "subject": "永續發展基礎能力",
-          "number": 2,
-          "question_ids": [
-            "esg-114-4-2",
-            "esg-114-4-2-709"
-          ]
-        },
-        {
-          "term": "114-4",
-          "subject": "永續發展基礎能力",
-          "number": 3,
-          "question_ids": [
-            "esg-114-4-3",
-            "esg-114-4-3-710"
-          ]
-        },
-        {
-          "term": "114-4",
-          "subject": "永續發展基礎能力",
-          "number": 4,
-          "question_ids": [
-            "esg-114-4-4",
-            "esg-114-4-4-711"
-          ]
-        },
-        {
-          "term": "114-4",
-          "subject": "永續發展基礎能力",
-          "number": 5,
-          "question_ids": [
-            "esg-114-4-5",
-            "esg-114-4-5-712"
-          ]
-        },
-        {
-          "term": "114-4",
-          "subject": "永續發展基礎能力",
-          "number": 7,
-          "question_ids": [
-            "esg-114-4-7",
-            "esg-114-4-7-714"
-          ]
-        },
-        {
-          "term": "114-4",
-          "subject": "永續發展基礎能力",
-          "number": 8,
-          "question_ids": [
-            "esg-114-4-8",
-            "esg-114-4-8-715"
-          ]
-        },
-        {
-          "term": "114-4",
-          "subject": "永續發展基礎能力",
-          "number": 9,
-          "question_ids": [
-            "esg-114-4-9",
-            "esg-114-4-9-716"
-          ]
-        },
-        {
-          "term": "114-4",
-          "subject": "永續發展基礎能力",
-          "number": 10,
-          "question_ids": [
-            "esg-114-4-10",
-            "esg-114-4-10-717"
-          ]
-        },
-        {
-          "term": "114-4",
-          "subject": "永續發展基礎能力",
-          "number": 11,
-          "question_ids": [
-            "esg-114-4-11",
-            "esg-114-4-11-718"
-          ]
-        }
-      ],
-      "repeated_stem_across_exam_terms_group_count": 262,
-      "topic_classified_unique_question_count": 849,
-      "topic_classification_coverage_percent": 64.51,
+      "same_exam_subject_number_collision_group_count": 0,
+      "records_in_collision_groups": 0,
+      "extra_records_in_collision_groups": 0,
+      "collision_samples": [],
+      "repeated_stem_across_exam_terms_group_count": 283,
+      "topic_classified_unique_question_count": 929,
+      "topic_classification_coverage_percent": 66.55,
       "unclassified_question_count": 467,
       "unclassified_sample_ids": [
         "esg-113-1-7",
@@ -6889,9 +6798,9 @@
         {
           "rank": 1,
           "concept": "永續資訊揭露準則與反漂綠",
-          "question_count": 326,
-          "share_of_all_records_percent": 24.77,
-          "exam_session_count": 17,
+          "question_count": 353,
+          "share_of_all_records_percent": 25.29,
+          "exam_session_count": 19,
           "question_ids": [
             "esg-113-1-14",
             "esg-113-1-22",
@@ -7218,7 +7127,34 @@
             "esg-115-5-47",
             "esg-115-5-48",
             "esg-115-5-65",
-            "esg-115-5-68"
+            "esg-115-5-68",
+            "esg-115-6-1",
+            "esg-115-6-7",
+            "esg-115-6-10",
+            "esg-115-6-12",
+            "esg-115-6-22",
+            "esg-115-6-26",
+            "esg-115-6-27",
+            "esg-115-6-29",
+            "esg-115-6-30",
+            "esg-115-6-31",
+            "esg-115-6-32",
+            "esg-115-6-33",
+            "esg-115-6-35",
+            "esg-115-6-36",
+            "esg-115-6-38",
+            "esg-115-6-39",
+            "esg-115-6-40",
+            "esg-115-6-47",
+            "esg-115-6-49",
+            "esg-115-6-50",
+            "esg-115-6-51",
+            "esg-115-6-52",
+            "esg-115-6-53",
+            "esg-115-6-54",
+            "esg-115-6-67",
+            "esg-115-6-68",
+            "esg-115-6-80"
           ],
           "sample_question_ids": [
             "esg-113-1-14",
@@ -7231,9 +7167,9 @@
         {
           "rank": 2,
           "concept": "ESG與永續治理",
-          "question_count": 314,
-          "share_of_all_records_percent": 23.86,
-          "exam_session_count": 17,
+          "question_count": 337,
+          "share_of_all_records_percent": 24.14,
+          "exam_session_count": 19,
           "question_ids": [
             "esg-113-1-1",
             "esg-113-1-2",
@@ -7548,7 +7484,30 @@
             "esg-115-5-78",
             "esg-115-5-80",
             "esg-115-4-7",
-            "esg-115-4-11"
+            "esg-115-4-11",
+            "esg-115-6-1",
+            "esg-115-6-2",
+            "esg-115-6-6",
+            "esg-115-6-10",
+            "esg-115-6-11",
+            "esg-115-6-14",
+            "esg-115-6-16",
+            "esg-115-6-17",
+            "esg-115-6-19",
+            "esg-115-6-20",
+            "esg-115-6-24",
+            "esg-115-6-25",
+            "esg-115-6-37",
+            "esg-115-6-40",
+            "esg-115-6-42",
+            "esg-115-6-43",
+            "esg-115-6-55",
+            "esg-115-6-56",
+            "esg-115-6-57",
+            "esg-115-6-62",
+            "esg-115-6-69",
+            "esg-115-6-70",
+            "esg-115-6-73"
           ],
           "sample_question_ids": [
             "esg-113-1-1",
@@ -7561,9 +7520,9 @@
         {
           "rank": 3,
           "concept": "溫室氣體盤查、查驗與確信",
-          "question_count": 200,
-          "share_of_all_records_percent": 15.2,
-          "exam_session_count": 17,
+          "question_count": 220,
+          "share_of_all_records_percent": 15.76,
+          "exam_session_count": 19,
           "question_ids": [
             "esg-113-1-6",
             "esg-113-1-17",
@@ -7764,7 +7723,27 @@
             "esg-115-5-51",
             "esg-115-5-55",
             "esg-115-5-59",
-            "esg-115-4-49"
+            "esg-115-4-49",
+            "esg-115-6-4",
+            "esg-115-6-10",
+            "esg-115-6-12",
+            "esg-115-6-13",
+            "esg-115-6-15",
+            "esg-115-6-16",
+            "esg-115-6-20",
+            "esg-115-6-23",
+            "esg-115-6-24",
+            "esg-115-6-28",
+            "esg-115-6-32",
+            "esg-115-6-34",
+            "esg-115-6-37",
+            "esg-115-6-41",
+            "esg-115-6-47",
+            "esg-115-6-48",
+            "esg-115-6-49",
+            "esg-115-6-51",
+            "esg-115-6-54",
+            "esg-115-6-60"
           ],
           "sample_question_ids": [
             "esg-113-1-6",
@@ -7777,9 +7756,9 @@
         {
           "rank": 4,
           "concept": "永續金融、債券與責任投資",
-          "question_count": 141,
-          "share_of_all_records_percent": 10.71,
-          "exam_session_count": 17,
+          "question_count": 154,
+          "share_of_all_records_percent": 11.03,
+          "exam_session_count": 19,
           "question_ids": [
             "esg-113-1-22",
             "esg-113-1-24",
@@ -7921,7 +7900,20 @@
             "esg-115-5-66",
             "esg-115-5-67",
             "esg-115-5-74",
-            "esg-115-5-79"
+            "esg-115-5-79",
+            "esg-115-6-11",
+            "esg-115-6-61",
+            "esg-115-6-63",
+            "esg-115-6-65",
+            "esg-115-6-69",
+            "esg-115-6-70",
+            "esg-115-6-71",
+            "esg-115-6-72",
+            "esg-115-6-74",
+            "esg-115-6-75",
+            "esg-115-6-76",
+            "esg-115-6-78",
+            "esg-115-6-79"
           ],
           "sample_question_ids": [
             "esg-113-1-22",
@@ -7934,9 +7926,9 @@
         {
           "rank": 5,
           "concept": "氣候公約與轉型政策",
-          "question_count": 70,
-          "share_of_all_records_percent": 5.32,
-          "exam_session_count": 17,
+          "question_count": 75,
+          "share_of_all_records_percent": 5.37,
+          "exam_session_count": 18,
           "question_ids": [
             "esg-113-1-6",
             "esg-113-1-12",
@@ -8007,7 +7999,12 @@
             "esg-115-5-16",
             "esg-115-4-4",
             "esg-115-4-15",
-            "esg-115-4-57"
+            "esg-115-4-57",
+            "esg-115-6-4",
+            "esg-115-6-8",
+            "esg-115-6-16",
+            "esg-115-6-34",
+            "esg-115-6-66"
           ],
           "sample_question_ids": [
             "esg-113-1-6",
@@ -8020,9 +8017,9 @@
         {
           "rank": 6,
           "concept": "碳定價、碳費與碳交易",
-          "question_count": 62,
-          "share_of_all_records_percent": 4.71,
-          "exam_session_count": 17,
+          "question_count": 71,
+          "share_of_all_records_percent": 5.09,
+          "exam_session_count": 19,
           "question_ids": [
             "esg-113-1-10",
             "esg-113-1-28",
@@ -8085,7 +8082,16 @@
             "esg-115-5-8",
             "esg-115-5-15",
             "esg-115-5-73",
-            "esg-115-4-9"
+            "esg-115-4-9",
+            "esg-115-6-3",
+            "esg-115-6-5",
+            "esg-115-6-12",
+            "esg-115-6-13",
+            "esg-115-6-16",
+            "esg-115-6-18",
+            "esg-115-6-20",
+            "esg-115-6-21",
+            "esg-115-6-49"
           ],
           "sample_question_ids": [
             "esg-113-1-10",
@@ -8097,40 +8103,50 @@
         },
         {
           "rank": 7,
-          "concept": "溫室氣體盤查與碳定價（章節未細分）",
-          "question_count": 4,
-          "share_of_all_records_percent": 0.3,
-          "exam_session_count": 4,
+          "concept": "社會與治理風險、第三方確信及永續保險",
+          "question_count": 10,
+          "share_of_all_records_percent": 0.72,
+          "exam_session_count": 3,
           "question_ids": [
-            "esg-113-4-74",
-            "esg-113-5-56",
-            "esg-114-6-75",
-            "esg-original-2026-04"
+            "esg-original-2026-16",
+            "esg-original-2026-18",
+            "esg-115-4-25",
+            "esg-115-4-67",
+            "esg-115-6-44",
+            "esg-115-6-45",
+            "esg-115-6-58",
+            "esg-115-6-59",
+            "esg-115-6-64",
+            "esg-115-6-77"
           ],
           "sample_question_ids": [
-            "esg-113-4-74",
-            "esg-113-5-56",
-            "esg-114-6-75",
-            "esg-original-2026-04"
+            "esg-original-2026-16",
+            "esg-original-2026-18",
+            "esg-115-4-25",
+            "esg-115-4-67",
+            "esg-115-6-44"
           ]
         },
         {
           "rank": 8,
-          "concept": "社會與治理風險、第三方確信及永續保險",
-          "question_count": 4,
-          "share_of_all_records_percent": 0.3,
-          "exam_session_count": 2,
+          "concept": "溫室氣體盤查與碳定價（章節未細分）",
+          "question_count": 6,
+          "share_of_all_records_percent": 0.43,
+          "exam_session_count": 5,
           "question_ids": [
-            "esg-original-2026-16",
-            "esg-original-2026-18",
-            "esg-115-4-25",
-            "esg-115-4-67"
+            "esg-113-4-74",
+            "esg-113-5-56",
+            "esg-114-6-75",
+            "esg-original-2026-04",
+            "esg-115-6-9",
+            "esg-115-6-46"
           ],
           "sample_question_ids": [
-            "esg-original-2026-16",
-            "esg-original-2026-18",
-            "esg-115-4-25",
-            "esg-115-4-67"
+            "esg-113-4-74",
+            "esg-113-5-56",
+            "esg-114-6-75",
+            "esg-original-2026-04",
+            "esg-115-6-9"
           ]
         }
       ],
@@ -8138,9 +8154,9 @@
         {
           "rank": 1,
           "law_or_rule": "上市櫃公司永續發展實務守則",
-          "question_count": 32,
-          "share_of_all_records_percent": 2.43,
-          "exam_session_count": 16,
+          "question_count": 33,
+          "share_of_all_records_percent": 2.36,
+          "exam_session_count": 17,
           "question_ids": [
             "esg-113-1-3",
             "esg-113-1-17",
@@ -8173,7 +8189,8 @@
             "esg-115-3-22",
             "esg-115-4-14",
             "esg-115-4-19",
-            "esg-115-5-35"
+            "esg-115-5-35",
+            "esg-115-6-20"
           ],
           "sample_question_ids": [
             "esg-113-1-3",
@@ -8186,9 +8203,9 @@
         {
           "rank": 2,
           "law_or_rule": "上市公司編製與申報永續報告書作業辦法",
-          "question_count": 26,
-          "share_of_all_records_percent": 1.98,
-          "exam_session_count": 12,
+          "question_count": 29,
+          "share_of_all_records_percent": 2.08,
+          "exam_session_count": 14,
           "question_ids": [
             "esg-113-1-26",
             "esg-113-1-45",
@@ -8215,7 +8232,10 @@
             "esg-115-4-26",
             "esg-115-4-29",
             "esg-115-5-31",
-            "esg-115-5-41"
+            "esg-115-5-41",
+            "esg-115-6-29",
+            "esg-115-6-47",
+            "esg-115-6-49"
           ],
           "sample_question_ids": [
             "esg-113-1-26",
@@ -8228,9 +8248,9 @@
         {
           "rank": 3,
           "law_or_rule": "巴黎協定",
-          "question_count": 19,
-          "share_of_all_records_percent": 1.44,
-          "exam_session_count": 13,
+          "question_count": 21,
+          "share_of_all_records_percent": 1.5,
+          "exam_session_count": 14,
           "question_ids": [
             "esg-113-2-79",
             "esg-113-3-14",
@@ -8250,7 +8270,9 @@
             "esg-115-3-20",
             "esg-original-2026-01",
             "esg-115-4-4",
-            "esg-115-4-15"
+            "esg-115-4-15",
+            "esg-115-6-8",
+            "esg-115-6-66"
           ],
           "sample_question_ids": [
             "esg-113-2-79",
@@ -8264,7 +8286,7 @@
           "rank": 4,
           "law_or_rule": "永續金融揭露規範（SFDR）",
           "question_count": 18,
-          "share_of_all_records_percent": 1.37,
+          "share_of_all_records_percent": 1.29,
           "exam_session_count": 13,
           "question_ids": [
             "esg-113-1-22",
@@ -8296,9 +8318,41 @@
         },
         {
           "rank": 5,
+          "law_or_rule": "氣候變遷因應法（含舊稱溫室氣體減量及管理法）",
+          "question_count": 16,
+          "share_of_all_records_percent": 1.15,
+          "exam_session_count": 12,
+          "question_ids": [
+            "esg-113-1-6",
+            "esg-113-2-16",
+            "esg-113-3-54",
+            "esg-113-5-8",
+            "esg-114-1-23",
+            "esg-114-2-9",
+            "esg-114-2-16",
+            "esg-114-2-24",
+            "esg-114-3-59",
+            "esg-114-4-4-711",
+            "esg-114-5-22",
+            "esg-115-1-19",
+            "esg-115-1-22",
+            "esg-115-4-23",
+            "esg-115-6-16",
+            "esg-115-6-34"
+          ],
+          "sample_question_ids": [
+            "esg-113-1-6",
+            "esg-113-2-16",
+            "esg-113-3-54",
+            "esg-113-5-8",
+            "esg-114-1-23"
+          ]
+        },
+        {
+          "rank": 6,
           "law_or_rule": "聯合國氣候變化綱要公約",
           "question_count": 15,
-          "share_of_all_records_percent": 1.14,
+          "share_of_all_records_percent": 1.07,
           "exam_session_count": 11,
           "question_ids": [
             "esg-113-2-1",
@@ -8326,48 +8380,19 @@
           ]
         },
         {
-          "rank": 6,
-          "law_or_rule": "氣候變遷因應法（含舊稱溫室氣體減量及管理法）",
-          "question_count": 14,
-          "share_of_all_records_percent": 1.06,
-          "exam_session_count": 11,
-          "question_ids": [
-            "esg-113-1-6",
-            "esg-113-2-16",
-            "esg-113-3-54",
-            "esg-113-5-8",
-            "esg-114-1-23",
-            "esg-114-2-9",
-            "esg-114-2-16",
-            "esg-114-2-24",
-            "esg-114-3-59",
-            "esg-114-4-4-711",
-            "esg-114-5-22",
-            "esg-115-1-19",
-            "esg-115-1-22",
-            "esg-115-4-23"
-          ],
-          "sample_question_ids": [
-            "esg-113-1-6",
-            "esg-113-2-16",
-            "esg-113-3-54",
-            "esg-113-5-8",
-            "esg-114-1-23"
-          ]
-        },
-        {
           "rank": 7,
           "law_or_rule": "公開發行公司年報應行記載事項準則",
-          "question_count": 6,
-          "share_of_all_records_percent": 0.46,
-          "exam_session_count": 5,
+          "question_count": 7,
+          "share_of_all_records_percent": 0.5,
+          "exam_session_count": 6,
           "question_ids": [
             "esg-113-1-33",
             "esg-113-4-36",
             "esg-114-3-45",
             "esg-114-5-47",
             "esg-115-1-41",
-            "esg-115-1-47"
+            "esg-115-1-47",
+            "esg-115-6-36"
           ],
           "sample_question_ids": [
             "esg-113-1-33",
@@ -8381,7 +8406,7 @@
           "rank": 8,
           "law_or_rule": "再生能源發展條例",
           "question_count": 5,
-          "share_of_all_records_percent": 0.38,
+          "share_of_all_records_percent": 0.36,
           "exam_session_count": 5,
           "question_ids": [
             "esg-114-3-13",
@@ -8402,7 +8427,7 @@
           "rank": 9,
           "law_or_rule": "公開發行公司建立內部控制制度處理準則",
           "question_count": 3,
-          "share_of_all_records_percent": 0.23,
+          "share_of_all_records_percent": 0.21,
           "exam_session_count": 3,
           "question_ids": [
             "esg-114-4-10-717",
@@ -8419,7 +8444,7 @@
           "rank": 10,
           "law_or_rule": "歐洲氣候法",
           "question_count": 2,
-          "share_of_all_records_percent": 0.15,
+          "share_of_all_records_percent": 0.14,
           "exam_session_count": 2,
           "question_ids": [
             "esg-113-4-5",
@@ -8437,14 +8462,14 @@
       "label": "永續發展基礎能力"
     },
     "防制洗錢與打擊資恐重點教材": {
-      "question_record_count": 2776,
-      "unique_question_id_count": 2776,
+      "question_record_count": 2856,
+      "unique_question_id_count": 2856,
       "duplicate_question_id_count": 0,
-      "parsed_exam_metadata_count": 2776,
+      "parsed_exam_metadata_count": 2856,
       "unparsed_exam_metadata_count": 0,
-      "exam_session_count": 33,
+      "exam_session_count": 36,
       "invalid_answer_index_count": 0,
-      "short_stem_at_most_10_characters_count": 21,
+      "short_stem_at_most_10_characters_count": 22,
       "short_stem_sample_ids": [
         "aml-109年第1次-25",
         "aml-109年第1次-2-555",
@@ -8457,104 +8482,13 @@
         "aml-111年第4次-4",
         "aml-111年第4次-25"
       ],
-      "same_exam_subject_number_collision_group_count": 158,
-      "records_in_collision_groups": 316,
-      "extra_records_in_collision_groups": 158,
-      "collision_samples": [
-        {
-          "term": "109年第1次",
-          "subject": "防制洗錢與打擊資恐",
-          "number": 1,
-          "question_ids": [
-            "aml-109年第1次-1",
-            "aml-109年第1次-1-554"
-          ]
-        },
-        {
-          "term": "109年第1次",
-          "subject": "防制洗錢與打擊資恐",
-          "number": 2,
-          "question_ids": [
-            "aml-109年第1次-2",
-            "aml-109年第1次-2-555"
-          ]
-        },
-        {
-          "term": "109年第1次",
-          "subject": "防制洗錢與打擊資恐",
-          "number": 3,
-          "question_ids": [
-            "aml-109年第1次-3",
-            "aml-109年第1次-3-556"
-          ]
-        },
-        {
-          "term": "109年第1次",
-          "subject": "防制洗錢與打擊資恐",
-          "number": 4,
-          "question_ids": [
-            "aml-109年第1次-4",
-            "aml-109年第1次-4-557"
-          ]
-        },
-        {
-          "term": "109年第1次",
-          "subject": "防制洗錢與打擊資恐",
-          "number": 5,
-          "question_ids": [
-            "aml-109年第1次-5",
-            "aml-109年第1次-5-558"
-          ]
-        },
-        {
-          "term": "109年第1次",
-          "subject": "防制洗錢與打擊資恐",
-          "number": 6,
-          "question_ids": [
-            "aml-109年第1次-6",
-            "aml-109年第1次-6-559"
-          ]
-        },
-        {
-          "term": "109年第1次",
-          "subject": "防制洗錢與打擊資恐",
-          "number": 7,
-          "question_ids": [
-            "aml-109年第1次-7",
-            "aml-109年第1次-7-560"
-          ]
-        },
-        {
-          "term": "109年第1次",
-          "subject": "防制洗錢與打擊資恐",
-          "number": 8,
-          "question_ids": [
-            "aml-109年第1次-8",
-            "aml-109年第1次-8-561"
-          ]
-        },
-        {
-          "term": "109年第1次",
-          "subject": "防制洗錢與打擊資恐",
-          "number": 9,
-          "question_ids": [
-            "aml-109年第1次-9",
-            "aml-109年第1次-9-562"
-          ]
-        },
-        {
-          "term": "109年第1次",
-          "subject": "防制洗錢與打擊資恐",
-          "number": 11,
-          "question_ids": [
-            "aml-109年第1次-11",
-            "aml-109年第1次-11-563"
-          ]
-        }
-      ],
-      "repeated_stem_across_exam_terms_group_count": 716,
-      "topic_classified_unique_question_count": 2374,
-      "topic_classification_coverage_percent": 85.52,
+      "same_exam_subject_number_collision_group_count": 0,
+      "records_in_collision_groups": 0,
+      "extra_records_in_collision_groups": 0,
+      "collision_samples": [],
+      "repeated_stem_across_exam_terms_group_count": 744,
+      "topic_classified_unique_question_count": 2454,
+      "topic_classification_coverage_percent": 85.92,
       "unclassified_question_count": 402,
       "unclassified_sample_ids": [
         "aml-107年第1次-7",
@@ -8978,9 +8912,9 @@
         {
           "rank": 1,
           "concept": "資恐防制與金融制裁",
-          "question_count": 1091,
-          "share_of_all_records_percent": 39.3,
-          "exam_session_count": 33,
+          "question_count": 1124,
+          "share_of_all_records_percent": 39.36,
+          "exam_session_count": 36,
           "question_ids": [
             "aml-107年第1次-1",
             "aml-107年第1次-8",
@@ -10072,7 +10006,40 @@
             "aml-113年第2次-75",
             "aml-113年第2次-76",
             "aml-113年第2次-77",
-            "aml-113年第2次-80"
+            "aml-113年第2次-80",
+            "aml-115年第4次-9",
+            "aml-115年第4次-12",
+            "aml-115年第4次-14",
+            "aml-115年第4次-15",
+            "aml-115年第4次-17",
+            "aml-115年第4次-21",
+            "aml-115年第4次-22",
+            "aml-115年第4次-23",
+            "aml-115年第4次-25",
+            "aml-115年第4次-29",
+            "aml-115年第4次-30",
+            "aml-115年第4次-32",
+            "aml-115年第4次-36",
+            "aml-115年第4次-40",
+            "aml-115年第4次-42",
+            "aml-115年第4次-43",
+            "aml-115年第4次-46",
+            "aml-115年第4次-48",
+            "aml-115年第4次-50",
+            "aml-115年第4次-51",
+            "aml-115年第4次-60",
+            "aml-115年第4次-63",
+            "aml-115年第4次-64",
+            "aml-115年第4次-67",
+            "aml-115年第4次-68",
+            "aml-115年第4次-72",
+            "aml-115年第4次-73",
+            "aml-115年第4次-74",
+            "aml-115年第4次-75",
+            "aml-115年第4次-76",
+            "aml-115年第4次-77",
+            "aml-115年第4次-78",
+            "aml-115年第4次-79"
           ],
           "sample_question_ids": [
             "aml-107年第1次-1",
@@ -10085,9 +10052,9 @@
         {
           "rank": 2,
           "concept": "客戶審查、實質受益人與PEP",
-          "question_count": 906,
-          "share_of_all_records_percent": 32.64,
-          "exam_session_count": 33,
+          "question_count": 941,
+          "share_of_all_records_percent": 32.95,
+          "exam_session_count": 36,
           "question_ids": [
             "aml-107年第1次-3",
             "aml-107年第1次-6",
@@ -10994,7 +10961,42 @@
             "aml-113年第2次-66",
             "aml-113年第2次-69",
             "aml-113年第2次-79",
-            "aml-113年第2次-80"
+            "aml-113年第2次-80",
+            "aml-115年第4次-1",
+            "aml-115年第4次-2",
+            "aml-115年第4次-3",
+            "aml-115年第4次-5",
+            "aml-115年第4次-11",
+            "aml-115年第4次-13",
+            "aml-115年第4次-15",
+            "aml-115年第4次-18",
+            "aml-115年第4次-19",
+            "aml-115年第4次-22",
+            "aml-115年第4次-24",
+            "aml-115年第4次-35",
+            "aml-115年第4次-36",
+            "aml-115年第4次-38",
+            "aml-115年第4次-39",
+            "aml-115年第4次-41",
+            "aml-115年第4次-43",
+            "aml-115年第4次-44",
+            "aml-115年第4次-45",
+            "aml-115年第4次-47",
+            "aml-115年第4次-49",
+            "aml-115年第4次-50",
+            "aml-115年第4次-54",
+            "aml-115年第4次-55",
+            "aml-115年第4次-56",
+            "aml-115年第4次-59",
+            "aml-115年第4次-62",
+            "aml-115年第4次-65",
+            "aml-115年第4次-66",
+            "aml-115年第4次-72",
+            "aml-115年第4次-73",
+            "aml-115年第4次-74",
+            "aml-115年第4次-76",
+            "aml-115年第4次-77",
+            "aml-115年第4次-79"
           ],
           "sample_question_ids": [
             "aml-107年第1次-3",
@@ -11007,9 +11009,9 @@
         {
           "rank": 3,
           "concept": "風險基礎方法、內控與FATF",
-          "question_count": 660,
-          "share_of_all_records_percent": 23.78,
-          "exam_session_count": 33,
+          "question_count": 675,
+          "share_of_all_records_percent": 23.63,
+          "exam_session_count": 36,
           "question_ids": [
             "aml-107年第1次-1",
             "aml-107年第1次-2",
@@ -11670,7 +11672,22 @@
             "aml-113年第2次-65",
             "aml-113年第2次-68",
             "aml-113年第2次-76",
-            "aml-113年第2次-77"
+            "aml-113年第2次-77",
+            "aml-115年第4次-3",
+            "aml-115年第4次-11",
+            "aml-115年第4次-12",
+            "aml-115年第4次-17",
+            "aml-115年第4次-23",
+            "aml-115年第4次-25",
+            "aml-115年第4次-37",
+            "aml-115年第4次-53",
+            "aml-115年第4次-60",
+            "aml-115年第4次-62",
+            "aml-115年第4次-64",
+            "aml-115年第4次-69",
+            "aml-115年第4次-74",
+            "aml-115年第4次-75",
+            "aml-115年第4次-78"
           ],
           "sample_question_ids": [
             "aml-107年第1次-1",
@@ -11683,9 +11700,9 @@
         {
           "rank": 4,
           "concept": "大額通貨與可疑交易申報",
-          "question_count": 588,
-          "share_of_all_records_percent": 21.18,
-          "exam_session_count": 33,
+          "question_count": 607,
+          "share_of_all_records_percent": 21.25,
+          "exam_session_count": 36,
           "question_ids": [
             "aml-107年第1次-6",
             "aml-107年第1次-14",
@@ -12274,7 +12291,26 @@
             "aml-113年第2次-72",
             "aml-113年第2次-73",
             "aml-113年第2次-75",
-            "aml-113年第2次-77"
+            "aml-113年第2次-77",
+            "aml-115年第4次-3",
+            "aml-115年第4次-7",
+            "aml-115年第4次-8",
+            "aml-115年第4次-13",
+            "aml-115年第4次-20",
+            "aml-115年第4次-21",
+            "aml-115年第4次-22",
+            "aml-115年第4次-27",
+            "aml-115年第4次-33",
+            "aml-115年第4次-34",
+            "aml-115年第4次-42",
+            "aml-115年第4次-48",
+            "aml-115年第4次-52",
+            "aml-115年第4次-57",
+            "aml-115年第4次-59",
+            "aml-115年第4次-61",
+            "aml-115年第4次-71",
+            "aml-115年第4次-76",
+            "aml-115年第4次-80"
           ],
           "sample_question_ids": [
             "aml-107年第1次-6",
@@ -12287,9 +12323,9 @@
         {
           "rank": 5,
           "concept": "洗錢犯罪與法定要件",
-          "question_count": 210,
-          "share_of_all_records_percent": 7.56,
-          "exam_session_count": 33,
+          "question_count": 219,
+          "share_of_all_records_percent": 7.67,
+          "exam_session_count": 36,
           "question_ids": [
             "aml-107年第1次-5",
             "aml-107年第1次-8",
@@ -12500,7 +12536,16 @@
             "aml-113年第2次-13",
             "aml-113年第2次-33",
             "aml-113年第2次-45",
-            "aml-113年第2次-64"
+            "aml-113年第2次-64",
+            "aml-115年第4次-4",
+            "aml-115年第4次-5",
+            "aml-115年第4次-6",
+            "aml-115年第4次-10",
+            "aml-115年第4次-13",
+            "aml-115年第4次-26",
+            "aml-115年第4次-28",
+            "aml-115年第4次-58",
+            "aml-115年第4次-70"
           ],
           "sample_question_ids": [
             "aml-107年第1次-5",
@@ -12513,9 +12558,9 @@
         {
           "rank": 6,
           "concept": "保存期限、申報時限與罰則",
-          "question_count": 131,
-          "share_of_all_records_percent": 4.72,
-          "exam_session_count": 33,
+          "question_count": 134,
+          "share_of_all_records_percent": 4.69,
+          "exam_session_count": 36,
           "question_ids": [
             "aml-107年第1次-2",
             "aml-107年第1次-5",
@@ -12647,7 +12692,10 @@
             "aml-113年第2次-34",
             "aml-113年第2次-39",
             "aml-113年第2次-46",
-            "aml-113年第2次-69"
+            "aml-113年第2次-69",
+            "aml-115年第4次-5",
+            "aml-115年第4次-16",
+            "aml-115年第4次-31"
           ],
           "sample_question_ids": [
             "aml-107年第1次-2",
@@ -12662,9 +12710,9 @@
         {
           "rank": 1,
           "law_or_rule": "洗錢防制法",
-          "question_count": 148,
-          "share_of_all_records_percent": 5.33,
-          "exam_session_count": 32,
+          "question_count": 151,
+          "share_of_all_records_percent": 5.29,
+          "exam_session_count": 35,
           "question_ids": [
             "aml-107年第1次-5",
             "aml-107年第1次-7",
@@ -12813,7 +12861,10 @@
             "aml-113年第2次-24",
             "aml-113年第2次-39",
             "aml-113年第2次-45",
-            "aml-113年第2次-46"
+            "aml-113年第2次-46",
+            "aml-115年第4次-12",
+            "aml-115年第4次-58",
+            "aml-115年第4次-65"
           ],
           "sample_question_ids": [
             "aml-107年第1次-5",
@@ -12826,9 +12877,9 @@
         {
           "rank": 2,
           "law_or_rule": "金融機構防制洗錢辦法",
-          "question_count": 101,
-          "share_of_all_records_percent": 3.64,
-          "exam_session_count": 28,
+          "question_count": 106,
+          "share_of_all_records_percent": 3.71,
+          "exam_session_count": 31,
           "question_ids": [
             "aml-107年第1次-51",
             "aml-107年第1次-77",
@@ -12930,7 +12981,12 @@
             "aml-112年第2次-6",
             "aml-112年第2次-17",
             "aml-113年第2次-8",
-            "aml-113年第2次-42"
+            "aml-113年第2次-42",
+            "aml-115年第4次-10",
+            "aml-115年第4次-20",
+            "aml-115年第4次-44",
+            "aml-115年第4次-52",
+            "aml-115年第4次-73"
           ],
           "sample_question_ids": [
             "aml-107年第1次-51",
@@ -12943,9 +12999,9 @@
         {
           "rank": 3,
           "law_or_rule": "資恐防制法",
-          "question_count": 95,
-          "share_of_all_records_percent": 3.42,
-          "exam_session_count": 33,
+          "question_count": 97,
+          "share_of_all_records_percent": 3.4,
+          "exam_session_count": 36,
           "question_ids": [
             "aml-107年第1次-1",
             "aml-107年第1次-9",
@@ -13041,7 +13097,9 @@
             "aml-113年第2次-11",
             "aml-113年第2次-29",
             "aml-113年第2次-60",
-            "aml-113年第2次-64"
+            "aml-113年第2次-64",
+            "aml-115年第4次-21",
+            "aml-115年第4次-75"
           ],
           "sample_question_ids": [
             "aml-107年第1次-1",
@@ -13055,7 +13113,7 @@
           "rank": 4,
           "law_or_rule": "銀行評估洗錢及資恐風險及訂定相關防制計畫指引",
           "question_count": 18,
-          "share_of_all_records_percent": 0.65,
+          "share_of_all_records_percent": 0.63,
           "exam_session_count": 15,
           "question_ids": [
             "aml-107年第1次-76",
@@ -13089,7 +13147,7 @@
           "rank": 5,
           "law_or_rule": "銀行業及指定金融機構防制洗錢及打擊資恐內控與稽核實施辦法",
           "question_count": 14,
-          "share_of_all_records_percent": 0.5,
+          "share_of_all_records_percent": 0.49,
           "exam_session_count": 13,
           "question_ids": [
             "aml-108年第2次-22",
@@ -13119,7 +13177,7 @@
           "rank": 6,
           "law_or_rule": "洗錢防制物品出入境申報及通報辦法",
           "question_count": 8,
-          "share_of_all_records_percent": 0.29,
+          "share_of_all_records_percent": 0.28,
           "exam_session_count": 8,
           "question_ids": [
             "aml-107年第2次-9",
