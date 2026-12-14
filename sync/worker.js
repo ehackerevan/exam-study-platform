@@ -16,7 +16,9 @@ export default {async fetch(req,env){
   const headers={'Access-Control-Allow-Origin':origin,'Access-Control-Allow-Credentials':'true','Vary':'Origin','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'};
   const reply=(status,data,extra={})=>new Response(data===undefined?null:JSON.stringify(data),{status,headers:{...headers,...extra,...(data===undefined?{}:{'Content-Type':'application/json'})}});
   if (!env.SYNC_PEPPER || !req.headers.get('CF-Connecting-IP')) return reply(503);
-  if (!(await env.RATE_LIMITER.limit({key:req.headers.get('CF-Connecting-IP')})).success) return reply(429);
+  try {
+    if (!(await env.RATE_LIMITER.limit({key:req.headers.get('CF-Connecting-IP')})).success) return reply(429);
+  }catch{return reply(503);}
   let data;try {data=await body(req);}catch{return reply(413);}
   if(!data || typeof data!=='object' || Array.isArray(data))return reply(400);
   const action=data.action;
@@ -41,7 +43,8 @@ export default {async fetch(req,env){
       return reply(200,{account:account.id,token},{'Set-Cookie':cookie(token,60*60*24*30)});
     }
     const cookieToken=(req.headers.get('Cookie')||'').split(';').map(v=>v.trim()).find(v=>v.startsWith('__Host-study_session='))?.slice('__Host-study_session='.length);
-    const token=cookieToken||(typeof data.token==='string'?data.token:'');
+    // A request with an explicit session must never silently use another account's cookie.
+    const token=Object.hasOwn(data,'token')?(typeof data.token==='string'?data.token:''):cookieToken;
     if(action==='session'&&(!token||! /^[a-f0-9]{64}$/.test(token)))return reply(200,{account:null});
     if(!token||! /^[a-f0-9]{64}$/.test(token))return reply(401);
     const session=await env.DB.prepare('SELECT account_id FROM sync_sessions WHERE token_hash = ? AND expires > ?').bind(digest(token),Math.floor(Date.now()/1000)).first();

@@ -1,7 +1,7 @@
 (function(){
  const endpoint='https://study-pack-sync.ehackerevan.workers.dev';
  const tokenKey='study-pack.sync.token';
- let account='',course='',key='',metaKey='',meta=null,enabled=false,timer=null,busy=null,statusNode=null,validator=null;
+ let account='',course='',key='',metaKey='',meta=null,enabled=false,timer=null,busy=null,uncertain=null,statusNode=null,validator=null;
  const validAccount=value=>typeof value==='string'&&/^[a-f0-9-]{36}$/.test(value);
  const validToken=value=>typeof value==='string'&&/^[a-f0-9]{64}$/.test(value);
  function readToken(){try{const value=localStorage.getItem(tokenKey)||'';return validToken(value)?value:'';}catch{return '';}}
@@ -12,9 +12,13 @@
  async function request(data,useToken=true){
   const token=useToken&&data.action!=='login'&&data.action!=='register'?readToken():'';
   const payload=token?{...data,token}:data;
-  const response=await fetch(endpoint,{method:'POST',credentials:'include',headers:{'Content-Type':'text/plain'},body:JSON.stringify(payload),signal:AbortSignal.timeout(3000)});
+  const response=await fetch(endpoint,{method:'POST',credentials:token&&data.action!=='logout'?'omit':'include',headers:{'Content-Type':'text/plain'},body:JSON.stringify(payload),signal:AbortSignal.timeout(3000)});
   if(!response.ok){const e=new Error('request');e.status=response.status;throw e;}
   return response.json();
+ }
+ // Only acknowledge data that the server has actually stored; never merge on conflict.
+ function confirmed(remote,revision,progress){
+  return Number.isSafeInteger(remote.revision)&&remote.revision>revision&&remote.data!=null&&JSON.stringify(remote.data)===JSON.stringify(progress);
  }
  function hasPendingProgress(){
   return Object.keys(localStorage).some(name=>{
@@ -96,7 +100,10 @@
     if(remote.data){localStorage.setItem(key,JSON.stringify(remote.data));meta={revision:remote.revision,dirty:false};}
     else {meta={revision:0,dirty:false};if(copyGuest){normalize(JSON.parse(guest));localStorage.setItem(key,guest);meta.dirty=true;}}
    }else if(!Number.isSafeInteger(meta.revision)||typeof meta.dirty!=='boolean'){throw Error('meta');}
-   else if(meta.dirty && meta.revision!==remote.revision){panel();conflict();return key;}
+   else if(meta.dirty && meta.revision!==remote.revision){
+    if(local===null||!confirmed(remote,meta.revision,JSON.parse(local))){panel();conflict();return key;}
+    meta={revision:remote.revision,dirty:false};
+   }
    else if(!meta.dirty && meta.revision!==remote.revision){
     if(remote.data)localStorage.setItem(key,JSON.stringify(remote.data));
     meta={revision:remote.revision,dirty:false};
@@ -112,7 +119,17 @@
   if(busy)return busy;
   busy=(async()=>{while(enabled&&meta.dirty){
    const snapshot=localStorage.getItem(key);if(snapshot===null){enabled=false;status('本機進度無法讀取，已暫停同步。');break;}
-   try{const result=await request({action:'write',account,course,revision:meta.revision,progress:JSON.parse(snapshot)});meta.revision=result.revision;meta.dirty=localStorage.getItem(key)!==snapshot;storeMeta();status(meta.dirty?'進度待同步…':'進度已同步。');}
+   try{
+    const revision=meta.revision,progress=JSON.parse(snapshot);
+    let result;
+    try{result=await request({action:'write',account,course,revision,progress});}
+    catch(error){
+     if(error.status!==409){if(!error.status||error.status>=500){if(uncertain?.revision!==revision)uncertain={revision,progress};}throw error;}
+     const remote=await request({action:'read',account,course});
+     if(!confirmed(remote,revision,progress)&&!(uncertain?.revision===revision&&confirmed(remote,revision,uncertain.progress)))throw error;
+     result=remote;
+    }
+    const acknowledged=result.data?JSON.stringify(result.data):snapshot;uncertain=null;meta.revision=result.revision;meta.dirty=localStorage.getItem(key)!==acknowledged;storeMeta();status(meta.dirty?'進度待同步…':'進度已同步。');}
    catch(e){if(e.status===409){conflict();}else if(e.status===403){enabled=false;status('登入帳號已變更，同步已暫停；請重新載入頁面，本機進度保留。');}else {status('同步失敗，進度保存在本機；恢復連線後會重試。');timer=setTimeout(()=>{void flush();},30000);}break;}
   }})();try{await busy;}finally{busy=null;}
  }

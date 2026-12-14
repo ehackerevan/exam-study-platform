@@ -5,7 +5,7 @@ const {chromium}=require('playwright'),{pathToFileURL}=require('node:url'),{tmpd
  const dir=fs.mkdtempSync(path.join(tmpdir(),'study-sync-test-'));execFileSync(process.execPath,['.github/scripts/prepare-pages.mjs'],{env:{...process.env,PAGES_OUTPUT_DIR:dir}});
  const browser=await chromium.launch(), errors=[],sessionChecks=[], db={account:'11111111-1111-4111-8111-111111111111',revision:0,data:null,code:''};
  async function context(){
-  const c=await browser.newContext({viewport:{width:390,height:844}});let signed=false,offline=false;
+  const c=await browser.newContext({viewport:{width:390,height:844}});let signed=false,offline=false,dropWrite=false;
   await c.route('https://static.cloudflareinsights.com/**',r=>r.fulfill({status:200,body:''}));
   await c.route('https://study-pack-metrics.ehackerevan.workers.dev/**',r=>r.fulfill({status:r.request().method()==='POST'?204:200,headers:{'Access-Control-Allow-Origin':'*'},body:r.request().method()==='POST'?'':JSON.stringify({totals:[],questions:[]})}));
   await c.route('https://study-pack-sync.ehackerevan.workers.dev/**',async r=>{
@@ -17,11 +17,11 @@ const {chromium}=require('playwright'),{pathToFileURL}=require('node:url'),{tmpd
    else if(account!==db.account)status=403;
    else if(action==='logout')signed=false;
    else if(action==='read')body={revision:db.revision,data:db.data};
-   else if(action==='write'){if(revision!==db.revision)status=409;else{db.revision++;db.data=progress;body={revision:db.revision}}}
+   else if(action==='write'){if(revision!==db.revision)status=409;else{db.revision++;db.data=progress;body={revision:db.revision};if(dropWrite){dropWrite=false;return r.abort();}}}
    await r.fulfill({status,headers:{'Access-Control-Allow-Origin':'null','Access-Control-Allow-Credentials':'true','Content-Type':'application/json'},body:JSON.stringify(body)});
   });
   const p=await c.newPage();p.on('dialog',d=>d.accept());p.on('pageerror',e=>errors.push(e.message));
-  return {c,p,setOffline:v=>offline=v};
+  return {c,p,setOffline:v=>offline=v,dropNextWrite:()=>{dropWrite=true;}};
  }
  try{
   const a=await context(), url=pathToFileURL(path.join(dir,'金融科技力重點教材.html')).href;
@@ -31,6 +31,15 @@ const {chromium}=require('playwright'),{pathToFileURL}=require('node:url'),{tmpd
   await openView(a.p,'reader');await a.p.locator('#chapter-practice-title').click();const f=a.p.locator('.chapter-practice-question').first();await f.locator('input').first().check();await f.locator('button[type=submit]').click();
   await a.p.waitForFunction(()=>document.querySelector('#sync-status')?.textContent==='進度已同步。',{timeout:15000});assert(db.data&&Object.keys(db.data.questionStats).length>0);
   const beforeOffline=db.revision;a.setOffline(true);await a.p.reload();await a.p.waitForFunction(()=>typeof document.querySelector('[data-view=reader]').onclick==='function');await openView(a.p,'reader');await a.p.locator('#chapter-practice-title').click();const off=a.p.locator('.chapter-practice-question').nth(1);await off.locator('input').first().check();await off.locator('button[type=submit]').click();a.setOffline(false);await a.p.evaluate(()=>window.dispatchEvent(new Event('online')));await a.p.waitForFunction(()=>document.querySelector('#sync-status')?.textContent==='進度已同步。');assert(db.revision>beforeOffline,'offline progress retries on reconnect');
+  const beforeDrop=db.revision;
+  a.dropNextWrite();
+  const lost=a.p.locator('.chapter-practice-question').nth(2);
+  await lost.locator('input').first().check();await lost.locator('button[type=submit]').click();
+  await a.p.locator('#sync-status').getByText(/同步失敗/).waitFor({state:'attached'});
+  assert.equal(db.revision,beforeDrop+1,'server committed before its response was lost');
+  await a.p.evaluate(()=>window.dispatchEvent(new Event('online')));
+  await a.p.waitForFunction(()=>document.querySelector('#sync-status')?.textContent==='進度已同步。');
+  assert.equal(db.revision,beforeDrop+1,'retry acknowledges the stored data without another write');
   const b=await context();await b.p.goto(url);await openView(b.p,'settings');await b.p.locator('#sync-code').fill('Strong-code-1234');await Promise.all([b.p.waitForEvent('framenavigated'),b.p.locator('#sync-login').click()]);await openView(b.p,'settings');await b.p.locator('#sync-logout').waitFor();
   const second=await b.p.evaluate(()=>JSON.parse(localStorage.getItem('study-pack.account.11111111-1111-4111-8111-111111111111.fintech-exam-pack.progress')));assert.deepEqual(second.questionStats,db.data.questionStats);
   db.revision++;await openView(b.p,'reader');await b.p.locator('#chapter-practice-title').click();const f2=b.p.locator('.chapter-practice-question').nth(1);await f2.locator('input').first().check();await f2.locator('button[type=submit]').click();await b.p.locator('#sync-status').getByText(/同步已暫停/).waitFor({state:'attached'});

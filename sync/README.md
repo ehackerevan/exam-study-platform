@@ -25,3 +25,15 @@ Worker 與 GitHub Pages 不同網域，登入優先使用 Secure、HttpOnly、Sa
 學科目錄的「匯出整合備份 JSON」包含所有十個教材／題庫頁面、此瀏覽器訪客紀錄及已登入帳號的全部雲端紀錄；尚未同步的本機資料也會納入。涉及未解決同步衝突時，需先到該科處理，避免漏掉任一版本。整合備份不包含登入代號或工作階段。
 
 「匯入整合備份 JSON」只還原個人紀錄，網站教材和題庫保持最新版；先在本機保留原紀錄，帳號進度以版本檢查逐科同步。同步失敗的學科會提示，原有雲端紀錄不會被靜默覆蓋，匯入的本機資料保留待處理。舊版單科 JSON 仍於各科「設定」匯入。匯入前請關閉其他正在使用本站的分頁，避免同時操作。備份檔含個人學習紀錄，請妥善保存。
+
+### 隔離環境驗收（不連正式 D1）
+
+執行 `npm run test:sync-local`，使用專案現有 Wrangler 所附 Miniflare／workerd、僅綁定 127.0.0.1，以暫時密鑰和空白 D1 套用 `sync/schema.sql`，結束後銷毀。涵蓋 Cookie 與無 Cookie token 登入、跨裝置讀寫、舊版本 409、不同帳號 403、不同科目隔離及登出失效。這不是正式 Cloudflare、真機 Safari 或配額驗證。
+
+一般限流仍回 429。限流服務例外則回帶原有 CORS 與 no-store 的 503，不讀寫 D1；客戶端保留本機待同步進度，稍後重試。這不增加日誌欄位，也不改變正式 Worker 設定。
+
+### Sync reliability acceptance
+
+- A token request does not send ambient cookies for reads/writes. When both are present, the Worker uses the explicit token and never falls back to a different cookie, including during logout.
+- A write that returns 409 is followed by an account-scoped read. When the remote data confirms the submitted snapshot, adopt the current revision without writing again; keep any newer local edit pending. Different progress still requires an explicit conflict decision. The current tab remembers an unacknowledged attempt; a reload only auto-acknowledges a matching local snapshot.
+- Run npm test, npm run test:sync-local and node tests/sync-browser.cjs after building. Browser fixtures simulate lost responses and blocked cookies. They do not certify physical iOS storage persistence.

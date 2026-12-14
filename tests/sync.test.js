@@ -120,7 +120,8 @@ test('跨網站 Cookie 被封鎖時，Worker 與客戶端可降級以工作階�
   assert.deepEqual((await (await call(env,{action:'read',account:regBody.account,course:'trust-exam',token:regBody.token})).json()).data,progress);
   assert.equal((await call(env,{action:'read-all',account:regBody.account,token:regBody.token})).status,200);
   assert.equal((await call(env,{action:'write',account:otherBody.account,course:'trust-exam',revision:0,progress,token:regBody.token})).status,403);
-  assert.deepEqual(await (await call(env,{action:'session',token:regBody.token},otherCookie)).json(),{account:otherBody.account});
+  assert.deepEqual(await (await call(env,{action:'session',token:regBody.token},otherCookie)).json(),{account:regBody.account});
+  assert.equal((await call(env,{action:'write',account:otherBody.account,course:'trust-exam',revision:0,progress,token:regBody.token},otherCookie)).status,403);
 
   const nodes=new Map(),node=selector=>{if(!nodes.has(selector))nodes.set(selector,{style:{},value:'',textContent:''});return nodes.get(selector);};
   const box={setAttribute(){},querySelector:node},target={querySelector:()=>({after(){}})};
@@ -159,4 +160,46 @@ test('跨網站 Cookie 被封鎖時，Worker 與客戶端可降級以工作階�
   await node('#sync-login').onclick();
   assert.equal(storage.has('study-pack.sync.token'),false,'支援 Cookie 的瀏覽器不應保存 token 至 localStorage');
  }finally {env.db.close();}
+});
+
+test('限流服務暫時出錯會回可讀的 503，不觸碰進度；正常限流仍為 429',async()=>{
+ const env=makeEnv();try{
+  const unavailable=async()=>{throw Error('test dependency unavailable');};
+  env.RATE_LIMITER={limit:unavailable};
+  const error=await call(env,{action:'register',code:'Rate-Limit-Test-1234'});
+  assert.equal(error.status,503);
+  assert.equal(error.headers.get('Access-Control-Allow-Origin'),origin);
+  assert.equal(error.headers.get('Cache-Control'),'no-store');
+  assert.equal(await error.text(),'');
+  env.RATE_LIMITER={limit:async()=>({success:false})};
+  assert.equal((await call(env,{action:'register',code:'Rate-Limit-Test-1234'})).status,429);
+  env.RATE_LIMITER={limit:async()=>({success:true})};env.AUTH_LIMITER={limit:unavailable};
+  assert.equal((await call(env,{action:'register',code:'Rate-Limit-Test-1234'})).status,503);
+  assert.equal(env.db.prepare('SELECT COUNT(*) AS n FROM sync_accounts').get().n,0);
+  assert.equal(env.db.prepare('SELECT COUNT(*) AS n FROM sync_progress').get().n,0);
+ }finally{env.db.close();}
+});
+
+test('Worker 503 保留本機未同步進度，恢復連線後可正常補傳',async()=>{
+ const env=makeEnv();try{
+  const registered=await call(env,{action:'register',code:'Retry-Local-1234'}),cookie=registered.headers.get('set-cookie').split(';')[0];
+  const {account}=await registered.json(),course='esg-sustainability-pack',storage=new Map();
+  let delay=0;
+  const localStorage={getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,String(v)),removeItem:k=>storage.delete(k)};
+  const context={window:{addEventListener(){}},document:{querySelector:()=>null,getElementById:()=>null,addEventListener(){}},localStorage,AbortSignal,setTimeout:(_fn,ms)=>{delay=ms;return 1;},clearTimeout(){},fetch:(_url,options)=>call(env,JSON.parse(options.body),cookie)};
+  progressStore(context);vm.runInNewContext(readFileSync('sync/client.js','utf8'),context);
+  const sync=context.window.StudySync,key=await sync.bootstrap(course,'guest',v=>v);
+  const progress={format:'study-pack-progress-v1',packId:course,completedChapters:['esg01']};
+  localStorage.setItem(key,JSON.stringify(progress));sync.markDirty();
+  const limiter=env.RATE_LIMITER;
+  env.RATE_LIMITER={limit:async()=>{throw Error('test dependency unavailable');}};
+  await sync.flush();
+  assert.equal(delay,30000);assert.equal(env.db.prepare('SELECT COUNT(*) AS n FROM sync_progress').get().n,0);
+  assert.deepEqual(JSON.parse(localStorage.getItem(key)),progress);
+  assert.deepEqual(JSON.parse(localStorage.getItem(key+'.sync')),{revision:0,dirty:true});
+  env.RATE_LIMITER=limiter;await sync.flush();
+  assert.deepEqual(JSON.parse(localStorage.getItem(key+'.sync')),{revision:1,dirty:false});
+  const saved=await(await call(env,{action:'read',account,course},cookie)).json();
+  assert.deepEqual(saved,{revision:1,data:progress});
+ }finally{env.db.close();}
 });
